@@ -369,6 +369,31 @@
 	});
 	document.addEventListener('keydown', (e) => {
 		if (e.key === 'Escape' && !detectModal.hidden) skipDetection();
+		else if (e.key === 'Escape' && !sameLangModal.hidden) closeSameLangModal();
+	});
+
+	const sameLangModal = document.getElementById('same-lang-modal');
+	const sameLangOk = document.getElementById('same-lang-modal-ok');
+
+	function showSameLangModal() {
+		sameLangModal.hidden = false;
+		sameLangOk.focus();
+	}
+
+	function closeSameLangModal() {
+		sameLangModal.hidden = true;
+		submitButton.focus();
+	}
+
+	sameLangOk.addEventListener('click', closeSameLangModal);
+	sameLangModal.addEventListener('click', (e) => {
+		if (e.target === sameLangModal) closeSameLangModal();
+	});
+	sameLangModal.addEventListener('keydown', (e) => {
+		if (e.key === 'Tab') {
+			e.preventDefault();
+			sameLangOk.focus();
+		}
 	});
 
 	function baseLanguage(code) {
@@ -576,6 +601,13 @@
 		if (missingLanguage) {
 			showError(SELECT_LANGUAGE);
 			return;
+		}
+		if (currentKind === 'subtitle') {
+			const langSelects = langScope.querySelectorAll('select[data-role="language"]');
+			if (langSelects[0].value === langSelects[1].value) {
+				showSameLangModal();
+				return;
+			}
 		}
 		submitButton.disabled = true;
 		errorBox.hidden = true;

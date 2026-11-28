@@ -145,6 +145,12 @@
 			<p class="lp-note">{{ @prompt.note }}</p>
 		</div>
 	</div>
+	<template id="tpl-icon"><svg class="btn-icon" aria-hidden="true"><use href=""></use></svg></template>
+	<template id="tpl-lang-badge"><span class="lang-badge"><img class="lang-flag" src="" alt="" width="15" height="15" data-lang=""></span></template>
+	<template id="tpl-issue-chip"><span class="issue-chip"></span></template>
+	<template id="tpl-poster"><div class="feature-poster has-img" data-poster="" data-title=""><img class="feature-poster-img" src="" alt="" loading="lazy"></div></template>
+	<template id="tpl-poster-empty"><div class="feature-poster poster-empty" aria-hidden="true"><svg class="btn-icon"><use href="#icon-film"></use></svg></div></template>
+	<template id="tpl-poster-error-fallback"><svg class="btn-icon" aria-hidden="true"><use href="#icon-film"></use></svg></template>
 	<script src="/assets/js/core-tail.js?v={{ @js_v }}" defer></script>
 </body>
 </html>

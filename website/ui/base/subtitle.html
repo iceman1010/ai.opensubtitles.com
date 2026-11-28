@@ -12,6 +12,25 @@
 	<img id="lightbox-img" alt="">
 </div>
 
+<template id="tpl-subtitle-detail">
+	<div data-slot="poster"></div>
+	<div class="feature-body">
+		<div class="sub-card-head">
+			<h2 dir="auto"><svg class="btn-icon" aria-hidden="true"><use href=""></use></svg> </h2>
+			<span data-slot="lang-badge"></span>
+		</div>
+		<p class="sub-release" dir="auto" data-slot="release"></p>
+		<p class="sub-meta" data-slot="meta"></p>
+		<p class="sub-chips" data-slot="chips"></p>
+		<p class="sub-uploader" data-slot="uploader"></p>
+		<div class="sub-actions">
+			<button class="btn btn-ghost btn-small" data-action="preview" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"></use></svg><span class="btn-label"></span></button>
+			<button class="btn btn-ghost btn-small" data-action="download" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"></use></svg><span class="btn-label"></span></button>
+			<button class="btn btn-primary btn-small" data-action="translate" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"></use></svg><span class="btn-label"></span></button>
+		</div>
+	</div>
+</template>
+
 <div id="subtitle-i18n" hidden
 	data-preview="{{ @subtitle.preview }}"
 	data-download="{{ @subtitle.download }}"

@@ -14,7 +14,6 @@
 	const i18n = Common.i18n('search-i18n');
 	const i18n_placeholder_subtitles = i18n.placeholder_subtitles || 'Search…';
 	const i18n_placeholder_features = i18n.placeholder_features || 'Search…';
-	const esc = Common.esc;
 	const displayName = Common.displayName;
 	const langBadge = Common.langBadge;
 	const formatSize = Common.formatSize;
@@ -47,9 +46,13 @@
 		} catch (e) {
 			list = [{ language_code: 'en', language_name: 'English' }];
 		}
-		select.innerHTML = list.map((lang) =>
-			'<option value="' + esc(lang.language_code) + '">' + esc(displayName(lang.language_code) || lang.language_name) + '</option>'
-		).join('');
+		select.replaceChildren();
+		list.forEach((lang) => {
+			const opt = document.createElement('option');
+			opt.value = lang.language_code;
+			opt.textContent = displayName(lang.language_code) || lang.language_name;
+			select.appendChild(opt);
+		});
 		const saved = AI.getConfig().lastSearchLanguage;
 		const codes = Array.from(select.options).map((o) => o.value);
 		select.value = saved && codes.includes(saved) ? saved : (codes.includes('en') ? 'en' : codes[0]);
@@ -77,84 +80,161 @@
 		const grid = el('results-grid');
 		const items = data.data || [];
 		if (!items.length) {
-			grid.innerHTML = '<p class="results-empty">' + esc(i18n.empty) + '</p>';
+			const empty = Common.tpl('tpl-search-empty');
+			empty.textContent = i18n.empty;
+			grid.replaceChildren(empty);
 			return;
 		}
-		grid.innerHTML = items.map((item) => {
+		const frag = document.createDocumentFragment();
+		items.forEach((item) => {
 			const a = item.attributes || {};
 			const fd = a.feature_details || {};
 			const file = (a.files && a.files[0]) || {};
 			const imdbId = fd.imdb_id;
 			const typeIcon = fd.feature_type === 'Movie' ? '#icon-tag' : '#icon-languages';
-			const chips = [];
-			if (a.hearing_impaired) chips.push('<span class="issue-chip">' + esc(i18n.hearing_impaired) + '</span>');
-			if (a.ai_translated) chips.push('<span class="issue-chip">' + esc(i18n.ai_translated) + '</span>');
-			if (a.foreign_parts_only) chips.push('<span class="issue-chip">' + esc(i18n.foreign_parts) + '</span>');
-			if (a.from_trusted) chips.push('<span class="issue-chip">' + esc(i18n.trusted) + '</span>');
 			const onDemand = a.uploader && a.uploader.name === i18n.on_demand_uploader;
 			const size = formatSize(file.file_name);
 			const uploaded = formatDate(a.upload_date);
+
+			const card = Common.tpl('tpl-search-sub-card');
+			card.dataset.fileId = file.file_id || '';
+			card.dataset.fileName = file.file_name || '';
+			card.dataset.lang = a.language || '';
+
 			const poster = fd.feature_id ? posterBox(posterUrlFor(fd.feature_id), fd.title || a.release) : posterBox(null);
-			return '<article class="card sub-card has-poster" data-file-id="' + esc(file.file_id || '') + '" data-file-name="' + esc(file.file_name || '') + '" data-lang="' + esc(a.language || '') + '">' +
-				poster +
-				'<div class="feature-body">' +
-				'<div class="sub-card-head">' +
-					'<h3 dir="auto"><svg class="btn-icon" aria-hidden="true"><use href="' + typeIcon + '"/></svg> ' + esc(fd.title || a.release || '?') +
-					(fd.year ? ' <span class="sub-year">(' + esc(fd.year) + ')</span>' : '') + '</h3>' +
-					langBadge(a.language) +
-				'</div>' +
-				(a.release ? '<p class="sub-release" dir="auto">' + esc(i18n.release) + ': ' + esc(a.release) + '</p>' : '') +
-				'<p class="sub-meta">' +
-					'<span>' + esc(String(a.download_count || 0)) + ' ' + esc(i18n.downloads) + '</span>' +
-					(size ? '<span>' + esc(size) + '</span>' : '') +
-					(a.fps > 0 ? '<span>' + esc(a.fps) + ' fps</span>' : '') +
-					(uploaded ? '<span>' + esc(i18n.uploaded) + ' ' + esc(uploaded) + '</span>' : '') +
-				'</p>' +
-				(chips.length ? '<p class="sub-chips">' + chips.join('') + '</p>' : '') +
-				'<p class="sub-uploader">' + esc(i18n.by) + ' ' + esc((a.uploader && a.uploader.name) || '?') +
-					(onDemand ? ' · <span class="sub-ondemand" title="' + esc(i18n.on_demand) + '">AI</span>' : '') +
-					(imdbId ? ' · <a class="sub-imdb" href="https://www.imdb.com/title/tt' + esc(String(imdbId).padStart(7, '0')) + '" target="_blank" rel="noopener">IMDb</a>' : '') +
-				'</p>' +
-				'<div class="sub-actions">' +
-					'<button class="btn btn-ghost btn-small" data-action="preview" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"/></svg><span class="btn-label">' + esc(i18n.preview) + '</span></button>' +
-					'<button class="btn btn-ghost btn-small" data-action="download" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"/></svg><span class="btn-label">' + esc(i18n.download) + '</span></button>' +
-					'<button class="btn btn-primary btn-small" data-action="translate" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"/></svg><span class="btn-label">' + esc(i18n.translate) + '</span></button>' +
-				'</div>' +
-				'</div>' +
-			'</article>';
-		}).join('');
+			card.querySelector('[data-slot="poster"]').replaceWith(poster);
+
+			const h3 = card.querySelector('h3');
+			h3.querySelector('use').setAttribute('href', typeIcon);
+			h3.appendChild(document.createTextNode(fd.title || a.release || '?'));
+			if (fd.year) {
+				h3.appendChild(document.createTextNode(' '));
+				const year = document.createElement('span');
+				year.className = 'sub-year';
+				year.textContent = '(' + fd.year + ')';
+				h3.appendChild(year);
+			}
+
+			card.querySelector('[data-slot="lang-badge"]').replaceWith(langBadge(a.language));
+
+			const release = card.querySelector('[data-slot="release"]');
+			if (a.release) release.textContent = i18n.release + ': ' + a.release;
+			else release.remove();
+
+			const meta = card.querySelector('[data-slot="meta"]');
+			meta.appendChild(Common.make('span', null, String(a.download_count || 0) + ' ' + i18n.downloads));
+			if (size) meta.appendChild(Common.make('span', null, size));
+			if (a.fps > 0) meta.appendChild(Common.make('span', null, a.fps + ' fps'));
+			if (uploaded) meta.appendChild(Common.make('span', null, i18n.uploaded + ' ' + uploaded));
+
+			const chipsWrap = card.querySelector('[data-slot="chips"]');
+			const chipTexts = [];
+			if (a.hearing_impaired) chipTexts.push(i18n.hearing_impaired);
+			if (a.ai_translated) chipTexts.push(i18n.ai_translated);
+			if (a.foreign_parts_only) chipTexts.push(i18n.foreign_parts);
+			if (a.from_trusted) chipTexts.push(i18n.trusted);
+			if (chipTexts.length) {
+				chipTexts.forEach((text) => {
+					const chip = Common.tpl('tpl-issue-chip');
+					chip.textContent = text;
+					chipsWrap.appendChild(chip);
+				});
+			} else {
+				chipsWrap.remove();
+			}
+
+			const uploader = card.querySelector('[data-slot="uploader"]');
+			uploader.appendChild(document.createTextNode(i18n.by + ' ' + ((a.uploader && a.uploader.name) || '?')));
+			if (onDemand) {
+				uploader.appendChild(document.createTextNode(' · '));
+				const od = document.createElement('span');
+				od.className = 'sub-ondemand';
+				od.title = i18n.on_demand;
+				od.textContent = 'AI';
+				uploader.appendChild(od);
+			}
+			if (imdbId) {
+				uploader.appendChild(document.createTextNode(' · '));
+				const link = document.createElement('a');
+				link.className = 'sub-imdb';
+				link.href = 'https://www.imdb.com/title/tt' + String(imdbId).padStart(7, '0');
+				link.target = '_blank';
+				link.rel = 'noopener';
+				link.textContent = 'IMDb';
+				uploader.appendChild(link);
+			}
+
+			card.querySelector('[data-action="preview"] .btn-label').textContent = i18n.preview;
+			card.querySelector('[data-action="download"] .btn-label').textContent = i18n.download;
+			card.querySelector('[data-action="translate"] .btn-label').textContent = i18n.translate;
+
+			card.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
+			frag.appendChild(card);
+		});
+		grid.replaceChildren(frag);
 	}
 
 	function renderFeatures(data) {
 		const grid = el('results-grid');
 		const items = data.data || [];
 		if (!items.length) {
-			grid.innerHTML = '<p class="results-empty">' + esc(i18n.empty) + '</p>';
+			const empty = Common.tpl('tpl-search-empty');
+			empty.textContent = i18n.empty;
+			grid.replaceChildren(empty);
 			return;
 		}
-		grid.innerHTML = items.map((item) => {
+		const frag = document.createDocumentFragment();
+		items.forEach((item) => {
 			const a = item.attributes || {};
 			const imdbId = a.imdb_id;
 			const isShow = a.feature_type === 'Tvshow';
 			const counts = isShow ? a.seasons_count : a.subtitles_count;
 			const countLabel = isShow ? i18n.episodes_count : i18n.subtitles_count;
-			const poster = posterBox(a.img_url, a.title);
-			return '<article class="card sub-card feature-card" data-imdb="' + esc(imdbId || '') + '" data-feature-type="' + esc(a.feature_type || '') + '">' +
-				poster +
-				'<div class="feature-body">' +
-					'<div class="sub-card-head">' +
-						'<h3 dir="auto">' + esc(a.title || '?') + (a.year ? ' <span class="sub-year">(' + esc(a.year) + ')</span>' : '') + '</h3>' +
-						'<span class="lang-badge">' + esc(a.feature_type || '') + '</span>' +
-					'</div>' +
-					(a.parent_title ? '<p class="sub-release" dir="auto">' + esc(a.parent_title) + '</p>' : '') +
-					'<p class="sub-meta">' +
-						(counts !== undefined && counts !== null ? '<span>' + esc(String(counts)) + ' ' + esc(countLabel) + '</span>' : '') +
-						(imdbId ? '<span>IMDb ' + esc(String(imdbId)) + '</span>' : '') +
-					'</p>' +
-					(imdbId ? '<div class="sub-actions"><button class="btn btn-primary btn-small" data-action="find" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="btn-label">' + esc(i18n.find_subtitles) + '</span></button></div>' : '') +
-				'</div>' +
-			'</article>';
-		}).join('');
+
+			const card = Common.tpl('tpl-search-feature-card');
+			card.dataset.imdb = imdbId || '';
+			card.dataset.featureType = a.feature_type || '';
+			card.querySelector('[data-slot="poster"]').replaceWith(posterBox(a.img_url, a.title));
+
+			const h3 = card.querySelector('h3');
+			h3.appendChild(document.createTextNode(a.title || '?'));
+			if (a.year) {
+				h3.appendChild(document.createTextNode(' '));
+				const year = document.createElement('span');
+				year.className = 'sub-year';
+				year.textContent = '(' + a.year + ')';
+				h3.appendChild(year);
+			}
+
+			card.querySelector('[data-slot="type-badge"]').textContent = a.feature_type || '';
+
+			const parent = card.querySelector('[data-slot="parent"]');
+			if (a.parent_title) parent.textContent = a.parent_title;
+			else parent.remove();
+
+			const meta = card.querySelector('[data-slot="meta"]');
+			if (counts !== undefined && counts !== null) {
+				const s = document.createElement('span');
+				s.textContent = String(counts) + ' ' + countLabel;
+				meta.appendChild(s);
+			}
+			if (imdbId) {
+				const s = document.createElement('span');
+				s.textContent = 'IMDb ' + String(imdbId);
+				meta.appendChild(s);
+			}
+
+			const actions = card.querySelector('[data-slot="actions"]');
+			if (imdbId) {
+				actions.querySelector('.btn-label').textContent = i18n.find_subtitles;
+			} else {
+				actions.remove();
+			}
+
+			card.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
+			frag.appendChild(card);
+		});
+		grid.replaceChildren(frag);
 	}
 
 	function renderResults(data) {
@@ -348,7 +428,7 @@
 			box.classList.remove('has-img');
 			box.removeAttribute('data-poster');
 			box.classList.add('poster-empty');
-			box.innerHTML = '<svg class="btn-icon" aria-hidden="true"><use href="#icon-film"/></svg>';
+			box.replaceChildren(Common.tpl('tpl-poster-error-fallback'));
 		}, true);
 		el('lightbox-overlay').addEventListener('click', () => {
 			el('lightbox-overlay').hidden = true;

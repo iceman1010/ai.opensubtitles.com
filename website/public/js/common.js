@@ -66,13 +66,15 @@
 		return node;
 	}
 
+	function tpl(id) {
+		var t = document.getElementById(id);
+		if (!t || !t.content || !t.content.firstElementChild) throw new Error('Missing template: ' + id);
+		return t.content.firstElementChild.cloneNode(true);
+	}
+
 	function icon(name) {
-		const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-		svg.setAttribute('class', 'btn-icon');
-		svg.setAttribute('aria-hidden', 'true');
-		const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-		use.setAttribute('href', '#icon-' + name);
-		svg.appendChild(use);
+		const svg = tpl('tpl-icon');
+		svg.querySelector('use').setAttribute('href', '#icon-' + name);
 		return svg;
 	}
 
@@ -165,7 +167,13 @@
 	function langBadge(code) {
 		const key = String(code || '').toLowerCase();
 		const src = langFlagSrc(key) || FLAGS + 'xx.svg';
-		return '<span class="lang-badge"><img class="lang-flag" src="' + esc(src) + '" alt="' + esc(langName(key)) + '" width="15" height="15" data-lang="' + esc(key) + '">' + esc(langName(key)) + '</span>';
+		const node = tpl('tpl-lang-badge');
+		const img = node.querySelector('img');
+		img.src = src;
+		img.alt = langName(key);
+		img.dataset.lang = key;
+		node.appendChild(document.createTextNode(langName(key)));
+		return node;
 	}
 
 	async function loadLangNames() {
@@ -186,9 +194,16 @@
 	}
 
 	function posterBox(imgUrl, title) {
-		return imgUrl
-			? '<div class="feature-poster has-img" data-poster="' + esc(imgUrl) + '" data-title="' + esc(title || '') + '"><img class="feature-poster-img" src="' + esc(imgUrl) + '" alt="' + esc(title || '') + '" loading="lazy"></div>'
-			: '<div class="feature-poster poster-empty" aria-hidden="true"><svg class="btn-icon"><use href="#icon-film"/></svg></div>';
+		if (imgUrl) {
+			const node = tpl('tpl-poster');
+			node.dataset.poster = imgUrl;
+			node.dataset.title = title || '';
+			const img = node.querySelector('img');
+			img.src = imgUrl;
+			img.alt = title || '';
+			return node;
+		}
+		return tpl('tpl-poster-empty');
 	}
 
 	async function fetchSubtitleContent(fileId) {
@@ -212,6 +227,7 @@
 		formatSize: formatSize,
 		formatDate: formatDate,
 		make: make,
+		tpl: tpl,
 		icon: icon,
 		iconBtn: iconBtn,
 		loadScript: loadScript,

@@ -59,6 +59,44 @@
 	<img id="lightbox-img" alt="">
 </div>
 
+<template id="tpl-search-empty"><p class="results-empty"></p></template>
+<template id="tpl-search-sub-card">
+	<article class="card sub-card has-poster">
+		<div data-slot="poster"></div>
+		<div class="feature-body">
+			<div class="sub-card-head">
+				<h3 dir="auto"><svg class="btn-icon" aria-hidden="true"><use href=""></use></svg> </h3>
+				<span data-slot="lang-badge"></span>
+			</div>
+			<p class="sub-release" dir="auto" data-slot="release"></p>
+			<p class="sub-meta" data-slot="meta"></p>
+			<p class="sub-chips" data-slot="chips"></p>
+			<p class="sub-uploader" data-slot="uploader"></p>
+			<div class="sub-actions">
+				<button class="btn btn-ghost btn-small" data-action="preview" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"></use></svg><span class="btn-label"></span></button>
+				<button class="btn btn-ghost btn-small" data-action="download" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"></use></svg><span class="btn-label"></span></button>
+				<button class="btn btn-primary btn-small" data-action="translate" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"></use></svg><span class="btn-label"></span></button>
+			</div>
+		</div>
+	</article>
+</template>
+<template id="tpl-search-feature-card">
+	<article class="card sub-card feature-card">
+		<div data-slot="poster"></div>
+		<div class="feature-body">
+			<div class="sub-card-head">
+				<h3 dir="auto"></h3>
+				<span class="lang-badge" data-slot="type-badge"></span>
+			</div>
+			<p class="sub-release" dir="auto" data-slot="parent"></p>
+			<p class="sub-meta" data-slot="meta"></p>
+			<div class="sub-actions" data-slot="actions">
+				<button class="btn btn-primary btn-small" data-action="find" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-search"></use></svg><span class="btn-label"></span></button>
+			</div>
+		</div>
+	</article>
+</template>
+
 <div id="search-i18n" hidden
 	data-results_for="{{ @search.results_for }}"
 	data-results_title_subtitles="{{ @search.results_title_subtitles }}"

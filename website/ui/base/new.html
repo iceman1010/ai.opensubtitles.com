@@ -58,6 +58,15 @@
 			</div>
 		</div>
 	</div>
+	<div id="same-lang-modal" class="modal-overlay" hidden>
+		<div class="modal-login-card" role="dialog" aria-modal="true" aria-labelledby="same-lang-modal-title">
+			<p id="same-lang-modal-title" class="modal-title">{{ @job.same_lang_title }}</p>
+			<p class="muted">{{ @job.same_lang_text }}</p>
+			<div class="modal-actions">
+				<button class="btn btn-primary" type="button" id="same-lang-modal-ok"><span class="btn-label">{{ @job.same_lang_ok }}</span></button>
+			</div>
+		</div>
+	</div>
 	<div id="newjob-i18n" hidden
 		data-detecting_language="{{ @job.detecting_language }}"
 		data-source_lang_subtitle="{{ @job.source_lang_subtitle }}"

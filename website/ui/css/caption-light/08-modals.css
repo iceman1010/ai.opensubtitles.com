@@ -9,7 +9,8 @@
 --------------------------------- */
 
 #detect-modal.modal-overlay,
-#support-modal.modal-overlay {
+#support-modal.modal-overlay,
+#same-lang-modal.modal-overlay {
 	position: fixed;
 	inset: 0;
 	background: rgb(0 0 0 / 60%);
@@ -39,7 +40,8 @@
 
 
 #detect-modal .modal-actions,
-#support-modal .modal-actions {
+#support-modal .modal-actions,
+#same-lang-modal .modal-actions {
 	margin-top: 1.25rem;
 }
 

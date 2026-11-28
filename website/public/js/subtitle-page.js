@@ -6,7 +6,6 @@
 	const notFound = document.getElementById('subtitle-notfound');
 	const errorBox = document.getElementById('subtitle-error');
 	const i18n = Common.i18n('subtitle-i18n');
-	const esc = Common.esc;
 	const formatSize = Common.formatSize;
 	const formatDate = Common.formatDate;
 	const langName = Common.langName;
@@ -92,41 +91,81 @@
 		const file = (a.files && a.files[0]) || {};
 		const imdbId = fd.imdb_id;
 		const typeIcon = fd.feature_type === 'Movie' ? '#icon-tag' : '#icon-languages';
-		const chips = [];
-		if (a.hearing_impaired) chips.push('<span class="issue-chip">' + esc(i18n.hearing_impaired) + '</span>');
-		if (a.ai_translated) chips.push('<span class="issue-chip">' + esc(i18n.ai_translated) + '</span>');
-		if (a.foreign_parts_only) chips.push('<span class="issue-chip">' + esc(i18n.foreign_parts) + '</span>');
-		if (a.from_trusted) chips.push('<span class="issue-chip">' + esc(i18n.trusted) + '</span>');
 		const onDemand = a.uploader && a.uploader.name === i18n.on_demand_uploader;
 		const size = formatSize(file.file_name);
 		const uploaded = formatDate(a.upload_date);
+
+		const tpl = document.getElementById('tpl-subtitle-detail');
+		const frag = tpl.content.cloneNode(true);
 		const poster = fd.feature_id ? posterBox(posterUrlFor(fd.feature_id), fd.title || a.release) : posterBox(null);
-		detail.innerHTML =
-			poster +
-			'<div class="feature-body">' +
-			'<div class="sub-card-head">' +
-				'<h2 dir="auto"><svg class="btn-icon" aria-hidden="true"><use href="' + typeIcon + '"/></svg> ' + esc(fd.title || a.release || '?') +
-				(fd.year ? ' <span class="sub-year">(' + esc(fd.year) + ')</span>' : '') + '</h2>' +
-				langBadge(a.language) +
-			'</div>' +
-			(a.release ? '<p class="sub-release" dir="auto">' + esc(i18n.release) + ': ' + esc(a.release) + '</p>' : '') +
-			'<p class="sub-meta">' +
-				'<span>' + esc(String(a.download_count || 0)) + ' ' + esc(i18n.downloads) + '</span>' +
-				(size ? '<span>' + esc(size) + '</span>' : '') +
-				(a.fps > 0 ? '<span>' + esc(a.fps) + ' fps</span>' : '') +
-				(uploaded ? '<span>' + esc(i18n.uploaded) + ' ' + esc(uploaded) + '</span>' : '') +
-			'</p>' +
-			(chips.length ? '<p class="sub-chips">' + chips.join('') + '</p>' : '') +
-			'<p class="sub-uploader">' + esc(i18n.by) + ' ' + esc((a.uploader && a.uploader.name) || '?') +
-				(onDemand ? ' · <span class="sub-ondemand" title="' + esc(i18n.on_demand) + '">AI</span>' : '') +
-				(imdbId ? ' · <a class="sub-imdb" href="https://www.imdb.com/title/tt' + esc(String(imdbId).padStart(7, '0')) + '" target="_blank" rel="noopener">IMDb</a>' : '') +
-			'</p>' +
-			'<div class="sub-actions">' +
-				'<button class="btn btn-ghost btn-small" data-action="preview" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"/></svg><span class="btn-label">' + esc(i18n.preview) + '</span></button>' +
-				'<button class="btn btn-ghost btn-small" data-action="download" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"/></svg><span class="btn-label">' + esc(i18n.download) + '</span></button>' +
-				'<button class="btn btn-primary btn-small" data-action="translate" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"/></svg><span class="btn-label">' + esc(i18n.translate) + '</span></button>' +
-			'</div>' +
-			'</div>';
+		frag.querySelector('[data-slot="poster"]').replaceWith(poster);
+
+		const h2 = frag.querySelector('h2');
+		h2.querySelector('use').setAttribute('href', typeIcon);
+		h2.appendChild(document.createTextNode(fd.title || a.release || '?'));
+		if (fd.year) {
+			h2.appendChild(document.createTextNode(' '));
+			const year = document.createElement('span');
+			year.className = 'sub-year';
+			year.textContent = '(' + fd.year + ')';
+			h2.appendChild(year);
+		}
+
+		frag.querySelector('[data-slot="lang-badge"]').replaceWith(langBadge(a.language));
+
+		const release = frag.querySelector('[data-slot="release"]');
+		if (a.release) release.textContent = i18n.release + ': ' + a.release;
+		else release.remove();
+
+		const meta = frag.querySelector('[data-slot="meta"]');
+		meta.appendChild(Common.make('span', null, String(a.download_count || 0) + ' ' + i18n.downloads));
+		if (size) meta.appendChild(Common.make('span', null, size));
+		if (a.fps > 0) meta.appendChild(Common.make('span', null, a.fps + ' fps'));
+		if (uploaded) meta.appendChild(Common.make('span', null, i18n.uploaded + ' ' + uploaded));
+
+		const chipsWrap = frag.querySelector('[data-slot="chips"]');
+		const chipTexts = [];
+		if (a.hearing_impaired) chipTexts.push(i18n.hearing_impaired);
+		if (a.ai_translated) chipTexts.push(i18n.ai_translated);
+		if (a.foreign_parts_only) chipTexts.push(i18n.foreign_parts);
+		if (a.from_trusted) chipTexts.push(i18n.trusted);
+		if (chipTexts.length) {
+			chipTexts.forEach((text) => {
+				const chip = Common.tpl('tpl-issue-chip');
+				chip.textContent = text;
+				chipsWrap.appendChild(chip);
+			});
+		} else {
+			chipsWrap.remove();
+		}
+
+		const uploader = frag.querySelector('[data-slot="uploader"]');
+		uploader.appendChild(document.createTextNode(i18n.by + ' ' + ((a.uploader && a.uploader.name) || '?')));
+		if (onDemand) {
+			uploader.appendChild(document.createTextNode(' · '));
+			const od = document.createElement('span');
+			od.className = 'sub-ondemand';
+			od.title = i18n.on_demand;
+			od.textContent = 'AI';
+			uploader.appendChild(od);
+		}
+		if (imdbId) {
+			uploader.appendChild(document.createTextNode(' · '));
+			const link = document.createElement('a');
+			link.className = 'sub-imdb';
+			link.href = 'https://www.imdb.com/title/tt' + String(imdbId).padStart(7, '0');
+			link.target = '_blank';
+			link.rel = 'noopener';
+			link.textContent = 'IMDb';
+			uploader.appendChild(link);
+		}
+
+		frag.querySelector('[data-action="preview"] .btn-label').textContent = i18n.preview;
+		frag.querySelector('[data-action="download"] .btn-label').textContent = i18n.download;
+		frag.querySelector('[data-action="translate"] .btn-label').textContent = i18n.translate;
+
+		frag.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
+		detail.replaceChildren(frag);
 		detail.dataset.fileId = file.file_id || fileId;
 		detail.dataset.fileName = file.file_name || '';
 		detail.dataset.lang = a.language || '';
@@ -191,7 +230,7 @@
 			box.classList.remove('has-img');
 			box.removeAttribute('data-poster');
 			box.classList.add('poster-empty');
-			box.innerHTML = '<svg class="btn-icon" aria-hidden="true"><use href="#icon-film"/></svg>';
+			box.replaceChildren(Common.tpl('tpl-poster-error-fallback'));
 		}, true);
 		document.getElementById('lightbox-overlay').addEventListener('click', () => {
 			document.getElementById('lightbox-overlay').hidden = true;
