@@ -34,9 +34,14 @@
 		for (var i = 0; i < items.length; i++) items[i].classList.remove('is-visible');
 	}
 
+	function settle() {
+		document.documentElement.classList.remove('js-steps-reveal');
+	}
+
 	function start() {
 		if (!canAnimate()) {
 			clearPending();
+			settle();
 			return;
 		}
 		var items = list.children;
@@ -52,5 +57,7 @@
 	if (canAnimate()) {
 		list.classList.add('reveal-pending');
 		window.setTimeout(start, START_DELAY_MS);
+	} else {
+		settle();
 	}
 })();

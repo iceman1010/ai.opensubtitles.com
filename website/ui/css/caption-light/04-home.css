@@ -216,7 +216,13 @@ section {
 }
 
 
+html.js-steps-reveal .steps[data-steps-reveal] li {
+	opacity: 0;
+}
+
+
 @media (prefers-reduced-motion: reduce) {
+	html.js-steps-reveal .steps[data-steps-reveal] li,
 	.steps[data-steps-reveal].reveal-pending li {
 		opacity: 1;
 		transition: none;
