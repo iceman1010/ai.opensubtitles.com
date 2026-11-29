@@ -35,6 +35,7 @@
   "home.cta_apps": "取得應用程式",
   "home.transcribe_card": "將影片或音訊自動轉換為準確的字幕。",
   "home.translate_card": "將 SRT 和 VTT 檔案翻譯成數十種語言。",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "如何使用？",
   "home.how_step1": "拖入媒體或字幕檔案。",
   "home.how_step2": "AI 會對其進行轉錄或翻譯。",

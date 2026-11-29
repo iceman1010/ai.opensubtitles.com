@@ -35,6 +35,7 @@
   "home.cta_apps": "Преземете ја апликацијата",
   "home.transcribe_card": "Претвора видео или аудио автоматски во точни титлови.",
   "home.translate_card": "Преведувајте SRT и VTT датотеки на десетици јазици.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Како функционира?",
   "home.how_step1": "Пуштете медиумска датотека или датотека со титлови.",
   "home.how_step2": "AI ја транскрибира или преведува.",

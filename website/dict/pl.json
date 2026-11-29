@@ -35,6 +35,7 @@
   "home.cta_apps": "Pobierz aplikacje",
   "home.transcribe_card": "Transkrybuj audio i wideo do napisów SRT lub VTT z dużą dokładnością.",
   "home.translate_card": "Tłumacz napisy SRT i VTT, zachowując czas i strukturę.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Jak to działa",
   "home.how_step1": "Wrzuć plik",
   "home.how_step2": "AI transkrybuje lub tłumaczy",

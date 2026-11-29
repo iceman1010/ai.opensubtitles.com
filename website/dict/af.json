@@ -35,6 +35,7 @@
   "home.cta_apps": "Kry die toepassing",
   "home.transcribe_card": "Skakel video of oudio outomaties om in akkurate onderskrifte.",
   "home.translate_card": "Vertaal SRT- en VTT-lêers na dosyne tale.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Hoe werk dit?",
   "home.how_step1": "Laat val 'n media- of onderskriflêer.",
   "home.how_step2": "AI transkribeer of vertaal dit.",

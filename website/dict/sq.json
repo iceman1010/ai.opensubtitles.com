@@ -35,6 +35,7 @@
   "home.cta_apps": "Merrni aplikacionin",
   "home.transcribe_card": "Kthen videon ose audion automatikisht në titra të sakta.",
   "home.translate_card": "Përktheni skedarët SRT dhe VTT në dhjetëra gjuhë.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Si funksionon?",
   "home.how_step1": "Hidhni një skedar media ose titrash.",
   "home.how_step2": "AI e transkripton ose e përkthen atë.",

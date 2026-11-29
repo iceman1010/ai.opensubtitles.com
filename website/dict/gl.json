@@ -35,6 +35,7 @@
   "home.cta_apps": "Conseguir a aplicación",
   "home.transcribe_card": "Convirte vídeo ou audio automaticamente en subtítulos precisos.",
   "home.translate_card": "Traduza ficheiros SRT e VTT a ducias de idiomas.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Como funciona?",
   "home.how_step1": "Solte un ficheiro multimedia ou de subtítulos.",
   "home.how_step2": "A IA transcríbeo ou tradúceo.",

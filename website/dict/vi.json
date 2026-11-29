@@ -35,6 +35,7 @@
   "home.cta_apps": "Tải ứng dụng",
   "home.transcribe_card": "Chuyển âm thanh/video thành phụ đề SRT hoặc VTT với độ chính xác cao.",
   "home.translate_card": "Dịch phụ đề SRT/VTT giữ nguyên nhịp thời gian và cấu trúc.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Cách sử dụng",
   "home.how_step1": "Tải tệp lên",
   "home.how_step2": "AI xử lý chuyển âm/dịch",

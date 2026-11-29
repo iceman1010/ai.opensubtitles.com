@@ -35,6 +35,7 @@
   "home.cta_apps": "دریافت اپ",
   "home.transcribe_card": "ویدیو یا صدا را به‌صورت خودکار به زیرنویس دقیق تبدیل می‌کند.",
   "home.translate_card": "فایل‌های SRT و VTT را به ده‌ها زبان ترجمه کنید.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "چگونه کار می‌کند؟",
   "home.how_step1": "یک فایل رسانه یا زیرنویس رها کنید.",
   "home.how_step2": "هوش مصنوعی آن را رونویسی یا ترجمه می‌کند.",

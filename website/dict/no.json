@@ -35,6 +35,7 @@
   "home.cta_apps": "Last ned apper",
   "home.transcribe_card": "Konverter lyd/video til SRT- eller VTT-undertekster med høy nøyaktighet.",
   "home.translate_card": "Oversett SRT/VTT undertekster med beholdelse av tidsstempler og struktur.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Slik fungerer det",
   "home.how_step1": "Last opp fil",
   "home.how_step2": "AI utfører transkripsjon/oversettelse",

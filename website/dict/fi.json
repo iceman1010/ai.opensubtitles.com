@@ -35,6 +35,7 @@
   "home.cta_apps": "Lataa sovellukset",
   "home.transcribe_card": "Muunna ääni/video SRT- tai VTT-teksteiksi suoralla tarkkuudella.",
   "home.translate_card": "Käännä SRT/VTT tekstejä säilyttäen aikaleimat ja rakenteen.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Miten se toimii",
   "home.how_step1": "Lataa tiedosto",
   "home.how_step2": "AI suorittaa transkription/käännöksen",

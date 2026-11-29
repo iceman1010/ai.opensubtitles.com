@@ -35,6 +35,7 @@
   "home.cta_apps": "Obter a aplicação",
   "home.transcribe_card": "Converte vídeo ou áudio automaticamente em legendas precisas.",
   "home.translate_card": "Traduza ficheiros SRT e VTT para dezenas de idiomas.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Como funciona?",
   "home.how_step1": "Largue um ficheiro multimédia ou de legendas.",
   "home.how_step2": "A IA transcreve-o ou traduz.",

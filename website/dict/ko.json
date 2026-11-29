@@ -35,6 +35,7 @@
   "home.cta_apps": "앱 다운로드",
   "home.transcribe_card": "오디오·비디오를 고정확도 SRT 또는 VTT 자막으로 변환합니다.",
   "home.translate_card": "SRT/VTT 자막의 타임코드와 구조를 유지한 채 번역합니다.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "사용 방법",
   "home.how_step1": "파일 업로드",
   "home.how_step2": "AI가 음성인식·번역",

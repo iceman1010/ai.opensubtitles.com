@@ -35,6 +35,7 @@
   "home.cta_apps": "アプリをダウンロード",
   "home.transcribe_card": "音声・動画を高精度でSRTまたはVTT字幕に文字起こしします。",
   "home.translate_card": "SRT/VTT字幕をタイムコードと構造を保ったまま翻訳します。",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "使い方",
   "home.how_step1": "ファイルをアップロード",
   "home.how_step2": "AIが文字起こし／翻訳",

@@ -35,6 +35,7 @@
   "home.cta_apps": "App holen",
   "home.transcribe_card": "Verwandle Video oder Audio automatisch in präzise Untertitel.",
   "home.translate_card": "Übersetze SRT- und VTT-Dateien in Dutzende Sprachen.",
+  "home.search_card": "Durchsuche die OpenSubtitles.com-Datenbank und erhalte KI-Übersetzungen für fehlende Sprachen.",
   "home.how_title": "So funktioniert es",
   "home.how_step1": "Medien- oder Untertiteldatei hochladen.",
   "home.how_step2": "Die KI transkribiert oder übersetzt.",

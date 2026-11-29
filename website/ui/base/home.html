@@ -8,7 +8,7 @@
 	</div>
 </section>
 
-<section class="services">
+<section class="services" data-steps-reveal>
 	<a class="service-card" href="{{ @lp }}/transcribe">
 		<h2>{{ @nav.transcribe }}</h2>
 		<p>{{ @home.transcribe_card }}</p>
@@ -16,6 +16,10 @@
 	<a class="service-card" href="{{ @lp }}/translate">
 		<h2>{{ @nav.translate }}</h2>
 		<p>{{ @home.translate_card }}</p>
+	</a>
+	<a class="service-card" href="{{ @lp }}/search">
+		<h2>{{ @nav.search }}</h2>
+		<p>{{ @home.search_card }}</p>
 	</a>
 </section>
 
@@ -43,3 +47,4 @@
 	<details><summary>{{ @home.faq_q2 }}</summary><p>{{ @home.faq_a2 }}</p></details>
 	<details><summary>{{ @home.faq_q3 }}</summary><p>{{ @home.faq_a3 }}</p></details>
 </section>
+<script src="/assets/js/page-steps-reveal.js?v={{ @js_v }}" defer></script>

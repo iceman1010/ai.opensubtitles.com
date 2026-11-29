@@ -35,6 +35,7 @@
   "home.cta_apps": "Tətbiqi əldə et",
   "home.transcribe_card": "Video və ya audionu avtomatik olaraq dəqiq subtitrlərə çevirir.",
   "home.translate_card": "SRT və VTT fayllarını onlarla dilə tərcümə edin.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Necə işləyir?",
   "home.how_step1": "Media və ya subtitr faylı atın.",
   "home.how_step2": "AI onu transkripsiya edir və ya tərcümə edir.",

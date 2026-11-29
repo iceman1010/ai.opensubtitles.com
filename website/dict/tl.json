@@ -35,6 +35,7 @@
   "home.cta_apps": "Kunin ang app",
   "home.transcribe_card": "Ginagawang tumpak na mga subtitle ang video o audio nang awtomatiko.",
   "home.translate_card": "Isalin ang mga SRT at VTT file sa dose-dosenang wika.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Paano ito gumagana?",
   "home.how_step1": "Mag-drop ng media o subtitle file.",
   "home.how_step2": "I-transcribe o isasalin ito ng AI.",

@@ -35,6 +35,7 @@
   "home.cta_apps": "Stáhnout aplikace",
   "home.transcribe_card": "Převeďte audio/video na titulky SRT nebo VTT s vysokou přesností.",
   "home.translate_card": "Přeložte titulky SRT/VTT se zachováním časových značek a struktury.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Jak to funguje",
   "home.how_step1": "Nahrajte soubor",
   "home.how_step2": "AI provede přepis/překlad",

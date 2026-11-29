@@ -35,6 +35,7 @@
   "home.cta_apps": "Скачать приложения",
   "home.transcribe_card": "Транскрибируйте аудио и видео в субтитры SRT или VTT с высокой точностью.",
   "home.translate_card": "Переводите субтитры SRT и VTT, сохраняя тайминг и структуру.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Как это работает",
   "home.how_step1": "Загрузите файл",
   "home.how_step2": "ИИ транскрибирует или переведёт",

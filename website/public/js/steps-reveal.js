@@ -1,5 +1,5 @@
 (function () {
-	var list = document.querySelector('.steps[data-steps-reveal]');
+	var list = document.querySelector('[data-steps-reveal]');
 	if (!list) return;
 
 	var START_DELAY_MS = 1000;

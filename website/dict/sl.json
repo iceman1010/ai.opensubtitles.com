@@ -35,6 +35,7 @@
   "home.cta_apps": "Prenesite aplikacijo",
   "home.transcribe_card": "Pretvori video ali zvok samodejno v točne podnapise.",
   "home.translate_card": "Prevedite datoteke SRT in VTT v več deset jezikov.",
+  "home.search_card": "Search the OpenSubtitles.com database and get AI translations for missing languages.",
   "home.how_title": "Kako deluje?",
   "home.how_step1": "Spustite predstavnostno datoteko ali datoteko s podnapisi.",
   "home.how_step2": "AI jo transkribira ali prevede.",
