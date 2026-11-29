@@ -68,7 +68,12 @@
 				if (durationSeconds) args.push('-t', String(Math.ceil(durationSeconds)));
 				args.push('-vn', '-acodec', 'libmp3lame', '-ac', '1', '-ar', '16000', outputName);
 				const ret = await instance.exec(args);
-				if (ret !== 0) throw new Error('Conversion failed (exit code ' + ret + ')');
+				if (ret !== 0) {
+				const err = new Error('Conversion failed (exit code ' + ret + ')');
+				err.key = 'convert_failed';
+				err.arg = String(ret);
+				throw err;
+			}
 				const data = await instance.readFile(outputName);
 				const out = new File([data.buffer || data], outputName, { type: 'audio/mpeg' });
 				await instance.deleteFile(outputName).catch(() => undefined);

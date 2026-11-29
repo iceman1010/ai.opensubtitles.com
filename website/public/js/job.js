@@ -61,7 +61,7 @@
 		if (DEBUG) console.debug('[job-debug] poll response:', JSON.parse(JSON.stringify(response)));
 		} catch (e) {
 			if (e.auth) return;
-			stateEl.textContent = 'Connection problem — retrying…';
+			stateEl.textContent = JOB_I18N.state_retrying;
 			return schedule(POLL_MAX);
 		}
 
@@ -74,15 +74,15 @@
 
 		if (response.status === 'ERROR' || response.status === 'TIMEOUT') {
 			stopProcessing();
-			stateEl.textContent = response.status === 'TIMEOUT' ? 'Timed out' : 'Failed';
+			stateEl.textContent = response.status === 'TIMEOUT' ? JOB_I18N.state_timed_out : JOB_I18N.state_failed;
 			errorEl.hidden = false;
-			errorEl.textContent = (response.errors && response.errors.join(', ')) || 'The job failed.';
+			errorEl.textContent = (response.errors && response.errors.join(', ')) || JOB_I18N.failed_fallback;
 			return;
 		}
 
 		if (Date.now() - started > POLL_TIMEOUT) {
 			stopProcessing();
-			stateEl.textContent = 'Still processing — this page no longer updates automatically. Reload to check again.';
+			stateEl.textContent = JOB_I18N.state_still_processing;
 			return;
 		}
 
@@ -115,7 +115,7 @@
 	}
 
 	function renderComplete(data) {
-		stateEl.textContent = 'Completed';
+		stateEl.textContent = JOB_I18N.state_completed;
 		detailEl.hidden = false;
 
 		const nameEl = document.getElementById('job-file');
@@ -143,7 +143,7 @@
 				await window.AI.downloadFile(data.url, data.file_name);
 			} catch (e) {
 				qualityEl.hidden = false;
-				qualityEl.textContent = 'Download failed: ' + e.message;
+				qualityEl.textContent = JOB_I18N.download_failed.replace('{n}', e.message);
 			}
 			downloadButton.disabled = false;
 		});

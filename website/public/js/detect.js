@@ -9,10 +9,10 @@
 
 	function sizeCheck(file) {
 		if (file.size > WASM_LIMIT) {
-			return { ok: false, error: 'File is too large for browser processing (' + formatSize(file.size) + '). Maximum is 2GB. Please use the desktop app.' };
+			return { ok: false, errorKey: 'file_too_large', errorArg: formatSize(file.size) };
 		}
 		if (file.size > WASM_WARNING) {
-			return { ok: true, warning: 'Large file (' + formatSize(file.size) + '). Processing may take a while and use significant memory.' };
+			return { ok: true, warningKey: 'file_large', warningArg: formatSize(file.size) };
 		}
 		return { ok: true };
 	}
@@ -62,7 +62,7 @@
 			info = await window.MediaInfoService.analyze(file);
 		} catch (e) {
 			if (!isSubtitleExt) {
-				return { kind: 'unknown', ext: ext, message: 'Could not read this file (' + (e.message || 'unknown error') + ').' };
+				return { kind: 'unknown', ext: ext, messageKey: 'unreadable_file', messageArg: e.message || 'unknown error' };
 			}
 		}
 
@@ -76,10 +76,10 @@
 		}
 
 		if (info.hasAudio) return { kind: 'media', ext: ext, duration: info.duration, details: info.details };
-		if (info.hasVideo) return { kind: 'unsupported', ext: ext, message: 'This file has no audio track — nothing to transcribe.' };
-		if (info.hasImage) return { kind: 'unsupported', ext: ext, message: 'Images cannot be transcribed — please provide a video or audio file.' };
-		if (info.hasText) return { kind: 'unsupported', ext: ext, message: 'Subtitle content is handled by the translation flow — please use .srt or .vtt.' };
-		return { kind: 'unsupported', ext: ext, message: 'Unsupported file type: .' + ext };
+		if (info.hasVideo) return { kind: 'unsupported', ext: ext, messageKey: 'no_audio_track' };
+		if (info.hasImage) return { kind: 'unsupported', ext: ext, messageKey: 'images_unsupported' };
+		if (info.hasText) return { kind: 'unsupported', ext: ext, messageKey: 'text_needs_srt' };
+		return { kind: 'unsupported', ext: ext, messageKey: 'unsupported_type', messageArg: ext };
 	}
 
 	window.FileDetect = {

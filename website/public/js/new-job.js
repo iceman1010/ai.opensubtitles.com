@@ -45,6 +45,11 @@
 		Common.showError(errorBox, message);
 	}
 
+	function message(key, arg) {
+		const text = I18N[key] || key;
+		return arg === undefined || arg === null ? text : text.replace('{n}', arg);
+	}
+
 	let convertTimerId = null;
 
 	function startConvertTimer() {
@@ -117,7 +122,7 @@
 		duration = undefined;
 		currentChars = undefined;
 		detectResult.hidden = false;
-		detectResult.textContent = 'Inspecting ' + file.name + ' …';
+		detectResult.textContent = message('inspecting', file.name);
 
 		try {
 			const detection = await window.FileDetect.detect(file);
@@ -127,19 +132,19 @@
 			if (stats && isFinite(stats.characters)) currentChars = stats.characters;
 
 			if (currentKind === null) {
-				showError(detection.message || ('Unsupported file type: .' + detection.ext));
+				showError(detection.messageKey ? message(detection.messageKey, detection.messageArg) : message('unsupported_type', detection.ext));
 				return;
 			}
 
 			const size = window.FileDetect.sizeCheck(file);
 			if (!size.ok) {
-				detectResult.textContent = size.error;
+				detectResult.textContent = message(size.errorKey, size.errorArg);
 				return;
 			}
 
 			detectResult.textContent = detection.kind === 'subtitle'
-				? 'Subtitle file detected — configure the translation below.'
-				: 'Media file detected — configure the transcription below.' + (size.warning ? ' ' + size.warning : '');
+				? message('detected_subtitle')
+				: message('detected_media') + (size.warningKey ? ' ' + message(size.warningKey, size.warningArg) : '');
 
 			renderFileDetails(detection.details);
 			await showOptions(detection.kind);
@@ -147,7 +152,7 @@
 			else if (pendingHandoffLang) applyHandoffLanguage();
 			else detectSourceLanguage();
 		} catch (e) {
-			showError(e.message || 'Could not process this file.');
+			showError(e.message || message('process_failed'));
 		}
 	}
 
@@ -655,7 +660,7 @@
 			if (response && response.correlation_id) {
 				location.href = '/jobs/' + kind + '/' + encodeURIComponent(response.correlation_id);
 			} else {
-				showError((response && response.errors && response.errors.join(', ')) || 'Job submission failed.');
+				showError((response && response.errors && response.errors.join(', ')) || message('submit_failed'));
 				submitButton.disabled = false;
 			}
 		} catch (e) {
@@ -663,7 +668,7 @@
 			convertBox.hidden = true;
 			uploadBox.hidden = true;
 			const ambiguous = e && typeof e.status === 'number' && (e.status === 0 || e.status >= 500);
-			showError(ambiguous ? I18N.possibly_submitted : (e.message || 'Processing failed.'));
+			showError(ambiguous ? I18N.possibly_submitted : (e.key ? message(e.key, e.arg) : (e.message || message('processing_failed'))));
 			submitButton.disabled = false;
 		}
 	});
