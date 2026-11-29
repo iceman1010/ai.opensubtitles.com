@@ -212,6 +212,7 @@ section {
 .steps[data-steps-reveal].reveal-pending li.is-visible {
 	opacity: 1;
 	transition: opacity 400ms ease;
+	animation: nav-glow-pulse 0.9s ease-out 1;
 }
 
 
