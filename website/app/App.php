@@ -61,6 +61,7 @@ class App
             $bundles = [
                 'core-head' => ['common.js', 'config.js', 'api.js', 'auth.js'],
                 'core-tail' => ['theme-toggle.js', 'nav-menu.js', 'lang-select.js', 'cookie-consent.js', 'locale-prompt.js'],
+                'page-steps-reveal' => ['steps-reveal.js'],
                 'subsrt' => ['subsrt.iife.js'],
                 'page-search' => ['subtitle-viewer.js', 'preview-modal.js', 'search-page.js'],
                 'page-subtitle' => ['subtitle-viewer.js', 'preview-modal.js', 'subtitle-page.js'],
