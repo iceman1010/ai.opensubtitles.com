@@ -10,6 +10,7 @@
 	let balanceAsked = false;
 	let lastEstimateText = '';
 	let pendingHandoffLang = null;
+	let pendingHandoffTarget = null;
 
 	const DETECT_SECONDS = 240;
 
@@ -149,8 +150,11 @@
 			renderFileDetails(detection.details);
 			await showOptions(detection.kind);
 			if (detection.kind === 'media') showDetectConsent();
-			else if (pendingHandoffLang) applyHandoffLanguage();
-			else detectSourceLanguage();
+			else {
+				if (pendingHandoffLang) applyHandoffLanguage();
+				else detectSourceLanguage();
+				applyHandoffTarget();
+			}
 		} catch (e) {
 			showError(e.message || message('process_failed'));
 		}
@@ -599,6 +603,21 @@
 		submitButton.scrollIntoView({ behavior: 'smooth', block: 'center' });
 	}
 
+	function applyHandoffTarget() {
+		const code = pendingHandoffTarget;
+		pendingHandoffTarget = null;
+		if (!code) return;
+		const select = translateOptions.querySelectorAll('select[data-role="language"]')[1];
+		if (!select || !select.options.length) return;
+		const base = baseLanguage(code);
+		for (const option of select.options) {
+			if (option.value && baseLanguage(option.value) === base) {
+				select.value = option.value;
+				return;
+			}
+		}
+	}
+
 	submitButton.addEventListener('click', async () => {
 		if (!currentFile || !currentKind) return;
 		const langScope = currentKind === 'media' ? transcribeOptions : translateOptions;
@@ -687,6 +706,7 @@
 		}
 		if (!saved || !saved.content || !saved.name) return;
 		pendingHandoffLang = saved.lang || null;
+		pendingHandoffTarget = saved.to_lang || null;
 		onFile(new File([saved.content], saved.name, { type: 'text/plain' }));
 	})();
 })();

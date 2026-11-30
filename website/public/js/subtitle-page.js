@@ -2,6 +2,7 @@
 	const card = document.getElementById('subtitle-card');
 	let fileId = card.dataset.fileId;
 	const idKind = card.dataset.idKind === 'legacy' ? 'legacy' : 'file';
+	const targetLang = (new URLSearchParams(location.search).get('language') || '').trim();
 	const detail = document.getElementById('subtitle-detail');
 	const loading = document.getElementById('subtitle-loading');
 	const notFound = document.getElementById('subtitle-notfound');
@@ -75,7 +76,8 @@
 				sessionStorage.setItem('ai_newjob_pending', JSON.stringify({
 					name: fileName,
 					content: content,
-					lang: (item.attributes && item.attributes.language) || ''
+					lang: (item.attributes && item.attributes.language) || '',
+					to_lang: targetLang
 				}));
 				location.href = localePrefix() + '/new';
 			} catch (e) {

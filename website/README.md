@@ -156,10 +156,13 @@ file deployed next to `config.php` (not via git).
   `file_id` client-side) are render-only routes reusing the search/new-job
   pages; ids come from API responses (`feature_details.imdb_id`,
   `files[].file_id`, `attributes.legacy_subtitle_id`; public URL patterns
-  documented in `ui/md/search.md`). Cross-page state
+  documented in `ui/md/search.md`). The detail pages accept `?language={code}`
+  and carry it as `to_lang` inside `ai_newjob_pending` to preselect the
+  translation target language on /new. Cross-page state
   rides sessionStorage: `ai_resume_search` (search login-resume),
   `ai_subtitle_pending` + `ai_redirect_after_login` (anonymous detail-page
-  actions resume after login), `ai_newjob_pending` (Translate button hands
+  actions resume after login), `ai_newjob_pending` (`lang` = subtitle source
+  language, `to_lang` = requested target language; Translate button hands
   the subtitle to /new, which builds an in-memory File and skips AI language
   detection).
 - Local dev runs on whatever PHP is installed; production target is PHP 8.3+.

@@ -125,6 +125,11 @@ equivalent (the numeric form matches `feature_details.imdb_id` in API responses)
 `legacy_subtitle_id` is the `attributes.legacy_subtitle_id` from the search response
 (the classic opensubtitles.org id); both resolve to the same subtitle detail page.
 
+Both detail-page URLs accept an optional `?language={code}` query parameter, for
+example `https://ai.opensubtitles.com/search/legacy/13935180?language=de`. The code
+is carried into the translation flow and preselected as the target language on the
+new-job form when the visitor clicks Translate. Unknown codes are ignored.
+
 ## Notes
 
 - Search and download are free — no credits needed.
