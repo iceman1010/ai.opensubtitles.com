@@ -1,7 +1,7 @@
 <section class="page-head">
 	<h1>{{ @subtitle.h1 }}</h1>
 </section>
-<section class="card" id="subtitle-card" data-file-id="{{ @subtitle_file_id }}">
+<section class="card" id="subtitle-card" data-file-id="{{ @subtitle_file_id }}" data-id-kind="{{ @subtitle_id_kind }}">
 	<p id="subtitle-loading" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span></p>
 	<p id="subtitle-notfound" class="results-empty" role="status" hidden>{{ @subtitle.not_found }}</p>
 	<p id="subtitle-error" class="form-error" role="alert" hidden></p>

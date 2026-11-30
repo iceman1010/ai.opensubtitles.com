@@ -1,6 +1,7 @@
 (function () {
 	const card = document.getElementById('subtitle-card');
-	const fileId = card.dataset.fileId;
+	let fileId = card.dataset.fileId;
+	const idKind = card.dataset.idKind === 'legacy' ? 'legacy' : 'file';
 	const detail = document.getElementById('subtitle-detail');
 	const loading = document.getElementById('subtitle-loading');
 	const notFound = document.getElementById('subtitle-notfound');
@@ -166,7 +167,8 @@
 
 		frag.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
 		detail.replaceChildren(frag);
-		detail.dataset.fileId = file.file_id || fileId;
+		fileId = String(file.file_id || fileId);
+		detail.dataset.fileId = fileId;
 		detail.dataset.fileName = file.file_name || '';
 		detail.dataset.lang = a.language || '';
 		document.title = (fd.title || a.release || i18n.release) +
@@ -177,7 +179,8 @@
 
 	async function loadMeta() {
 		try {
-			const data = await AI.searchSubtitles({ file_id: fileId });
+			const params = idKind === 'legacy' ? { legacy_subtitle_id: fileId } : { file_id: fileId };
+			const data = await AI.searchSubtitles(params);
 			const items = (data && data.data) || [];
 			if (!items.length) {
 				notFound.hidden = false;

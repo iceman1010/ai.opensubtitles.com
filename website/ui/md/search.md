@@ -117,10 +117,13 @@ They are HTML pages of this website — for programmatic use, keep using the JSO
 | Search results for one movie/episode | `https://ai.opensubtitles.com/search/imdb/{imdb_id}` |
 | Episode search via the parent show | `https://ai.opensubtitles.com/search/imdb/parent/{imdb_id}` |
 | One subtitle's detail page | `https://ai.opensubtitles.com/search/file/{file_id}` |
+| One subtitle's detail page via legacy id | `https://ai.opensubtitles.com/search/legacy/{legacy_subtitle_id}` |
 
 `imdb_id` may be given with or without the `tt` prefix — `tt0133093` and `133093` are
 equivalent (the numeric form matches `feature_details.imdb_id` in API responses).
 `file_id` is the numeric `files[0].file_id` from the search response.
+`legacy_subtitle_id` is the `attributes.legacy_subtitle_id` from the search response
+(the classic opensubtitles.org id); both resolve to the same subtitle detail page.
 
 ## Notes
 

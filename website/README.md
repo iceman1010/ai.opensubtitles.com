@@ -150,10 +150,13 @@ file deployed next to `config.php` (not via git).
   scale both views.
 - Deep links & handoff state: `/search/imdb/{id}`, `/search/imdb/parent/{id}`
   (imdb_id with or without the `tt` prefix — normalized server-side in
-  `Search::deepLink()`) and `/search/file/{file_id}` (single-subtitle detail
-  page, noindex) are render-only routes reusing the search/new-job pages; ids
-  come from API responses (`feature_details.imdb_id`, `files[].file_id`;
-  public URL patterns documented in `ui/md/search.md`). Cross-page state
+  `Search::deepLink()`), `/search/file/{file_id}` (single-subtitle detail
+  page, noindex) and `/search/legacy/{legacy_subtitle_id}` (same detail page
+  keyed on the classic `attributes.legacy_subtitle_id`, resolved to the real
+  `file_id` client-side) are render-only routes reusing the search/new-job
+  pages; ids come from API responses (`feature_details.imdb_id`,
+  `files[].file_id`, `attributes.legacy_subtitle_id`; public URL patterns
+  documented in `ui/md/search.md`). Cross-page state
   rides sessionStorage: `ai_resume_search` (search login-resume),
   `ai_subtitle_pending` + `ai_redirect_after_login` (anonymous detail-page
   actions resume after login), `ai_newjob_pending` (Translate button hands

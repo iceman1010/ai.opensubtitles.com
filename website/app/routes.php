@@ -21,6 +21,7 @@ return [
     'GET /search/imdb/@id' => 'Controllers\Search->imdb',
     'GET /search/imdb/parent/@id' => 'Controllers\Search->imdbParent',
     'GET /search/file/@id' => 'Controllers\Search->file',
+    'GET /search/legacy/@legacy_subtitle_id' => 'Controllers\Search->legacy',
     'GET /jobs' => 'Controllers\Job->index',
     'GET /jobs/@type/@id' => 'Controllers\Job->show',
 ];
