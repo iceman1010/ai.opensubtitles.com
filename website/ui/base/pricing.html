@@ -44,7 +44,7 @@
 <check if="{{ @packages }}">
 	<section>
 		<h2>{{ @pricing.packages }}</h2>
-		<div class="packages">
+		<div class="packages pricing">
 			<repeat group="{{ @packages }}" value="{{ @pkg }}">
 				<div class="package-card">
 					<h3>{{ @pkg.name | esc }}</h3>

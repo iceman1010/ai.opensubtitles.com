@@ -1,0 +1,35 @@
+/* caption-light — credit packages (the buyable credit bundles)
+ * Shared by /pricing (server-rendered in pricing.html as .packages.pricing)
+ * and /buy (client-rendered by buy.js into #credit-packages). Source file:
+ * edits belong here, not in public/. Joined + minified server-side into
+ * /assets/css/caption-light/main.css (F3 route in app/App.php).
+ * File numbering = load order = cascade.
+ */
+
+.discount-badge {
+	align-self: flex-start;
+	font-size: var(--fs-xs);
+	font-weight: 700;
+	text-transform: uppercase;
+	border-radius: 4px;
+	padding: 0.15rem 0.5rem;
+	background: color-mix(in srgb, var(--ok) 15%, transparent);
+	color: var(--ok);
+}
+
+
+.discount-placeholder {
+	visibility: hidden;
+}
+
+
+.packages.pricing .package-card,
+#credit-packages .package-card {
+	text-align: center;
+}
+
+
+.packages.pricing .discount-badge,
+#credit-packages .discount-badge {
+	align-self: center;
+}

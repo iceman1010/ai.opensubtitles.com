@@ -14,17 +14,18 @@
 	background:var(--surface);
 	border:var(--border);
 	border-radius:var(--radius);
-	padding:1.75rem;
+	padding:  var(--gap);
 	box-shadow:var(--shadow);
 	display:flex;
 	flex-direction:column;
 }
 
+
 .package-card h3 {
 	margin:0 0 var(--gap-sm);
-	font-size:var(--fs-xl);
-	line-height:1.3;
-	min-height:2.6em;
+	font-size:var(--fs-xxl);
+	line-height: var(--gap);
+	min-height: var(--gap);
 	overflow-wrap:anywhere;
 }
 
@@ -34,11 +35,12 @@
 	-webkit-box-orient:vertical;
 	-webkit-line-clamp:3;
 	overflow:hidden;
+	height:calc(var(--gap) * 3);
 }
 
 .svc-meta {
-	margin:1.25rem 0 0;
-	padding-top:1rem;
+	margin: var(--gap-sm) 0 0;
+	padding-top: var(--gap-sm);
 	border-top:var(--border);
 	font-size:var(--fs-md);
 	flex-grow:1;
@@ -47,8 +49,12 @@
 	justify-content:flex-end;
 }
 
+.svc-meta p {
+	margin-top: var(--gap-xs);
+}
+
 .price {
-	font-size:1.7rem;
+	font-size:var(--fs-xxl);
 	font-weight:800;
 	margin:var(--gap-sm) 0 0;
 	font-variant-numeric:tabular-nums;

@@ -24,6 +24,7 @@
 	--border: 1px solid var(--line);
 	--gap: 1.5rem;
 	--gap-sm: calc(var(--gap) * 0.5);
+	--gap-xs: calc(var(--gap) * 0.25);
 	--fs-2xs: 0.72rem;
 	--fs-xs: 0.75rem;
 	--fs-sm: 0.8rem;
@@ -31,6 +32,7 @@
 	--fs-base: 0.9rem;
 	--fs-lg: 0.95rem;
 	--fs-xl: 1.05rem;
+	--fs-xxl: 1.50rem;
 	--h-base-width: 64rem;
 	--font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 	--font-mono: ui-monospace, monospace;

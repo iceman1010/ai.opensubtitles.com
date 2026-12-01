@@ -91,23 +91,6 @@
 }
 
 
-.discount-badge {
-	align-self: flex-start;
-	font-size: var(--fs-xs);
-	font-weight: 700;
-	text-transform: uppercase;
-	border-radius: 4px;
-	padding: 0.15rem 0.5rem;
-	background: color-mix(in srgb, var(--ok) 15%, transparent);
-	color: var(--ok);
-}
-
-
-.discount-placeholder {
-	visibility: hidden;
-}
-
-
 .big-number {
 	font-size: 2rem;
 	font-weight: 800;
