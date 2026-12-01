@@ -23,9 +23,14 @@
 		<p class="sub-meta" data-slot="meta"></p>
 		<p class="sub-chips" data-slot="chips"></p>
 		<p class="sub-uploader" data-slot="uploader"></p>
+		<div class="sub-translate" data-slot="translate" hidden>
+			<label class="sub-translate-field"><span data-slot="model_label"></span><select data-role="model" aria-describedby="subtitle-price-note"></select></label>
+			<label class="sub-translate-field"><span data-slot="to_label"></span><select data-role="to"></select></label>
+			<p id="subtitle-price-note" class="muted sub-price-note">{{ @subtitle.model_price_note }}</p>
+			<p class="sub-estimate" aria-live="polite" hidden></p>
+			<p class="sub-balance muted" hidden></p>
+		</div>
 		<div class="sub-actions">
-			<button class="btn btn-ghost btn-small" data-action="preview" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"></use></svg><span class="btn-label"></span></button>
-			<button class="btn btn-ghost btn-small" data-action="download" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"></use></svg><span class="btn-label"></span></button>
 			<button class="btn btn-primary btn-small" data-action="translate" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"></use></svg><span class="btn-label"></span></button>
 		</div>
 	</div>
@@ -60,6 +65,13 @@
 	data-cues="{{ @media.cues }}"
 	data-prev_match="{{ @media.prev_match }}"
 	data-next_match="{{ @media.next_match }}"
+	data-model="{{ @subtitle.model }}"
+	data-translate_to="{{ @subtitle.translate_to }}"
+	data-select_language="{{ @subtitle.select_language }}"
+	data-estimate="{{ @subtitle.estimate }}"
+	data-credits_word="{{ @subtitle.credits_word }}"
+	data-per_character="{{ @subtitle.per_character }}"
+	data-balance="{{ @subtitle.balance }}"
 ></div>
 
 <script src="/assets/js/page-subtitle.js?v={{ @js_v }}" defer></script>

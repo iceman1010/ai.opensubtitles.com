@@ -17,6 +17,12 @@
 	const fetchSubtitleContent = Common.fetchSubtitleContent;
 	const setButtonBusy = Common.setButtonBusy;
 	const localePrefix = Common.localePrefix;
+	const fillSelect = Common.fillSelect;
+	const apiIds = Common.apiIds;
+	const remapLanguage = Common.remapLanguage;
+	const fmtCredits = Common.fmtCredits;
+	let translateApi = '';
+	let priceIndex = null;
 
 	async function loadLanguages() {
 		try { await Common.loadLangNames(); } catch (e) {}
@@ -39,45 +45,17 @@
 	async function handleAction(item, action, button) {
 		if (!requireLogin(action)) return;
 		const fileName = subtitleFileName(item);
-		if (action === 'preview') {
-			setButtonBusy(button, true, i18n.loading_preview);
-			try {
-				const content = await fetchSubtitleContent(fileId);
-				PreviewModal.open(fileName, content, {
-					download: i18n.download,
-					close: i18n.close,
-					font_smaller: i18n.font_smaller,
-					font_larger: i18n.font_larger,
-					find_placeholder: i18n.find_placeholder,
-					find: i18n.find,
-					cues: i18n.cues,
-					prev_match: i18n.prev_match,
-					next_match: i18n.next_match
-				}, item.attributes.language);
-			} catch (e) {
-				Common.showError(errorBox, i18n.download_failed + ' ' + e.message);
-			} finally {
-				setButtonBusy(button, false);
-			}
-		} else if (action === 'download') {
-			setButtonBusy(button, true, i18n.downloading);
-			try {
-				const content = await fetchSubtitleContent(fileId);
-				AI.downloadText(content, fileName);
-			} catch (e) {
-				Common.showError(errorBox, i18n.download_failed + ' ' + e.message);
-			} finally {
-				setButtonBusy(button, false);
-			}
-		} else if (action === 'translate') {
+		if (action === 'translate') {
 			setButtonBusy(button, true, i18n.preparing);
 			try {
 				const content = await fetchSubtitleContent(fileId);
+				const toSelect = detail.querySelector('[data-role="to"]');
 				sessionStorage.setItem('ai_newjob_pending', JSON.stringify({
 					name: fileName,
 					content: content,
 					lang: (item.attributes && item.attributes.language) || '',
-					to_lang: targetLang
+					to_lang: (toSelect && toSelect.value) || targetLang,
+					model: translateApi || ''
 				}));
 				location.href = localePrefix() + '/new';
 			} catch (e) {
@@ -163,9 +141,11 @@
 			uploader.appendChild(link);
 		}
 
-		frag.querySelector('[data-action="preview"] .btn-label').textContent = i18n.preview;
-		frag.querySelector('[data-action="download"] .btn-label').textContent = i18n.download;
 		frag.querySelector('[data-action="translate"] .btn-label').textContent = i18n.translate;
+		const modelLabel = frag.querySelector('[data-slot="model_label"]');
+		if (modelLabel) modelLabel.textContent = i18n.model;
+		const toLabel = frag.querySelector('[data-slot="to_label"]');
+		if (toLabel) toLabel.textContent = i18n.translate_to;
 
 		frag.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
 		detail.replaceChildren(frag);
@@ -194,6 +174,90 @@
 		} finally {
 			loading.hidden = true;
 		}
+	}
+
+	async function loadToLanguages(api, preferredCode) {
+		const langs = await AI.languagesFor('translation', api);
+		const select = detail.querySelector('[data-role="to"]');
+		if (!select) return;
+		fillSelect(select, langs, 'language_code', 'language_name', remapLanguage(preferredCode, langs), i18n.select_language);
+		renderEstimate();
+	}
+
+	async function initTranslateOptions() {
+		if (!AI.loggedIn()) return;
+		const box = detail.querySelector('.sub-translate');
+		if (!box) return;
+		try {
+			const info = await AI.serviceInfo('translation');
+			const apis = apiIds(info.data.apis);
+			if (!apis.length) return;
+			const stored = AI.getConfig();
+			const lastApi = stored.lastApi;
+			if (targetLang) {
+				const order = (apis.includes(lastApi) ? [lastApi] : []).concat(apis.filter((a) => a !== lastApi));
+				translateApi = order[0];
+				for (const api of order) {
+					const langs = await AI.languagesFor('translation', api);
+					if (remapLanguage(targetLang, langs)) { translateApi = api; break; }
+				}
+			} else {
+				translateApi = apis.includes(lastApi) ? lastApi : apis[0];
+			}
+			const modelSelect = box.querySelector('[data-role="model"]');
+			fillSelect(modelSelect, apis.map((id) => ({ id: id, label: id })), 'id', 'label', translateApi, '');
+			modelSelect.addEventListener('change', () => {
+				translateApi = modelSelect.value;
+				loadToLanguages(translateApi, detail.querySelector('[data-role="to"]').value).then(loadEstimatePrice);
+			});
+			await loadToLanguages(translateApi, targetLang || stored.lastUsedLanguage);
+			loadEstimatePrice();
+			loadBalance();
+			box.hidden = false;
+		} catch (e) {}
+	}
+
+	async function loadEstimatePrice() {
+		if (priceIndex === null) {
+			try {
+				const info = await AI.servicesInfo();
+				const services = info.data && (info.data.services || info.data);
+				const map = {};
+				const list = services && services.Translation;
+				if (Array.isArray(list)) {
+					for (const item of list) {
+						if (item && item.name && isFinite(parseFloat(item.price))) map[item.name] = parseFloat(item.price);
+					}
+				}
+				priceIndex = map;
+			} catch (e) {
+				priceIndex = false;
+			}
+		}
+		renderEstimate();
+	}
+
+	function renderEstimate() {
+		const el = detail.querySelector('.sub-estimate');
+		if (!el) return;
+		const price = priceIndex && priceIndex[translateApi];
+		if (!price) {
+			el.hidden = true;
+			return;
+		}
+		el.hidden = false;
+		el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(price) + ' ' + i18n.credits_word + ' / ' + i18n.per_character;
+	}
+
+	function loadBalance() {
+		const el = detail.querySelector('.sub-balance');
+		if (!el) return;
+		AI.getCredits().then((result) => {
+			if (result && result.success) {
+				el.textContent = i18n.balance + ': ' + fmtCredits(result.credits || 0) + ' ' + i18n.credits_word;
+				el.hidden = false;
+			}
+		}).catch(() => {});
 	}
 
 	function resumePending() {
@@ -254,5 +318,5 @@
 
 	loadLanguages();
 	bind();
-	loadLanguages().then(loadMeta).then(resumePending);
+	loadLanguages().then(loadMeta).then(resumePending).then(initTranslateOptions);
 })();

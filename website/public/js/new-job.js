@@ -11,6 +11,11 @@
 	let lastEstimateText = '';
 	let pendingHandoffLang = null;
 	let pendingHandoffTarget = null;
+	let pendingHandoffModel = null;
+
+	const fillSelect = Common.fillSelect;
+	const apiIds = Common.apiIds;
+	const fmtCredits = Common.fmtCredits;
 
 	const DETECT_SECONDS = 240;
 
@@ -160,32 +165,6 @@
 		}
 	}
 
-	function fillSelect(select, items, valueKey, labelKey, preferred, placeholder) {
-		select.innerHTML = '';
-		if (placeholder) {
-			const ph = document.createElement('option');
-			ph.value = '';
-			ph.textContent = placeholder;
-			select.appendChild(ph);
-		}
-		for (const item of items) {
-			const option = document.createElement('option');
-			option.value = item[valueKey];
-			option.textContent = item[labelKey];
-			select.appendChild(option);
-		}
-		if (preferred && select.querySelector('option[value="' + preferred + '"]')) select.value = preferred;
-		else if (placeholder) select.value = '';
-	}
-
-	function apiIds(apis) {
-		if (Array.isArray(apis)) return apis.map((a) => typeof a === 'string' ? a : a.name || a.id).filter(Boolean);
-		if (apis && typeof apis === 'object') {
-			return Object.keys(apis).map((key) => apis[key] && apis[key].name ? apis[key].name : key);
-		}
-		return [];
-	}
-
 	async function showOptions(kind) {
 		const info = await window.AI.serviceInfo(kind === 'subtitle' ? 'translation' : 'transcription');
 		const apis = apiIds(info.data.apis);
@@ -196,8 +175,11 @@
 		if (kind === 'subtitle') {
 			transcribeOptions.hidden = true;
 			translateOptions.hidden = false;
+			const handoffApi = pendingHandoffModel && apis.includes(pendingHandoffModel) ? pendingHandoffModel : null;
+			pendingHandoffModel = null;
+			const preApi = handoffApi || (apis.includes(lastApi) ? lastApi : apis[0]);
 			const modelSelect = translateOptions.querySelector('select[name="model"]');
-			fillSelect(modelSelect, apis.map((id) => ({ id: id, label: id })), 'id', 'label', apis.includes(lastApi) ? lastApi : apis[0]);
+			fillSelect(modelSelect, apis.map((id) => ({ id: id, label: id })), 'id', 'label', preApi);
 			await loadLanguages(modelSelect.value, lastLanguage);
 
 			modelSelect.onchange = async () => {
@@ -259,10 +241,6 @@
 				renderEstimate();
 			}
 		}).catch(() => {});
-	}
-
-	function fmtCredits(value) {
-		return value.toFixed(5).replace(/0+$/, '').replace(/\.$/, '');
 	}
 
 	function currentEstimate() {
@@ -405,17 +383,8 @@
 		}
 	});
 
-	function baseLanguage(code) {
-		return String(code || '').split(/[-_]/)[0].toLowerCase();
-	}
-
-	function remapLanguage(code, languages) {
-		if (!code) return '';
-		if (languages.some((l) => l.language_code === code)) return code;
-		const base = baseLanguage(code);
-		const hit = languages.find((l) => baseLanguage(l.language_code) === base);
-		return hit ? hit.language_code : '';
-	}
+	const baseLanguage = Common.baseLanguage;
+	const remapLanguage = Common.remapLanguage;
 
 	const esc = Common.esc;
 
@@ -707,6 +676,7 @@
 		if (!saved || !saved.content || !saved.name) return;
 		pendingHandoffLang = saved.lang || null;
 		pendingHandoffTarget = saved.to_lang || null;
+		pendingHandoffModel = saved.model || null;
 		onFile(new File([saved.content], saved.name, { type: 'text/plain' }));
 	})();
 })();

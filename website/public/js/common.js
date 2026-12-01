@@ -216,6 +216,48 @@
 		throw new Error('No subtitle content in response');
 	}
 
+	function fillSelect(select, items, valueKey, labelKey, preferred, placeholder) {
+		select.innerHTML = '';
+		if (placeholder) {
+			const ph = document.createElement('option');
+			ph.value = '';
+			ph.textContent = placeholder;
+			select.appendChild(ph);
+		}
+		for (const item of items) {
+			const option = document.createElement('option');
+			option.value = item[valueKey];
+			option.textContent = item[labelKey];
+			select.appendChild(option);
+		}
+		if (preferred && select.querySelector('option[value="' + preferred + '"]')) select.value = preferred;
+		else if (placeholder) select.value = '';
+	}
+
+	function apiIds(apis) {
+		if (Array.isArray(apis)) return apis.map((a) => typeof a === 'string' ? a : a.name || a.id).filter(Boolean);
+		if (apis && typeof apis === 'object') {
+			return Object.keys(apis).map((key) => apis[key] && apis[key].name ? apis[key].name : key);
+		}
+		return [];
+	}
+
+	function baseLanguage(code) {
+		return String(code || '').split(/[-_]/)[0].toLowerCase();
+	}
+
+	function remapLanguage(code, languages) {
+		if (!code) return '';
+		if (languages.some((l) => l.language_code === code)) return code;
+		const base = baseLanguage(code);
+		const hit = languages.find((l) => baseLanguage(l.language_code) === base);
+		return hit ? hit.language_code : '';
+	}
+
+	function fmtCredits(value) {
+		return value.toFixed(5).replace(/0+$/, '').replace(/\.$/, '');
+	}
+
 	window.Common = {
 		el: el,
 		i18n: i18n,
@@ -240,6 +282,11 @@
 		loadLangNames: loadLangNames,
 		posterUrlFor: posterUrlFor,
 		posterBox: posterBox,
-		fetchSubtitleContent: fetchSubtitleContent
+		fetchSubtitleContent: fetchSubtitleContent,
+		fillSelect: fillSelect,
+		apiIds: apiIds,
+		baseLanguage: baseLanguage,
+		remapLanguage: remapLanguage,
+		fmtCredits: fmtCredits
 	};
 })();

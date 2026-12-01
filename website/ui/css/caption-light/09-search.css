@@ -214,6 +214,52 @@
 	gap: 0.5rem;
 	margin-top: var(--gap-sm);
 	flex-wrap: wrap;
+	justify-content: center;
+}
+
+
+#subtitle-detail .feature-poster {
+	width: 96px;
+}
+
+
+.sub-translate {
+	display: grid;
+	gap: var(--gap-sm);
+	margin-top: var(--gap-sm);
+	padding-top: var(--gap-sm);
+	border-top: var(--border);
+}
+
+
+.sub-translate-field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	font-size: var(--fs-sm);
+	color: var(--ink-soft);
+}
+
+
+.sub-translate-field select {
+	max-width: 100%;
+}
+
+
+.sub-price-note {
+	margin: 0;
+	font-size: var(--fs-sm);
+}
+
+
+.sub-estimate {
+	margin: 0;
+	font-weight: 600;
+}
+
+
+.sub-balance {
+	margin: 0;
 }
 
 
