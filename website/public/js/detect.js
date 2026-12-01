@@ -86,6 +86,7 @@
 		detect,
 		extOf,
 		sizeCheck,
-		formatSize
+		formatSize,
+		subtitleStats
 	};
 })();

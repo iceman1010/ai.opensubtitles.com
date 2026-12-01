@@ -21,8 +21,32 @@
 	const apiIds = Common.apiIds;
 	const remapLanguage = Common.remapLanguage;
 	const fmtCredits = Common.fmtCredits;
+	const FileDetect = window.FileDetect;
 	let translateApi = '';
 	let priceIndex = null;
+	let subtitleChars = null;
+	let contentPromise = null;
+
+	function loadContent() {
+		if (!contentPromise) {
+			contentPromise = fetchSubtitleContent(fileId).catch((e) => {
+				contentPromise = null;
+				throw e;
+			});
+		}
+		return contentPromise;
+	}
+
+	async function countCharacters() {
+		try {
+			const content = await loadContent();
+			const stats = await FileDetect.subtitleStats(new File([content], 'subtitle.srt'));
+			subtitleChars = stats && isFinite(stats.characters) ? stats.characters : null;
+		} catch (e) {
+			subtitleChars = null;
+		}
+		renderEstimate();
+	}
 
 	async function loadLanguages() {
 		try { await Common.loadLangNames(); } catch (e) {}
@@ -48,7 +72,7 @@
 		if (action === 'translate') {
 			setButtonBusy(button, true, i18n.preparing);
 			try {
-				const content = await fetchSubtitleContent(fileId);
+				const content = await loadContent();
 				const toSelect = detail.querySelector('[data-role="to"]');
 				sessionStorage.setItem('ai_newjob_pending', JSON.stringify({
 					name: fileName,
@@ -185,7 +209,6 @@
 	}
 
 	async function initTranslateOptions() {
-		if (!AI.loggedIn()) return;
 		const box = detail.querySelector('.sub-translate');
 		if (!box) return;
 		try {
@@ -212,6 +235,7 @@
 			});
 			await loadToLanguages(translateApi, targetLang || stored.lastUsedLanguage);
 			loadEstimatePrice();
+			countCharacters();
 			loadBalance();
 			box.hidden = false;
 		} catch (e) {}
@@ -246,10 +270,15 @@
 			return;
 		}
 		el.hidden = false;
-		el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(price) + ' ' + i18n.credits_word + ' / ' + i18n.per_character;
+		if (subtitleChars !== null) {
+			el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(Math.ceil(subtitleChars * price)) + ' ' + i18n.credits_word;
+		} else {
+			el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(price) + ' ' + i18n.credits_word + ' / ' + i18n.per_character;
+		}
 	}
 
 	function loadBalance() {
+		if (!AI.loggedIn()) return;
 		const el = detail.querySelector('.sub-balance');
 		if (!el) return;
 		AI.getCredits().then((result) => {

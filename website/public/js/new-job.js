@@ -12,6 +12,7 @@
 	let pendingHandoffLang = null;
 	let pendingHandoffTarget = null;
 	let pendingHandoffModel = null;
+	let handoffAutoSubmit = false;
 
 	const fillSelect = Common.fillSelect;
 	const apiIds = Common.apiIds;
@@ -159,6 +160,12 @@
 				if (pendingHandoffLang) applyHandoffLanguage();
 				else detectSourceLanguage();
 				applyHandoffTarget();
+				if (handoffAutoSubmit) {
+					handoffAutoSubmit = false;
+					setTimeout(() => {
+						if (!translateOptions.hidden && !submitButton.disabled) submitButton.click();
+					}, 1000);
+				}
 			}
 		} catch (e) {
 			showError(e.message || message('process_failed'));
@@ -677,6 +684,7 @@
 		pendingHandoffLang = saved.lang || null;
 		pendingHandoffTarget = saved.to_lang || null;
 		pendingHandoffModel = saved.model || null;
+		handoffAutoSubmit = true;
 		onFile(new File([saved.content], saved.name, { type: 'text/plain' }));
 	})();
 })();

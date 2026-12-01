@@ -157,16 +157,18 @@ file deployed next to `config.php` (not via git).
   pages; ids come from API responses (`feature_details.imdb_id`,
   `files[].file_id`, `attributes.legacy_subtitle_id`; public URL patterns
   documented in `ui/md/search.md`). The detail pages accept `?language={code}`;
-  logged-in visitors get an on-page translate-options block (model select
+  every visitor gets an on-page translate-options block (model select
   preselected to one supporting the requested language, target-language select,
-  per-character cost estimate) and the choices ride as `model` + `to_lang` inside
-  `ai_newjob_pending` to preselect /new; anonymous visitors carry the code through
-  login. Cross-page state
+  cost estimate — balance and the whole-file total need a login) and the choices
+  ride as `model` + `to_lang` inside
+  `ai_newjob_pending` to preselect /new; anonymous visitors are sent to login on
+  Translate and the code carries through. Cross-page state
   rides sessionStorage: `ai_resume_search` (search login-resume),
   `ai_subtitle_pending` + `ai_redirect_after_login` (anonymous detail-page
   actions resume after login), `ai_newjob_pending` (`lang` = subtitle source
   language, `to_lang` = requested target language, `model` = translation
   engine; Translate button hands
   the subtitle to /new, which builds an in-memory File and skips AI language
-  detection).
+  detection; handoff arrivals auto-press the submit button one second after
+  the form is ready — stash-less visits are never affected).
 - Local dev runs on whatever PHP is installed; production target is PHP 8.3+.

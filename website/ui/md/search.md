@@ -126,13 +126,15 @@ equivalent (the numeric form matches `feature_details.imdb_id` in API responses)
 (the classic opensubtitles.org id); both resolve to the same subtitle detail page.
 
 Both detail-page URLs accept an optional `?language={code}` query parameter, for
-example `https://ai.opensubtitles.com/search/legacy/13935180?language=de`. Logged-in
-visitors see a translate-options block on the page itself — translation model
-(preselected to a model that supports the requested language) and target language —
-plus the per-character cost estimate for the selected model; clicking Translate
-carries both choices to the new-job form. For anonymous visitors the code rides
-through the login round-trip and is preselected there. Unknown codes are ignored
-silently.
+example `https://ai.opensubtitles.com/search/legacy/13935180?language=de`. Every
+visitor sees a translate-options block on the page itself — translation model
+(preselected to one that supports the requested language), target language, and
+the cost estimate for the selected model. Logged-in visitors additionally see
+their credit balance and the estimated total for the whole file (counting the
+characters uses the token-gated download endpoint, so anonymous visitors get the
+per-character rate). Clicking Translate carries model, source and target language
+to the new-job form; anonymous visitors are asked to log in first and the handoff
+continues afterwards. Unknown codes are ignored silently.
 
 ## Notes
 
