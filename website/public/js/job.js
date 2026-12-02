@@ -171,7 +171,7 @@
 				qualityNoteEl.hidden = false;
 			}
 			if (!passed && data.quality_refund > 0) {
-				setTimeout(() => animateRefund(priceEl, leftEl, Number(data.total_price || 0), Number(data.credits_left || 0), Number(data.quality_refund)), REFUND_DELAY);
+				animateRefund(priceEl, leftEl, Number(data.total_price || 0), Number(data.credits_left || 0), Number(data.quality_refund));
 			}
 		}
 
