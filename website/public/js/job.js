@@ -3,6 +3,11 @@
 
 	const DEBUG = window.SITE.debug;
 
+	const I18N = window.JOB_I18N || {};
+	function t(key) {
+		return (typeof I18N[key] === 'string' && I18N[key]) || key;
+	}
+
 	const root = document.getElementById('job-status-card');
 	if (!root) return;
 
@@ -95,7 +100,7 @@
 		if (DEBUG) console.debug('[job-debug] poll response:', JSON.parse(JSON.stringify(response)));
 		} catch (e) {
 			if (e.auth) return;
-			stateEl.textContent = JOB_I18N.state_retrying;
+			stateEl.textContent = t('state_retrying');
 			return schedule(POLL_MAX);
 		}
 
@@ -108,15 +113,15 @@
 
 		if (response.status === 'ERROR' || response.status === 'TIMEOUT') {
 			stopProcessing();
-			stateEl.textContent = response.status === 'TIMEOUT' ? JOB_I18N.state_timed_out : JOB_I18N.state_failed;
+			stateEl.textContent = response.status === 'TIMEOUT' ? t('state_timed_out') : t('state_failed');
 			errorEl.hidden = false;
-			errorEl.textContent = (response.errors && response.errors.join(', ')) || JOB_I18N.failed_fallback;
+			errorEl.textContent = (response.errors && response.errors.join(', ')) || t('failed_fallback');
 			return;
 		}
 
 		if (Date.now() - started > POLL_TIMEOUT) {
 			stopProcessing();
-			stateEl.textContent = JOB_I18N.state_still_processing;
+			stateEl.textContent = t('state_still_processing');
 			return;
 		}
 
@@ -149,7 +154,7 @@
 	}
 
 	function renderComplete(data) {
-		stateEl.textContent = JOB_I18N.state_completed;
+		stateEl.textContent = t('state_completed');
 		detailEl.hidden = false;
 
 		const nameEl = document.getElementById('job-file');
@@ -160,60 +165,78 @@
 		if (leftEl) leftEl.textContent = data.credits_left !== undefined ? data.credits_left : '–';
 
 		if (data.quality) {
-			qualityEl.hidden = false;
-			const passed = data.quality.valid === true;
-			qualityEl.textContent = passed
-				? JOB_I18N.quality_pass
-				: JOB_I18N.quality_fail.replace('{n}', String(data.quality_refund || 0));
-			qualityEl.classList.add(passed ? 'quality-pass' : 'quality-fail');
-			if (!passed && qualityNoteEl) {
-				qualityNoteEl.textContent = JOB_I18N.quality_fail_note;
-				qualityNoteEl.hidden = false;
-			}
-			if (!passed && data.quality_refund > 0) {
-				animateRefund(priceEl, leftEl, Number(data.total_price || 0), Number(data.credits_left || 0), Number(data.quality_refund));
+			try {
+				qualityEl.hidden = false;
+				const passed = data.quality.valid === true;
+				qualityEl.textContent = passed
+					? t('quality_pass')
+					: t('quality_fail').replace('{n}', String(data.quality_refund || 0));
+				qualityEl.classList.add(passed ? 'quality-pass' : 'quality-fail');
+				if (!passed && qualityNoteEl) {
+					qualityNoteEl.textContent = t('quality_fail_note');
+					qualityNoteEl.hidden = false;
+				}
+				if (!passed && data.quality_refund > 0) {
+					animateRefund(priceEl, leftEl, Number(data.total_price || 0), Number(data.credits_left || 0), Number(data.quality_refund));
+				}
+			} catch (e) {
+				console.error('[job] quality render failed:', e);
 			}
 		}
 
-		if (data.readability) renderReadability(data.readability);
-
-		downloadButton.hidden = false;
-		downloadButton.addEventListener('click', async () => {
-			downloadButton.disabled = true;
+		if (data.readability) {
 			try {
-				await window.AI.downloadFile(data.url, data.file_name);
+				renderReadability(data.readability);
 			} catch (e) {
-				qualityEl.hidden = false;
-				qualityEl.textContent = JOB_I18N.download_failed.replace('{n}', e.message);
+				console.error('[job] readability render failed:', e);
 			}
-			downloadButton.disabled = false;
-		});
+		}
 
-		previewButton.hidden = false;
-		previewButton.addEventListener('click', async () => {
-			previewButton.disabled = true;
-			try {
-				const content = await window.AI.fileText(data.url);
-				PreviewModal.open(data.file_name, content, {
-					download: JOB_I18N.download,
-					close: JOB_I18N.close,
-					font_smaller: JOB_I18N.font_smaller,
-					font_larger: JOB_I18N.font_larger,
-					find_placeholder: JOB_I18N.find_placeholder,
-					find: JOB_I18N.find,
-					cues: JOB_I18N.cues,
-					prev_match: JOB_I18N.prev_match,
-					next_match: JOB_I18N.next_match
-				});
-			} catch (e) {
-				if (!e.auth) {
-					errorEl.hidden = false;
-					errorEl.textContent = JOB_I18N.preview_failed + ': ' + e.message;
+		try {
+			downloadButton.hidden = false;
+			downloadButton.addEventListener('click', async () => {
+				downloadButton.disabled = true;
+				try {
+					await window.AI.downloadFile(data.url, data.file_name);
+				} catch (e) {
+					qualityEl.hidden = false;
+					qualityEl.textContent = t('download_failed').replace('{n}', e.message);
 				}
-			} finally {
-				previewButton.disabled = false;
-			}
-		});
+				downloadButton.disabled = false;
+			});
+		} catch (e) {
+			console.error('[job] download wiring failed:', e);
+		}
+
+		try {
+			previewButton.hidden = false;
+			previewButton.addEventListener('click', async () => {
+				previewButton.disabled = true;
+				try {
+					const content = await window.AI.fileText(data.url);
+					PreviewModal.open(data.file_name, content, {
+						download: t('download'),
+						close: t('close'),
+						font_smaller: t('font_smaller'),
+						font_larger: t('font_larger'),
+						find_placeholder: t('find_placeholder'),
+						find: t('find'),
+						cues: t('cues'),
+						prev_match: t('prev_match'),
+						next_match: t('next_match')
+					});
+				} catch (e) {
+					if (!e.auth) {
+						errorEl.hidden = false;
+						errorEl.textContent = t('preview_failed') + ': ' + e.message;
+					}
+				} finally {
+					previewButton.disabled = false;
+				}
+			});
+		} catch (e) {
+			console.error('[job] preview wiring failed:', e);
+		}
 	}
 
 	function renderReadability(r) {
@@ -222,16 +245,16 @@
 		readabilitySummary.innerHTML = '';
 		readabilityProblems.innerHTML = '';
 
-		const t = r.thresholds || {};
-		const maxCpsOver = typeof r.max_cps === 'number' && typeof t.max_cps === 'number' && r.max_cps > t.max_cps;
-		const maxCplOver = typeof r.max_cpl === 'number' && typeof t.max_cpl === 'number' && r.max_cpl > t.max_cpl;
+		const th = r.thresholds || {};
+		const maxCpsOver = typeof r.max_cps === 'number' && typeof th.max_cps === 'number' && r.max_cps > th.max_cps;
+		const maxCplOver = typeof r.max_cpl === 'number' && typeof th.max_cpl === 'number' && r.max_cpl > th.max_cpl;
 
 		const stats = [
-			[JOB_I18N.captions, fmt(r.captions), false],
-			[JOB_I18N.analyzed, fmt(r.analyzed), false],
-			[JOB_I18N.avg_speed, fmt(r.avg_cps) + ' cps', false],
-			[JOB_I18N.max_speed, fmt(r.max_cps) + ' cps', maxCpsOver],
-			[JOB_I18N.longest_line, fmt(r.max_cpl) + ' chars', maxCplOver]
+			[t('captions'), fmt(r.captions), false],
+			[t('analyzed'), fmt(r.analyzed), false],
+			[t('avg_speed'), fmt(r.avg_cps) + ' cps', false],
+			[t('max_speed'), fmt(r.max_cps) + ' cps', maxCpsOver],
+			[t('longest_line'), fmt(r.max_cpl) + ' chars', maxCplOver]
 		];
 		for (const [label, value, over] of stats) {
 			const chip = el('div', 'stat-chip' + (over ? ' over-limit' : ''));
@@ -240,26 +263,26 @@
 			readabilityStats.appendChild(chip);
 		}
 
-		readabilityLimits.textContent = JOB_I18N.limits + ': ' +
-			fmt(t.max_cps) + ' cps · ' + fmt(t.max_cpl) + ' ' + JOB_I18N.chars_line + ' · ' +
-			fmt(t.max_lines) + ' ' + JOB_I18N.lines;
+		readabilityLimits.textContent = t('limits') + ': ' +
+			fmt(th.max_cps) + ' cps · ' + fmt(th.max_cpl) + ' ' + t('chars_line') + ' · ' +
+			fmt(th.max_lines) + ' ' + t('lines');
 
 		const byType = r.problems_by_type || {};
 		const typeEntries = Object.entries(byType).filter(([, count]) => count > 0);
 		const total = typeEntries.reduce((sum, [, count]) => sum + count, 0);
 
 		if (total === 0) {
-			readabilitySummary.appendChild(el('p', 'quality-pass', JOB_I18N.no_problems));
+			readabilitySummary.appendChild(el('p', 'quality-pass', t('no_problems')));
 			readabilityDetails.hidden = true;
 			return;
 		}
 
 		readabilitySummary.appendChild(el('p', 'read-issues-line',
-			total + ' ' + JOB_I18N.issues_total));
+			total + ' ' + t('issues_total')));
 
 		for (const [type, count] of typeEntries) {
 			readabilitySummary.appendChild(el('span', 'issue-chip',
-				(JOB_I18N[type] || type) + ': ' + count));
+				t(type) + ': ' + count));
 		}
 
 		const problems = r.problems || [];
@@ -304,7 +327,7 @@
 		rt.dir = 'ltr';
 		meta.appendChild(rt);
 		if (typeof p.duration_seconds === 'number') meta.appendChild(el('span', null, fmt(p.duration_seconds) + 's'));
-		if (typeof p.chars === 'number') meta.appendChild(el('span', null, p.chars + ' ' + JOB_I18N.chars));
+		if (typeof p.chars === 'number') meta.appendChild(el('span', null, p.chars + ' ' + t('chars')));
 		if (typeof p.cps === 'number') meta.appendChild(el('span', null, fmt(p.cps) + ' cps'));
 
 		row.appendChild(meta);
@@ -319,8 +342,8 @@
 		for (const issue of p.issues || []) {
 			const unit = issue.type === 'reading_speed' ? ' cps' : '';
 			issues.appendChild(el('span', 'issue-chip sev-' + (issue.severity === 'critical' ? 'critical' : 'minor'),
-				(JOB_I18N[issue.type] || issue.type) + ': ' + fmt(issue.value) + unit +
-				' (' + JOB_I18N.limit + ' ' + fmt(issue.limit) + unit + ')'));
+				t(issue.type) + ': ' + fmt(issue.value) + unit +
+				' (' + t('limit') + ' ' + fmt(issue.limit) + unit + ')'));
 		}
 		if (issues.childNodes.length) row.appendChild(issues);
 
@@ -329,5 +352,5 @@
 
 	window.AI.renderReadability = renderReadability;
 
-	poll();
+	poll().catch((e) => console.error('[job] poll crashed:', e));
 })();
