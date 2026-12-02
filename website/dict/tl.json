@@ -473,7 +473,7 @@
   "pricing.quality_note": "Ang mga pagsasalin lamang na pumasa sa awtomatikong quality check ang sinisingil — ang mga bumagsak na pagsasalin ay dine-deliver pa rin at awtomatikong ibinabalik.",
   "job.quality_pass": "Pumasa sa quality check",
   "job.quality_fail": "Bumagsak sa quality check — {n} credit ibinalik",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Maaari pa rin i-download nang buo ang file. Dahil hindi ito nakapasa sa aming mga pamantayan sa kalidad, sagot namin ito — kung gusto mo ng mas magandang resulta, patakbuhin lang muli ang trabaho.",
   "job.state_completed": "Tapos na",
   "job.state_failed": "Nabigo",
   "job.state_timed_out": "Nag-time out",

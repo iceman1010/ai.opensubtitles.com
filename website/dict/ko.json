@@ -473,7 +473,7 @@
   "pricing.quality_note": "품질 검사에 통과한 번역 자막에 대해서만 요금이 청구됩니다. 불합격 시 파일은 무료로 제공되며 크레딧은 환불됩니다.",
   "job.quality_pass": "품질 검사를 통과했습니다",
   "job.quality_fail": "품질 검사 불합격: {n} 크레딧이 환불되었습니다",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "파일은 여전히 완전히 다운로드할 수 있습니다. 품질 기준을 충족하지 못했기 때문에 이 작업은 무료로 제공됩니다. 더 나은 결과를 원하시면 작업을 다시 실행해 주세요.",
   "job.state_completed": "완료",
   "job.state_failed": "실패",
   "job.state_timed_out": "시간 초과",

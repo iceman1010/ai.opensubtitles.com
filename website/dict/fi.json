@@ -473,7 +473,7 @@
   "pricing.quality_note": "Maksu vain käännöksistä, jotka läpäisevät laatukontrollin. Jos epäonnistuvat, tiedosto on ilmainen ja kreditit palautetaan.",
   "job.quality_pass": "Laatukontrolli läpäisty",
   "job.quality_fail": "{n} kredittiä palautettu (laatukontrolli epäonnistui)",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Voit edelleen ladata tiedoston kokonaan. Koska se ei läpäissyt laatuvaatimuksiamme, tämä työ on maksuton — jos haluat paremman lopputuloksen, suorita työ yksinkertaisesti uudelleen.",
   "job.state_completed": "Valmis",
   "job.state_failed": "Epäonnistui",
   "job.state_timed_out": "Aikakatkaisu",

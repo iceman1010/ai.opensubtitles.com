@@ -473,7 +473,7 @@
   "pricing.quality_note": "僅對通過自動品質檢查的翻譯收費 —— 未通過的翻譯仍會交付並自動退款。",
   "job.quality_pass": "品質檢查通過",
   "job.quality_fail": "品質檢查未通過 —— 已退還 {n} 點數",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "檔案仍然可以完整下載。由於未通過我們的品質標準，本次工作免費。如果您想要更好的結果，只需重新執行工作即可。",
   "job.state_completed": "已完成",
   "job.state_failed": "失敗",
   "job.state_timed_out": "逾時",

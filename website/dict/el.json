@@ -473,7 +473,7 @@
   "pricing.quality_note": "Χρεώνεστε μόνο για μεταφράσεις που περνούν τον έλεγχο ποιότητας. Αν αποτύχουν, το αρχείο είναι δωρεάν και τα πιστώματα επιστρέφονται.",
   "job.quality_pass": "Ο έλεγχος ποιότητας πέτυχε",
   "job.quality_fail": "{n} πιστώματα επιστράφηκαν (ο έλεγχος ποιότητας απέτυχε)",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Το αρχείο εξακολουθεί να είναι πλήρως διαθέσιμο για λήψη. Επειδή δεν ανταποκρίθηκε στα πρότυπα ποιότητάς μας, αυτή η εργασία είναι σε βάρος μας — αν θέλετε καλύτερο αποτέλεσμα, απλώς εκτελέστε την εργασία ξανά.",
   "job.state_completed": "Ολοκληρώθηκε",
   "job.state_failed": "Απέτυχε",
   "job.state_timed_out": "Λήξη χρόνου",

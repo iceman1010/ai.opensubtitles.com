@@ -473,7 +473,7 @@
   "pricing.quality_note": "Arve esitatakse ainult automaatse kvaliteedikontrolli läbinud tõlgete eest — läbikukkunud tõlked tarnitakse siiski ja tagastatakse automaatselt.",
   "job.quality_pass": "Kvaliteedikontroll läbitud",
   "job.quality_fail": "Kvaliteedikontroll läbi kukkunud — tagastatud {n} krediiti",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Fail on endiselt täielikult allalaaditav. Kuna see ei vasta meie kvaliteedistandarditele, on see meie arvel — kui soovite paremat tulemust, käivitage töö lihtsalt uuesti.",
   "job.state_completed": "Lõpetatud",
   "job.state_failed": "Ebaõnnestus",
   "job.state_timed_out": "Ajalõpp",

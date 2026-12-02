@@ -473,7 +473,7 @@
   "pricing.quality_note": "Apenas traduções aprovadas na verificação automática de qualidade são cobradas — traduções reprovadas são entregues mesmo assim e reembolsadas automaticamente.",
   "job.quality_pass": "Verificação de qualidade aprovada",
   "job.quality_fail": "Verificação de qualidade reprovada — {n} créditos reembolsados",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "O arquivo continua totalmente disponível para download. Como não passou pelos nossos padrões de qualidade, essa fica por nossa conta — se quiser um resultado melhor, é só executar o trabalho de novo.",
   "job.state_completed": "Concluído",
   "job.state_failed": "Falhou",
   "job.state_timed_out": "Tempo esgotado",

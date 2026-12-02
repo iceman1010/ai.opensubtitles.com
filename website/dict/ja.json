@@ -473,7 +473,7 @@
   "pricing.quality_note": "品質チェックに合格した字幕翻訳のみに課金されます。不合格の場合はファイルを無料で提供し、クレジットは返還されます。",
   "job.quality_pass": "品質チェックに合格しました",
   "job.quality_fail": "{n}クレジットが返還されました（品質チェック不合格）",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "ファイルはこれまでどおり完全にダウンロードできます。品質基準を満たさなかったため、このジョブは無料となります。より良い結果をお求めの場合は、ジョブをもう一度実行してください。",
   "job.state_completed": "完了",
   "job.state_failed": "失敗",
   "job.state_timed_out": "タイムアウト",

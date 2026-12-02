@@ -473,7 +473,7 @@
   "pricing.quality_note": "Anda hanya dikenai biaya untuk terjemahan yang lolos pemeriksaan kualitas. Jika gagal, file tersedia gratis dan kredit dikembalikan.",
   "job.quality_pass": "Pemeriksaan kualitas berhasil",
   "job.quality_fail": "{n} kredit dikembalikan (gagal pemeriksaan kualitas)",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "File masih bisa diunduh sepenuhnya. Karena tidak memenuhi standar kualitas kami, tugas ini gratis — jika Anda menginginkan hasil yang lebih baik, cukup jalankan ulang tugasnya.",
   "job.state_completed": "Selesai",
   "job.state_failed": "Gagal",
   "job.state_timed_out": "Waktu habis",

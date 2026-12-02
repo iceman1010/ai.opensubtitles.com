@@ -473,7 +473,7 @@
   "pricing.quality_note": "فقط ترجمه‌هایی که بررسی خودکار کیفیت را پاس کنند هزینه دارند — ترجمه‌های ردشده به هر حال تحویل داده می‌شوند و به‌صورت خودکار بازگردانده می‌شوند.",
   "job.quality_pass": "بررسی کیفیت پاس شد",
   "job.quality_fail": "بررسی کیفیت رد شد — {n} کردیت بازگردانده شد",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "فایل همچنان به‌طور کامل قابل دانلود است. چون استانداردهای کیفیت ما را پاس نکرده است، این کار رایگان است — اگر نتیجهٔ بهتری می‌خواهید، کافی است کار را دوباره اجرا کنید.",
   "job.state_completed": "تکمیل شد",
   "job.state_failed": "ناموفق",
   "job.state_timed_out": "مهلت تمام شد",

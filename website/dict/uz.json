@@ -473,7 +473,7 @@
   "pricing.quality_note": "Faqat avtomatik sifat tekshiruvidan o‘tgan tarjimalar uchun haq olinadi — muvaffaqiyatsiz tarjimalar baribir yetkaziladi va avtomatik qaytariladi.",
   "job.quality_pass": "Sifat tekshiruvi o‘tildi",
   "job.quality_fail": "Sifat tekshiruvi o‘tmadi — {n} kredit qaytarildi",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Fayl baribir toʻliq yuklab olinishi mumkin. Sifat standartlarimizga mos kelmagani uchun bu biz hisobidan — yaxshiroq natija istasangiz, ishni oddiygina qayta ishga tushiring.",
   "job.state_completed": "Bajarildi",
   "job.state_failed": "Muvaffaqiyatsiz",
   "job.state_timed_out": "Vaqt tugadi",

@@ -473,7 +473,7 @@
   "pricing.quality_note": "Csak az automatikus minőségellenőrzésen megfelelt fordítások kerülnek felszámításra — a megbukott fordítások így is kézbesítésre kerülnek, és automatikusan visszatérítésre kerülnek.",
   "job.quality_pass": "A minőségellenőrzés sikeres",
   "job.quality_fail": "A minőségellenőrzés sikertelen — {n} kredit visszatérítve",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "A fájl továbbra is teljesen letölthető. Mivel nem felelt meg a minőségi elvárásainknak, a költségét mi álljuk — ha jobb eredményt szeretne, egyszerűen futtassa újra a feladatot.",
   "job.state_completed": "Befejezve",
   "job.state_failed": "Sikertelen",
   "job.state_timed_out": "Időtúllépés",

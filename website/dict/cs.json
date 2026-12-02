@@ -473,7 +473,7 @@
   "pricing.quality_note": "Platí se pouze za překlady, které projdou kontrolou kvality. Pokud neprojdou, soubor je bezplatný a kredity se vrátí.",
   "job.quality_pass": "Kontrola kvality úspěšná",
   "job.quality_fail": "{n} kreditů vráceno (kontrola kvality neúspěšná)",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Soubor si i nadále můžete stáhnout v plném rozsahu. Protože neprošel našimi standardy kvality, jde na náš účet — pokud chcete lepší výsledek, úlohu jednoduše spusťte znovu.",
   "job.state_completed": "Dokončeno",
   "job.state_failed": "Selhalo",
   "job.state_timed_out": "Vypršel čas",

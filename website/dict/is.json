@@ -473,7 +473,7 @@
   "pricing.quality_note": "Aðeins þýðingar sem standast sjálfvirku gæðaskoðunina eru rukkaðar — fallnar þýðingar eru samt afhentar og endurgreiddar sjálfkrafa.",
   "job.quality_pass": "Gæðaskoðun staðist",
   "job.quality_fail": "Gæðaskoðun fallin — {n} einingar endurgreiddar",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Hægt er að sækja skjalið eins og venjulega. Þar sem það uppfyllti ekki gæðastaðla okkar, er verkið ókeypis — ef þú vilt betri niðurstöðu, keyrðu það einfaldlega aftur.",
   "job.state_completed": "Lokið",
   "job.state_failed": "Mistókst",
   "job.state_timed_out": "Tímamörk runnu út",

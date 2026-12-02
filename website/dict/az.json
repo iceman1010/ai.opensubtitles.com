@@ -473,7 +473,7 @@
   "pricing.quality_note": "Yalnız avtomatik keyfiyyət yoxlamasından keçən tərcümələr ödənilir — uğursuz tərcümələr yenə də çatdırılır və avtomatik geri qaytarılır.",
   "job.quality_pass": "Keyfiyyət yoxlaması keçildi",
   "job.quality_fail": "Keyfiyyət yoxlaması keçilmədi — {n} kredit geri qaytarıldı",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Fayl hələ də tam şəkildə yüklənilə bilir. Keyfiyyət standartlarımızı keçmədiyi üçün bu iş pulsuzdur — daha yaxşı nəticə istəyirsinizsə, işi sadəcə yenidən başladın.",
   "job.state_completed": "Tamamlandı",
   "job.state_failed": "Uğursuz",
   "job.state_timed_out": "Vaxt bitdi",

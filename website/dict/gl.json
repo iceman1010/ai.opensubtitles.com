@@ -473,7 +473,7 @@
   "pricing.quality_note": "Só se cobran as traducións que superan o control automático de calidade — as traducións fallidas entréganse igualmente e reembólsanse automaticamente.",
   "job.quality_pass": "Control de calidade superado",
   "job.quality_fail": "Control de calidade non superado — {n} créditos reembolsados",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "O ficheiro segue sendo totalmente descargable. Como non pasou os nosos estándares de calidade, este vai por conta nosa — se desexa un mellor resultado, simplemente volva executar o traballo.",
   "job.state_completed": "Completado",
   "job.state_failed": "Fallou",
   "job.state_timed_out": "Tempo esgotado",

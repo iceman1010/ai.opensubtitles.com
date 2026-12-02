@@ -473,7 +473,7 @@
   "pricing.quality_note": "Se plătește doar pentru traducerile care trec controlul de calitate. Dacă nu trec, fișierul este gratuit și creditele sunt returnate.",
   "job.quality_pass": "Control de calitate trecut",
   "job.quality_fail": "{n} credite returnate (control de calitate eșuat)",
-  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
+  "job.quality_fail_note": "Fișierul rămâne complet descărcabil. Deoarece nu a trecut standardele noastre de calitate, această sarcină este pe seama noastră — dacă doriți un rezultat mai bun, pur și simplu rulați-o din nou.",
   "job.state_completed": "Finalizat",
   "job.state_failed": "Eșuat",
   "job.state_timed_out": "Timp expirat",
