@@ -158,9 +158,12 @@ file deployed next to `config.php` (not via git).
   `files[].file_id`, `attributes.legacy_subtitle_id`; public URL patterns
   documented in `ui/md/search.md`). The detail pages accept `?language={code}`;
   every visitor gets an on-page translate-options block (model select
-  preselected to one supporting the requested language, target-language select,
+  preselected to one supporting the requested language, source-language select
+  preselected from the subtitle's database language,
+  target-language select,
   cost estimate — balance and the whole-file total need a login) and the choices
-  ride as `model` + `to_lang` inside
+  ride as `lang` (the selected
+  source language) + `to_lang` inside
   `ai_newjob_pending` to preselect /new; anonymous visitors are sent to login on
   Translate and the code carries through. Cross-page state
   rides sessionStorage: `ai_resume_search` (search login-resume),

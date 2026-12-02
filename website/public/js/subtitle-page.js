@@ -24,6 +24,7 @@
 	const FileDetect = window.FileDetect;
 	let translateApi = '';
 	let priceIndex = null;
+	let priceRetries = 0;
 	let subtitleChars = null;
 	let contentPromise = null;
 
@@ -74,10 +75,11 @@
 			try {
 				const content = await loadContent();
 				const toSelect = detail.querySelector('[data-role="to"]');
+				const fromSelect = detail.querySelector('[data-role="from"]');
 				sessionStorage.setItem('ai_newjob_pending', JSON.stringify({
 					name: fileName,
 					content: content,
-					lang: (item.attributes && item.attributes.language) || '',
+					lang: (fromSelect && fromSelect.value) || (item.attributes && item.attributes.language) || '',
 					to_lang: (toSelect && toSelect.value) || targetLang,
 					model: translateApi || ''
 				}));
@@ -170,6 +172,8 @@
 		if (modelLabel) modelLabel.textContent = i18n.model;
 		const toLabel = frag.querySelector('[data-slot="to_label"]');
 		if (toLabel) toLabel.textContent = i18n.translate_to;
+		const fromLabel = frag.querySelector('[data-slot="from_label"]');
+		if (fromLabel) fromLabel.textContent = i18n.translate_from;
 
 		frag.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
 		detail.replaceChildren(frag);
@@ -200,11 +204,25 @@
 		}
 	}
 
-	async function loadToLanguages(api, preferredCode) {
+	async function loadLanguageSelects(api, preferredFrom, preferredTo) {
 		const langs = await AI.languagesFor('translation', api);
-		const select = detail.querySelector('[data-role="to"]');
-		if (!select) return;
-		fillSelect(select, langs, 'language_code', 'language_name', remapLanguage(preferredCode, langs), i18n.select_language);
+		const from = detail.querySelector('[data-role="from"]');
+		const to = detail.querySelector('[data-role="to"]');
+		if (!from || !to) return;
+		fillSelect(from, langs, 'language_code', 'language_name', remapLanguage(preferredFrom || detail.dataset.lang, langs), i18n.select_language);
+		fillSelect(to, langs, 'language_code', 'language_name', remapLanguage(preferredTo, langs), i18n.select_language);
+		renderEstimate();
+	}
+
+	async function countCharacters() {
+		try {
+			const content = await loadContent();
+			const file = new File([content], 'subtitle.srt');
+			const stats = await FileDetect.subtitleStats(file);
+			subtitleChars = stats && isFinite(stats.characters) ? stats.characters : null;
+		} catch (e) {
+			subtitleChars = null;
+		}
 		renderEstimate();
 	}
 
@@ -231,9 +249,10 @@
 			fillSelect(modelSelect, apis.map((id) => ({ id: id, label: id })), 'id', 'label', translateApi, '');
 			modelSelect.addEventListener('change', () => {
 				translateApi = modelSelect.value;
-				loadToLanguages(translateApi, detail.querySelector('[data-role="to"]').value).then(loadEstimatePrice);
+				const from = detail.querySelector('[data-role="from"]');
+				loadLanguageSelects(translateApi, from ? from.value : '', detail.querySelector('[data-role="to"]').value).then(loadEstimatePrice);
 			});
-			await loadToLanguages(translateApi, targetLang || stored.lastUsedLanguage);
+			await loadLanguageSelects(translateApi, '', targetLang || stored.lastUsedLanguage);
 			loadEstimatePrice();
 			countCharacters();
 			loadBalance();
@@ -256,6 +275,15 @@
 				priceIndex = map;
 			} catch (e) {
 				priceIndex = false;
+				if (priceRetries < 3) {
+					priceRetries += 1;
+					setTimeout(() => {
+						if (priceIndex === false) {
+							priceIndex = null;
+							loadEstimatePrice();
+						}
+					}, 4000);
+				}
 			}
 		}
 		renderEstimate();
@@ -273,7 +301,7 @@
 		if (subtitleChars !== null) {
 			el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(Math.ceil(subtitleChars * price)) + ' ' + i18n.credits_word;
 		} else {
-			el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(price) + ' ' + i18n.credits_word + ' / ' + i18n.per_character;
+			el.textContent = i18n.estimate + ': ≈ ' + fmtCredits(price * 1000) + ' ' + i18n.credits_word + ' / ' + i18n.per_kchars;
 		}
 	}
 
