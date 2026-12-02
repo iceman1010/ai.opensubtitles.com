@@ -36,6 +36,39 @@
 
 	let processingTimerId = null;
 
+	const REFUND_DELAY = 2000;
+	const REFUND_TICK = 70;
+	const REFUND_MAX_STEPS = 30;
+	let refundAnimated = false;
+
+	function animateRefund(priceEl, leftEl, price, creditsLeft, refund) {
+		if (refundAnimated || !priceEl || !leftEl) return;
+		refundAnimated = true;
+		const steps = Math.max(1, Math.min(Math.round(refund), REFUND_MAX_STEPS));
+		const step = refund / steps;
+		const set = (used, left) => {
+			priceEl.textContent = fmt(used);
+			leftEl.textContent = fmt(left);
+		};
+		const finish = () => set(0, creditsLeft + refund);
+		if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+			finish();
+			return;
+		}
+		setTimeout(() => {
+			let i = 0;
+			const timerId = setInterval(() => {
+				i += 1;
+				if (i >= steps) {
+					clearInterval(timerId);
+					finish();
+					return;
+				}
+				set(price - step * i, creditsLeft + step * i);
+			}, REFUND_TICK);
+		}, REFUND_DELAY);
+	}
+
 	function startProcessing() {
 		if (!processingBox.hidden) return;
 		processingBox.hidden = false;
@@ -136,6 +169,9 @@
 			if (!passed && qualityNoteEl) {
 				qualityNoteEl.textContent = JOB_I18N.quality_fail_note;
 				qualityNoteEl.hidden = false;
+			}
+			if (!passed && data.quality_refund > 0) {
+				setTimeout(() => animateRefund(priceEl, leftEl, Number(data.total_price || 0), Number(data.credits_left || 0), Number(data.quality_refund)), REFUND_DELAY);
 			}
 		}
 
