@@ -538,6 +538,7 @@
 			if (AI.loggedIn()) replayPendingAction(saved.pending);
 			return true;
 		} catch (e) {
+			console.error('[search] resume failed:', e);
 			return false;
 		}
 	}
@@ -558,5 +559,5 @@
 			if (applyUrlState()) return;
 			applyImdbPrefill();
 		});
-	});
+	}).catch((e) => console.error('[search] init chain failed:', e));
 })();

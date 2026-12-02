@@ -1,5 +1,9 @@
 (function () {
 	const card = document.getElementById('subtitle-card');
+	if (!card) {
+		console.error('[subtitle] subtitle-card node missing — init skipped');
+		return;
+	}
 	let fileId = card.dataset.fileId;
 	const idKind = card.dataset.idKind === 'legacy' ? 'legacy' : 'file';
 	const targetLang = (new URLSearchParams(location.search).get('language') || '').trim();
@@ -257,7 +261,9 @@
 			countCharacters();
 			loadBalance();
 			box.hidden = false;
-		} catch (e) {}
+		} catch (e) {
+			console.error('[subtitle] translate options failed:', e);
+		}
 	}
 
 	async function loadEstimatePrice() {
@@ -375,5 +381,6 @@
 
 	loadLanguages();
 	bind();
-	loadLanguages().then(loadMeta).then(resumePending).then(initTranslateOptions);
+	loadLanguages().then(loadMeta).then(resumePending).then(initTranslateOptions)
+		.catch((e) => console.error('[subtitle] init chain failed:', e));
 })();

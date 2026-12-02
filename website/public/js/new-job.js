@@ -42,10 +42,15 @@
 	const costValue = document.getElementById('cost-estimate-value');
 	const costBalance = document.getElementById('cost-estimate-balance');
 	const costNote = document.getElementById('cost-estimate-note');
+	if (!dropzone || !fileInput || !submitButton) {
+		console.error('[new-job] required page elements missing — init skipped');
+		return;
+	}
 	const submitLabel = submitButton.querySelector('.btn-label');
 	const baseSubmitText = submitLabel.textContent;
 
-	const I18N = Object.assign({}, document.getElementById('newjob-i18n').dataset);
+	const i18nNode = document.getElementById('newjob-i18n');
+	const I18N = Object.assign({}, i18nNode ? i18nNode.dataset : {});
 	const SELECT_LANGUAGE = I18N.select_language || 'Select Language';
 
 	function showError(message) {

@@ -2,7 +2,12 @@
 	if (!window.AI.requireAuth()) return;
 
 	const SUBTITLE_EXT = /\.(srt|vtt|ass|ssa)$/i;
-	const T = Object.assign({}, document.getElementById('dash-i18n').dataset);
+	const dashI18n = document.getElementById('dash-i18n');
+	if (!dashI18n) {
+		console.error('[dashboard] dash-i18n node missing — init skipped');
+		return;
+	}
+	const T = Object.assign({}, dashI18n.dataset);
 	const CHUNK = 10;
 	const API_PAGE = 20;
 	const el = Common.make;
