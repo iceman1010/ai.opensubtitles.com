@@ -473,6 +473,7 @@
   "pricing.quality_note": "ชำระเฉพาะคำแปลที่ผ่านการตรวจสอบคุณภาพ หากไม่ผ่าน ไฟล์ฟรีและเครดิตคืน",
   "job.quality_pass": "ผ่านการตรวจสอบคุณภาพแล้ว",
   "job.quality_fail": "คืนเครดิต {n} รายการ (ไม่ผ่านการตรวจสอบคุณภาพ)",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "เสร็จสมบูรณ์",
   "job.state_failed": "ล้มเหลว",
   "job.state_timed_out": "หมดเวลา",

@@ -473,6 +473,7 @@
   "pricing.quality_note": "صرف خودکار کوالٹی چیک پاس کرنے والے ترجمے چارج ہوتے ہیں — ناکام ترجمے ویسے بھی ڈیلیور ہوتے ہیں اور خودکار واپس ہوتے ہیں۔",
   "job.quality_pass": "کوالٹی چیک پاس",
   "job.quality_fail": "کوالٹی چیک ناکام — {n} کریڈٹ واپس",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "مکمل",
   "job.state_failed": "ناکام",
   "job.state_timed_out": "وقت ختم",

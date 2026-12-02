@@ -13,6 +13,7 @@
 		<p>{{ @job.credits_left }}: <strong id="job-credits-left"></strong></p>
 	</div>
 	<p id="job-quality" hidden></p>
+	<p id="job-quality-note" class="muted" hidden></p>
 	<p id="job-errors" class="form-error" hidden></p>
 	<button id="job-preview" class="btn btn-ghost" type="button" hidden><svg class="btn-icon" aria-hidden="true"><use href="#icon-eye"/></svg><span class="btn-label">{{ @media.preview }}</span></button>
 	<button id="job-download" class="btn btn-primary" type="button" hidden><svg class="btn-icon" aria-hidden="true"><use href="#icon-download"/></svg><span class="btn-label">{{ @job.download }}</span></button>
@@ -47,6 +48,7 @@ window.JOB_I18N = {
 	line_count: '{{ @read.line_count }}',
 	quality_pass: '{{ @job.quality_pass }}',
 	quality_fail: '{{ @job.quality_fail }}',
+	quality_fail_note: '{{ @job.quality_fail_note }}',
 	state_completed: '{{ @job.state_completed }}',
 	state_failed: '{{ @job.state_failed }}',
 	state_timed_out: '{{ @job.state_timed_out }}',

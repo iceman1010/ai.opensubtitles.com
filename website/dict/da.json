@@ -473,6 +473,7 @@
   "pricing.quality_note": "Betal kun for oversættelser, der bestand kvalitetskontrollen. Hvis de mislykkes, er filen gratis og krediter refunderes.",
   "job.quality_pass": "Kvalitetskontrol bestået",
   "job.quality_fail": "{n} krediter refunderet (kvalitetskontrol mislykkedes)",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Fuldført",
   "job.state_failed": "Mislykkedes",
   "job.state_timed_out": "Tiden udløb",

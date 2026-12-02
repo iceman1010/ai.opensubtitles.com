@@ -473,6 +473,7 @@
   "pricing.quality_note": "Alleen betaald voor vertalingen die kwaliteitscontrole halen. Bij mislukking bestand gratis, credits teruggestort.",
   "job.quality_pass": "Kwaliteitscontrole geslaagd",
   "job.quality_fail": "{n} credits teruggestort (kwaliteitscontrole mislukt)",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Voltooid",
   "job.state_failed": "Mislukt",
   "job.state_timed_out": "Time-out",

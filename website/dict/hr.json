@@ -473,6 +473,7 @@
   "pricing.quality_note": "Naplaćuju se samo prijevodi koji prođu automatsku provjeru kvalitete — neuspjeli prijevodi svejedno se isporučuju i vraćaju se automatski.",
   "job.quality_pass": "Provjera kvalitete prošla",
   "job.quality_fail": "Provjera kvalitete nije uspjela — vraćeno {n} kredita",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Završeno",
   "job.state_failed": "Nije uspjelo",
   "job.state_timed_out": "Vrijeme je isteklo",

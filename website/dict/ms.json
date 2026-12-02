@@ -473,6 +473,7 @@
   "pricing.quality_note": "Hanya terjemahan yang lulus semakan kualiti automatik dicaj — terjemahan yang gagal tetap dihantar dan dipulangkan secara automatik.",
   "job.quality_pass": "Semakan kualiti lulus",
   "job.quality_fail": "Semakan kualiti gagal — {n} kredit dipulangkan",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Selesai",
   "job.state_failed": "Gagal",
   "job.state_timed_out": "Masa tamat",

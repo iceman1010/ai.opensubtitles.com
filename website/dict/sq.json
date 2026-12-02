@@ -473,6 +473,7 @@
   "pricing.quality_note": "Tarifohen vetëm përkthimet që kalojnë kontrollin automatik të cilësisë — përkthimet e dështuara dorëzohen gjithsesi dhe rimbursohen automatikisht.",
   "job.quality_pass": "Kontrolli i cilësisë kaloi",
   "job.quality_fail": "Kontrolli i cilësisë dështoi — u rimbursuan {n} kredi",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Përfundoi",
   "job.state_failed": "Dështoi",
   "job.state_timed_out": "Koha mbaroi",

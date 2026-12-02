@@ -473,6 +473,7 @@
   "pricing.quality_note": "Yalnızca otomatik kalite kontrolünden geçen çeviriler ücretlendirilir — başarısız çeviriler yine de teslim edilir ve kredileri otomatik olarak iade edilir.",
   "job.quality_pass": "Kalite kontrolünden geçti",
   "job.quality_fail": "Kalite kontrolü başarısız — {n} kredi iade edildi",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Tamamlandı",
   "job.state_failed": "Başarısız",
   "job.state_timed_out": "Zaman aşımı",

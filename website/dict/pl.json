@@ -473,6 +473,7 @@
   "pricing.quality_note": "Płacisz tylko za tłumaczenia, które przeszły kontrolę jakości. Jeśli tłumaczenie nie przejdzie kontroli — plik jest udostępniany za darmo, a kredyty zostaną zwrócone.",
   "job.quality_pass": "Kontrola jakości zakończona pomyślnie",
   "job.quality_fail": "Kontrola jakości nie powiodła się, zwrócono {n} kredytów",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Ukończono",
   "job.state_failed": "Niepowodzenie",
   "job.state_timed_out": "Przekroczono limit czasu",

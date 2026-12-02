@@ -18,6 +18,7 @@
 	const previewButton = document.getElementById('job-preview');
 	const errorEl = document.getElementById('job-errors');
 	const qualityEl = document.getElementById('job-quality');
+	const qualityNoteEl = document.getElementById('job-quality-note');
 	const readabilityCard = document.getElementById('readability-card');
 	const readabilityStats = document.getElementById('readability-stats');
 	const readabilityLimits = document.getElementById('readability-limits');
@@ -132,6 +133,10 @@
 				? JOB_I18N.quality_pass
 				: JOB_I18N.quality_fail.replace('{n}', String(data.quality_refund || 0));
 			qualityEl.classList.add(passed ? 'quality-pass' : 'quality-fail');
+			if (!passed && qualityNoteEl) {
+				qualityNoteEl.textContent = JOB_I18N.quality_fail_note;
+				qualityNoteEl.hidden = false;
+			}
 		}
 
 		if (data.readability) renderReadability(data.readability);

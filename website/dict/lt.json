@@ -473,6 +473,7 @@
   "pricing.quality_note": "Mokama tik už vertimus, išlaikiusius automatinį kokybės patikrinimą — nepavykę vertimai vis tiek pristatomi ir grąžinami automatiškai.",
   "job.quality_pass": "Kokybės patikrinimas išlaikytas",
   "job.quality_fail": "Kokybės patikrinimas neišlaikytas — grąžinta {n} kreditų",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Atlikta",
   "job.state_failed": "Nepavyko",
   "job.state_timed_out": "Baigėsi laikas",

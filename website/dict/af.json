@@ -473,6 +473,7 @@
   "pricing.quality_note": "Slegs vertalings wat die outomatiese gehaltebeheer slaag, word gehef — gedruipte vertalings word steeds afgelewer en outomaties terugbetaal.",
   "job.quality_pass": "Gehaltebeheer geslaag",
   "job.quality_fail": "Gehaltebeheer gedruip — {n} krediete terugbetaal",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "Voltooi",
   "job.state_failed": "Misluk",
   "job.state_timed_out": "Uittye",

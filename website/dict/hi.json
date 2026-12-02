@@ -473,6 +473,7 @@
   "pricing.quality_note": "आपको केवल उन अनुवादों के लिए भुगतान करना होगा जो गुणवत्ता जांच में पास हों। अगर असफल होते हैं, तो फ़ाइल निःशुल्क उपलब्ध है और क्रेडिट्स वापस कर दिए जाते हैं।",
   "job.quality_pass": "गुणवत्ता जांच सफल रही",
   "job.quality_fail": "{n} क्रेडिट्स वापस किए गए (गुणवत्ता जांच असफल)",
+  "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",
   "job.state_completed": "पूर्ण",
   "job.state_failed": "विफल",
   "job.state_timed_out": "समय समाप्त",

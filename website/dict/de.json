@@ -473,6 +473,7 @@
   "pricing.quality_note": "Nur Übersetzungen, die die automatische Qualitätskontrolle bestehen, werden berechnet – nicht bestandene werden trotzdem geliefert und automatisch zurückerstattet.",
   "job.quality_pass": "Qualitätsprüfung bestanden",
   "job.quality_fail": "Qualitätsprüfung fehlgeschlagen – {n} Credits zurückerstattet",
+  "job.quality_fail_note": "Die Datei bleibt weiterhin vollständig herunterladbar. Da sie unsere Qualitätsstandards nicht erfüllt hat, geht dieser Auftrag auf unsere Kosten – wenn du ein besseres Ergebnis möchtest, führe den Auftrag einfach erneut aus.",
   "job.state_completed": "Abgeschlossen",
   "job.state_failed": "Fehlgeschlagen",
   "job.state_timed_out": "Zeitüberschreitung",
