@@ -22,7 +22,7 @@ class App
         $f3->set('UI', $root . '/ui/themes/' . $config['theme'] . '/;' . $root . '/ui/base/');
 
         $jsFiles = glob($root . '/public/js/*.js') ?: [];
-        $f3->set('build_id', $jsFiles ? (string) max(array_map('filemtime', $jsFiles)) : '0');
+        $f3->set('build_id', $jsFiles ? gmdate('Y-m-d H:i', max(array_map('filemtime', $jsFiles))) . ' UTC' : 'never');
 
         $routes = require $root . '/app/routes.php';
         foreach ($routes as $pattern => $handler) {
