@@ -19,6 +19,7 @@
 	const fmtCredits = Common.fmtCredits;
 
 	const DETECT_SECONDS = 240;
+	const HANDOFF_TTL = 120000;
 
 	const dropzone = document.getElementById('dropzone');
 	const fileInput = document.getElementById('file-input');
@@ -689,7 +690,7 @@
 		pendingHandoffLang = saved.lang || null;
 		pendingHandoffTarget = saved.to_lang || null;
 		pendingHandoffModel = saved.model || null;
-		handoffAutoSubmit = true;
+		handoffAutoSubmit = saved.auto === true && typeof saved.ts === 'number' && (Date.now() - saved.ts) < HANDOFF_TTL;
 		onFile(new File([saved.content], saved.name, { type: 'text/plain' }));
 	})();
 })();

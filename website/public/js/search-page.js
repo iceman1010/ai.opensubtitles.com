@@ -345,7 +345,8 @@
 				sessionStorage.setItem('ai_newjob_pending', JSON.stringify({
 					name: fileName.endsWith('.srt') ? fileName : fileName + '.srt',
 					content: content,
-					lang: card.dataset.lang || ''
+					lang: card.dataset.lang || '',
+					ts: Date.now()
 				}));
 				location.href = localePrefix() + '/new';
 			} catch (e) {

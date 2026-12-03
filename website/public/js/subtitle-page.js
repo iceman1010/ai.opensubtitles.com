@@ -85,7 +85,9 @@
 					content: content,
 					lang: (fromSelect && fromSelect.value) || (item.attributes && item.attributes.language) || '',
 					to_lang: (toSelect && toSelect.value) || targetLang,
-					model: translateApi || ''
+					model: translateApi || '',
+					auto: true,
+					ts: Date.now()
 				}));
 				location.href = localePrefix() + '/new';
 			} catch (e) {
