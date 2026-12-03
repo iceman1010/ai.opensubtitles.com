@@ -45,7 +45,7 @@ class Base
                 header('Cache-Control: public, max-age=0, s-maxage=60, stale-while-revalidate=600');
                 break;
             default:
-                header('Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+                header('Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=600');
         }
 
         $locale = $f3->get('locale');
