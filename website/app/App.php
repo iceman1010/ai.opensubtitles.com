@@ -21,6 +21,9 @@ class App
         $f3->set('LOCALES', $root . '/dict/');
         $f3->set('UI', $root . '/ui/themes/' . $config['theme'] . '/;' . $root . '/ui/base/');
 
+        $jsFiles = glob($root . '/public/js/*.js') ?: [];
+        $f3->set('build_id', $jsFiles ? (string) max(array_map('filemtime', $jsFiles)) : '0');
+
         $routes = require $root . '/app/routes.php';
         foreach ($routes as $pattern => $handler) {
             [$methods, $path] = explode(' ', $pattern, 2);
