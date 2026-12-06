@@ -416,3 +416,107 @@
 .search-page:has(#search-results:not([hidden])) .popular-searches {
 	display: none;
 }
+
+
+/* Top-100 modal (opened from .popular-more below the pills)
+--------------------------------------------- */
+
+.popular-more {
+	display: block;
+	margin: var(--gap-sm) auto 0;
+	padding: 0;
+	font-size: var(--fs-sm);
+}
+
+
+.popular-modal-card {
+	width: min(560px, 100%);
+	height: auto;
+	max-height: min(80vh, 40rem);
+	max-height: min(80dvh, 40rem);
+	padding: var(--gap-sm);
+}
+
+.popular-modal-close {
+	flex: 0 0 auto;
+}
+
+.popular-table-wrap {
+	overflow: auto;
+	min-height: 0;
+	margin-top: var(--gap-sm);
+}
+
+.popular-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--fs-sm);
+}
+
+.popular-table th,
+.popular-table td {
+	padding: 0.35rem 0.5rem;
+	text-align: start;
+}
+
+.popular-table thead th {
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background: var(--surface);
+	border-bottom: var(--border);
+}
+
+.popular-table tbody tr {
+	position: relative;
+}
+
+.popular-table tbody tr:nth-child(even) {
+	background: color-mix(in srgb, var(--ink) 4%, transparent);
+}
+
+.popular-table tbody tr:hover {
+	background: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+.pt-rank {
+	width: 2.5em;
+	color: var(--ink-soft);
+	font-variant-numeric: tabular-nums;
+}
+
+.pt-count {
+	width: 5em;
+	text-align: end;
+	color: var(--ink-soft);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.pt-term {
+	display: block;
+	width: 100%;
+	max-width: 40ch;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	padding: 0.1rem 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
+}
+
+.pt-term::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+}
+
+.pt-term:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: -2px;
+	border-radius: var(--radius-sm);
+}

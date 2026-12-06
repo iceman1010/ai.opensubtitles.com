@@ -2,6 +2,6 @@
 /app/config.local.php
 /cache/*
 /tmp/*
-/var/tmp/*
+/var/*
 .DS_Store
 *.log

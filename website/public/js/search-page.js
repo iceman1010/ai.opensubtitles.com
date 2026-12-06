@@ -560,8 +560,12 @@
 		const box = el('popular-searches');
 		if (!box || !box.dataset.popularUrl) return;
 		const list = box.querySelector('.popular-list');
-		const CACHE_KEY = 'ai_popular_terms';
+		const modal = el('popular-modal');
+		const moreBtn = el('popular-more');
+		const CACHE_KEY = 'ai_popular_terms_v2';
 		const CACHE_TTL = 3600000;
+		let terms = [];
+		let lastFocus = null;
 		let cached = null;
 		try {
 			const raw = sessionStorage.getItem(CACHE_KEY);
@@ -570,23 +574,103 @@
 				if (Array.isArray(saved.terms) && saved.terms.length && Date.now() - saved.ts < CACHE_TTL) cached = saved.terms;
 			}
 		} catch (e) {}
-		const render = (terms) => {
-			terms.forEach((term) => {
+		const norm = (entry) => (typeof entry === 'string' ? { term: entry, count: 0 } : entry);
+		const render = () => {
+			terms.slice(0, 10).forEach((entry) => {
 				const li = document.createElement('li');
 				const link = document.createElement('a');
-				link.href = localePrefix() + '/search?q=' + encodeURIComponent(term);
-				link.title = term;
-				link.textContent = term;
+				link.href = localePrefix() + '/search?q=' + encodeURIComponent(entry.term);
+				link.title = entry.term;
+				link.textContent = entry.term;
 				li.appendChild(link);
 				list.appendChild(li);
 			});
+			if (moreBtn && terms.length > 10) moreBtn.hidden = false;
 			box.hidden = false;
 		};
-		if (cached) return render(cached);
+		function onModalKey(e) {
+			if (e.key === 'Escape') {
+				e.stopPropagation();
+				closeModal();
+				return;
+			}
+			if (e.key !== 'Tab') return;
+			const focusables = modal.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
+			if (!focusables.length) return;
+			const first = focusables[0];
+			const last = focusables[focusables.length - 1];
+			const active = document.activeElement;
+			if (!modal.contains(active) || (e.shiftKey && (active === first || active === modal.querySelector('.modal-card')))) {
+				e.preventDefault();
+				last.focus();
+			} else if (!e.shiftKey && active === last) {
+				e.preventDefault();
+				first.focus();
+			}
+		}
+		function closeModal() {
+			modal.hidden = true;
+			document.removeEventListener('keydown', onModalKey, true);
+			if (lastFocus) lastFocus.focus();
+		}
+		const openModal = () => {
+			const tbody = modal.querySelector('tbody');
+			if (!tbody.children.length) {
+				const frag = document.createDocumentFragment();
+				terms.forEach((entry, i) => {
+					const tr = document.createElement('tr');
+					const rank = document.createElement('td');
+					rank.className = 'pt-rank';
+					rank.textContent = String(i + 1);
+					const termTd = document.createElement('td');
+					const btn = document.createElement('button');
+					btn.type = 'button';
+					btn.className = 'pt-term';
+					btn.dataset.term = entry.term;
+					btn.title = entry.term;
+					btn.textContent = entry.term;
+					termTd.appendChild(btn);
+					const countTd = document.createElement('td');
+					countTd.className = 'pt-count';
+					countTd.textContent = (entry.count || 0).toLocaleString();
+					tr.appendChild(rank);
+					tr.appendChild(termTd);
+					tr.appendChild(countTd);
+					frag.appendChild(tr);
+				});
+				tbody.replaceChildren(frag);
+			}
+			lastFocus = document.activeElement;
+			modal.hidden = false;
+			modal.querySelector('.modal-card').focus();
+			document.addEventListener('keydown', onModalKey, true);
+		};
+		if (modal && el('popular-modal-close')) {
+			modal.addEventListener('click', (e) => {
+				if (e.target === modal) closeModal();
+			});
+			el('popular-modal-close').addEventListener('click', closeModal);
+			modal.querySelector('tbody').addEventListener('click', (e) => {
+				const btn = e.target.closest('.pt-term');
+				if (!btn) return;
+				closeModal();
+				el('search-query').value = btn.dataset.term;
+				state.page = 1;
+				runSearch();
+				window.scrollTo(0, 0);
+			});
+			if (moreBtn) moreBtn.addEventListener('click', openModal);
+		}
+		if (cached) {
+			terms = cached.map(norm);
+			return render();
+		}
 		fetch(box.dataset.popularUrl).then((res) => res.ok ? res.json() : null).then((data) => {
 			if (!data || !Array.isArray(data.terms) || !data.terms.length) return;
-			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: data.terms })); } catch (e) {}
-			render(data.terms);
+			terms = data.terms.map(norm).filter((entry) => entry && typeof entry.term === 'string' && entry.term);
+			if (!terms.length) return;
+			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: terms })); } catch (e) {}
+			render();
 		}).catch(() => {});
 	}
 
