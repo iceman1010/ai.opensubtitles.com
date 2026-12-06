@@ -556,7 +556,42 @@
 		if (button) handleCardAction(card, pending.action, button);
 	}
 
+	function initPopularSearches() {
+		const box = el('popular-searches');
+		if (!box || !box.dataset.popularUrl) return;
+		const list = box.querySelector('.popular-list');
+		const CACHE_KEY = 'ai_popular_terms';
+		const CACHE_TTL = 3600000;
+		let cached = null;
+		try {
+			const raw = sessionStorage.getItem(CACHE_KEY);
+			if (raw) {
+				const saved = JSON.parse(raw);
+				if (Array.isArray(saved.terms) && saved.terms.length && Date.now() - saved.ts < CACHE_TTL) cached = saved.terms;
+			}
+		} catch (e) {}
+		const render = (terms) => {
+			terms.forEach((term) => {
+				const li = document.createElement('li');
+				const link = document.createElement('a');
+				link.href = localePrefix() + '/search?q=' + encodeURIComponent(term);
+				link.title = term;
+				link.textContent = term;
+				li.appendChild(link);
+				list.appendChild(li);
+			});
+			box.hidden = false;
+		};
+		if (cached) return render(cached);
+		fetch(box.dataset.popularUrl).then((res) => res.ok ? res.json() : null).then((data) => {
+			if (!data || !Array.isArray(data.terms) || !data.terms.length) return;
+			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: data.terms })); } catch (e) {}
+			render(data.terms);
+		}).catch(() => {});
+	}
+
 	bind();
+	initPopularSearches();
 	loadLanguages().then(() => {
 		return resumeSearch().then((resumed) => {
 			if (resumed) return;

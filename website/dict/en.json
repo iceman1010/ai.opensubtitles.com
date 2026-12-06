@@ -353,6 +353,7 @@
   "subtitle.balance": "Your balance",
   "subtitle.model_price_note": "Each translation model has its own price. Switch models to compare the per-character cost.",
   "search.submit": "Search",
+  "search.popular_title": "Popular searches",
   "search.searching": "Searching…",
   "search.results_title_subtitles": "Subtitle results",
   "search.results_title_features": "Movies & TV shows",

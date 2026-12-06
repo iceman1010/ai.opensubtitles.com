@@ -11,6 +11,14 @@
 	padding-bottom: 3rem;
 }
 
+/* Bare-search state (no results yet): the section's bottom padding would sit
+   between the pills and the SEO text below — kill it there so the only
+   pills→text spacing is .search-content's margin-top. Results state keeps
+   the 3rem as spacing above the footer. */
+.search-page:has(#search-results[hidden]) {
+	padding-bottom: 0;
+}
+
 
 .search-card {
 	padding: 1.25rem;
@@ -348,7 +356,7 @@
 
 
 .search-content {
-	margin-top: 2rem;
+	margin-top: var(--gap);
 	display: flex;
 	flex-direction: column;
 	gap: var(--gap);
@@ -361,5 +369,50 @@
 
 
 .search-page:has(#search-results:not([hidden])) + .search-content {
+	display: none;
+}
+
+
+.popular-searches {
+	margin-top: var(--gap);
+}
+
+.popular-searches h2 {
+	margin: 0 0 var(--gap-sm);
+	font-size: var(--fs-md);
+	color: var(--ink-soft);
+}
+
+.popular-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--gap-sm);
+}
+
+.popular-list a {
+	display: inline-block;
+	max-width: 24ch;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	padding: 0.3rem 0.85rem;
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--ink) 7%, transparent);
+	color: var(--ink);
+	font-size: var(--fs-sm);
+	text-decoration: none;
+}
+
+.popular-list a:hover,
+.popular-list a:focus-visible {
+	background: color-mix(in srgb, var(--ink) 13%, transparent);
+}
+
+/* Popular-searches widget shows only before the first search — same :has()
+   pattern as the .search-content rule above (user decision A2). */
+.search-page:has(#search-results:not([hidden])) .popular-searches {
 	display: none;
 }

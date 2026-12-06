@@ -353,6 +353,7 @@
   "subtitle.balance": "잔액",
   "subtitle.model_price_note": "번역 모델마다 가격이 다릅니다. 모델을 바꿔 가며 글자당 비용을 비교해 보세요.",
   "search.submit": "검색",
+  "search.popular_title": "인기 검색어",
   "search.searching": "검색 중...",
   "search.results_title_subtitles": "자막 검색 결과",
   "search.results_title_features": "작품 검색 결과",

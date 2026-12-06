@@ -353,6 +353,7 @@
   "subtitle.balance": "您的余额",
   "subtitle.model_price_note": "每个翻译模型的价格各不相同。切换模型即可比较每字符费用。",
   "search.submit": "搜索",
+  "search.popular_title": "热门搜索",
   "search.searching": "搜索中…",
   "search.results_title_subtitles": "字幕结果",
   "search.results_title_features": "电影与电视剧",

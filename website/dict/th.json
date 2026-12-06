@@ -353,6 +353,7 @@
   "subtitle.balance": "ยอดเครดิตของคุณ",
   "subtitle.model_price_note": "แต่ละโมเดลการแปลมีราคาแตกต่างกัน สลับโมเดลเพื่อเปรียบเทียบราคาต่ออักขระ",
   "search.submit": "ค้นหา",
+  "search.popular_title": "คำค้นหายอดนิยม",
   "search.searching": "กำลังค้นหา...",
   "search.results_title_subtitles": "ผลการค้นหาคำบรรยาย",
   "search.results_title_features": "ผลการค้นหาภาพยนตร์และซีรีส์",
