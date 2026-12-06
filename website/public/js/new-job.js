@@ -155,6 +155,11 @@
 				return;
 			}
 
+			Common.track('file_selected', {
+				file_format: detection.ext,
+				job_type: detection.kind === 'media' ? 'transcribe' : 'translate'
+			});
+
 			detectResult.textContent = detection.kind === 'subtitle'
 				? message('detected_subtitle')
 				: message('detected_media') + (size.warningKey ? ' ' + message(size.warningKey, size.warningArg) : '');
@@ -659,6 +664,9 @@
 			uploadBox.hidden = true;
 
 			if (response && response.correlation_id) {
+				Common.track('job_submitted', currentKind === 'media'
+					? { job_type: 'transcribe', model: api, language: language }
+					: { job_type: 'translate', model: api, source_lang: from, target_lang: to });
 				location.href = '/jobs/' + kind + '/' + encodeURIComponent(response.correlation_id);
 			} else {
 				showError((response && response.errors && response.errors.join(', ')) || message('submit_failed'));

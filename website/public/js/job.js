@@ -154,6 +154,8 @@
 	}
 
 	function renderComplete(data) {
+		Common.track('job_completed', { job_type: kind, credits_spent: data.total_price,
+			duration_s: Math.round((Date.now() - started) / 1000) });
 		stateEl.textContent = t('state_completed');
 		detailEl.hidden = false;
 
@@ -198,6 +200,7 @@
 				downloadButton.disabled = true;
 				try {
 					await window.AI.downloadFile(data.url, data.file_name);
+					Common.track('result_downloaded', { job_type: kind, source: 'job_page' });
 				} catch (e) {
 					qualityEl.hidden = false;
 					qualityEl.textContent = t('download_failed').replace('{n}', e.message);
@@ -224,7 +227,7 @@
 						cues: t('cues'),
 						prev_match: t('prev_match'),
 						next_match: t('next_match')
-					});
+					}, null, 'job');
 				} catch (e) {
 					if (!e.auth) {
 						errorEl.hidden = false;

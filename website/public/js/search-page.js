@@ -286,6 +286,8 @@
 				? await AI.searchSubtitles(params)
 				: await AI.searchFeatures(params);
 			renderResults(data);
+			Common.track('search', { search_term: params.query, search_mode: state.mode,
+				search_language: params.languages || '', result_count: data.total_count || 0 });
 		} catch (e) {
 			showError(i18n.error + ' ' + e.message);
 		} finally {
@@ -322,7 +324,7 @@
 					cues: i18n.cues,
 					prev_match: i18n.prev_match,
 					next_match: i18n.next_match
-				}, card.dataset.lang);
+				}, card.dataset.lang, 'search_preview');
 			} catch (e) {
 				showError(i18n.download_failed + ' ' + e.message);
 			} finally {
@@ -333,6 +335,7 @@
 			try {
 				const content = await fetchSubtitleContent(fileId);
 				AI.downloadText(content, fileName.endsWith('.srt') ? fileName : fileName + '.srt');
+				Common.track('subtitle_downloaded', { source: 'search_results', language: card.dataset.lang || '' });
 			} catch (e) {
 				showError(i18n.download_failed + ' ' + e.message);
 			} finally {

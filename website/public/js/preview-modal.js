@@ -130,7 +130,14 @@
 		const actions = el('div', 'modal-actions');
 		const download = iconBtn('btn btn-small btn-primary', labels.download, 'download');
 		const close = iconBtn('btn btn-small btn-ghost', labels.close, 'x');
-		download.addEventListener('click', () => window.AI.downloadText(currentContent, title.textContent || 'subtitles.srt'));
+		download.addEventListener('click', () => {
+			window.AI.downloadText(currentContent, title.textContent || 'subtitles.srt');
+			if (!modal.trackSource) return;
+			const isResult = modal.trackSource === 'job' || modal.trackSource === 'dashboard';
+			Common.track(isResult ? 'result_downloaded' : 'subtitle_downloaded', {
+				source: isResult ? modal.trackSource + '_preview' : modal.trackSource
+			});
+		});
 		close.addEventListener('click', PreviewModal.close);
 		overlay.addEventListener('click', (e) => {
 			if (e.target === overlay) PreviewModal.close();
@@ -172,7 +179,7 @@
 	}
 
 	const PreviewModal = {
-		open(fileName, content, labels, lang) {
+		open(fileName, content, labels, lang, trackSource) {
 			const L = labels || {};
 			if (!modal) build({
 				download: L.download || 'Download',
@@ -184,6 +191,7 @@
 			modal.pre.dir = dir;
 			modal.view.dir = dir;
 			modal.labels = L;
+			modal.trackSource = trackSource || '';
 			modal.search.placeholder = L.find_placeholder || 'Find text or cue number…';
 			modal.find.setAttribute('aria-label', L.find || 'Search');
 			modal.find.title = L.find || 'Search';

@@ -15,6 +15,7 @@
 	}
 
 	function initGA(granted) {
+		if (granted) Common.analyticsGranted = true;
 		window.dataLayer = window.dataLayer || [];
 		window.gtag = function () { window.dataLayer.push(arguments); };
 		window.gtag('consent', 'default', consentDefaults(granted));
@@ -27,6 +28,7 @@
 	}
 
 	function grantConsent() {
+		Common.analyticsGranted = true;
 		if (window.gtag) window.gtag('consent', 'update', consentDefaults(true));
 	}
 

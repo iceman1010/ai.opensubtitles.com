@@ -175,3 +175,9 @@ file deployed next to `config.php` (not via git).
   detection; handoff arrivals auto-press the submit button one second after
   the form is ready — stash-less visits are never affected).
 - Local dev runs on whatever PHP is installed; production target is PHP 8.3+.
+
+### Google Analytics custom events
+- All custom GA4 events go through `Common.track()` (consent-gated) — never
+  call gtag from page files. Event catalog, GA4 Admin registration state,
+  naming/PII rules and verification: `docs/ANALYTICS.md`.
+

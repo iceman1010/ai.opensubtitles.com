@@ -258,7 +258,13 @@
 		return value.toFixed(5).replace(/0+$/, '').replace(/\.$/, '');
 	}
 
+	function track(name, params) {
+		if (!window.Common.analyticsGranted || typeof window.gtag !== 'function') return;
+		window.gtag('event', name, params || {});
+	}
+
 	window.Common = {
+		analyticsGranted: false,
 		el: el,
 		i18n: i18n,
 		esc: esc,
@@ -287,6 +293,7 @@
 		apiIds: apiIds,
 		baseLanguage: baseLanguage,
 		remapLanguage: remapLanguage,
-		fmtCredits: fmtCredits
+		fmtCredits: fmtCredits,
+		track: track
 	};
 })();

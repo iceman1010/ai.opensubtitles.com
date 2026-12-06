@@ -225,6 +225,7 @@
 		try {
 			const content = await window.AI.mediaFileText(mediaId, fileName);
 			window.AI.downloadText(content, fileName);
+			Common.track('result_downloaded', { source: 'dashboard' });
 		} catch (e) {
 			if (!e.auth) showMediaError((T.download_failed || 'Download failed') + ': ' + e.message);
 		} finally {
@@ -246,7 +247,7 @@
 				cues: T.cues || 'cues',
 				prev_match: T.prev_match || 'Previous match',
 				next_match: T.next_match || 'Next match'
-			});
+			}, null, 'dashboard');
 		} catch (e) {
 			if (!e.auth) showMediaError((T.preview_failed || 'Preview failed') + ': ' + e.message);
 		} finally {
