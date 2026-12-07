@@ -522,17 +522,28 @@
 }
 
 
-/* Hover flash on pills + modal rows — same one-shot nav-glow-pulse animation
-   as the navbar (keyframes defined in 02-header-footer.css, --nav-glow is
-   themed). Hover-only, exactly like .nav-pill. */
+/* Hover + keyboard flash on pills + modal rows — same one-shot
+   nav-glow-pulse animation as the navbar (keyframes defined in
+   02-header-footer.css, --nav-glow is themed). Focus uses the SEPARATE
+   nav-glow-focus-pulse name so the flash always restarts on keyboard focus
+   even under a resting cursor (a matched :hover keeps the identical
+   animation declaration applied, which never restarts). Touch is untouched
+   by design (:focus-visible never fires on taps). */
 .popular-list a:hover,
 .popular-table tbody tr:hover .pt-term {
 	animation: nav-glow-pulse 0.9s ease-out 1;
 }
 
+.popular-list a:focus-visible,
+.popular-table tbody tr .pt-term:focus-visible {
+	animation: nav-glow-focus-pulse 0.9s ease-out 1;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	.popular-list a:hover,
-	.popular-table tbody tr:hover .pt-term {
+	.popular-list a:focus-visible,
+	.popular-table tbody tr:hover .pt-term,
+	.popular-table tbody tr .pt-term:focus-visible {
 		animation: none;
 	}
 }

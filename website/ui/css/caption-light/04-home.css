@@ -114,6 +114,75 @@ section {
 }
 
 
+/* Card watermark: the nav icon of each service as a card background —
+   centered, 60% of the card width, 20% opacity (user tweak 2026-12-07,
+   originally full card / 50% — "too much"). Implemented as a mask on
+   ::before painted with currentColor, so light/dark mode adapt automatically.
+   Icon paths mirror the sprite symbols in layout.html (#icon-mic,
+   #icon-languages, #icon-search). Text stays above via position:relative. */
+.service-card {
+	position: relative;
+	overflow: hidden;
+}
+
+.service-card > h2,
+.service-card > p {
+	position: relative;
+}
+
+.service-card::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-color: currentColor;
+	opacity: 0.07;
+	pointer-events: none;
+	mask-image: none;
+	mask-position: center;
+	mask-size: 60%;
+	mask-repeat: no-repeat;
+}
+
+.service-card.service-transcribe::before {
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z'/%3E%3Cpath d='M19 10v2a7 7 0 0 1-14 0v-2'/%3E%3Cline x1='12' y1='19' x2='12' y2='23'/%3E%3Cline x1='8' y1='23' x2='16' y2='23'/%3E%3C/svg%3E");
+}
+
+.service-card.service-translate::before {
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 6 6'/%3E%3Cpath d='m4 14 6-6 2-3'/%3E%3Cpath d='M2 5h12'/%3E%3Cpath d='M7 2h1'/%3E%3Cpath d='m22 22-5-10-5 10'/%3E%3Cpath d='M14 18h6'/%3E%3C/svg%3E");
+}
+
+.service-card.service-search::before {
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E");
+}
+
+
+/* Hover/keyboard flash — same one-shot nav-glow-pulse as the navbar
+   (keyframes in 02-header-footer.css, themed --nav-glow). Heading AND text
+   block flash together (user request 2026-12-07). Focus uses the SEPARATE
+   nav-glow-focus-pulse name so it always restarts even when the card is
+   also hovered (resting cursor) — see the keyframes comment in
+   02-header-footer.css. The persistent accent outline comes from the global
+   :focus-visible rule in 01-base.css. */
+.service-card:hover h2,
+.service-card:hover p {
+	animation: nav-glow-pulse 0.9s ease-out 1;
+}
+
+.service-card:focus-visible h2,
+.service-card:focus-visible p {
+	animation: nav-glow-focus-pulse 0.9s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.service-card:hover h2,
+	.service-card:hover p,
+	.service-card:focus-visible h2,
+	.service-card:focus-visible p {
+		animation: none;
+	}
+}
+
+
 .how {
 	text-align: center;
 }

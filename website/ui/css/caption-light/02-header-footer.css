@@ -219,6 +219,21 @@
 	animation: nav-glow-pulse 0.9s ease-out 1;
 }
 
+.nav-pill:focus-visible .btn-label,
+.nav-pill:focus-visible .btn-icon {
+	animation: nav-glow-focus-pulse 0.9s ease-out 1;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+	.nav-pill:hover .btn-label,
+	.nav-pill:focus-visible .btn-label,
+	.nav-pill:hover .btn-icon,
+	.nav-pill:focus-visible .btn-icon {
+		animation: none;
+	}
+}
+
 
 @keyframes nav-glow-pulse {
 	0%,
@@ -229,6 +244,27 @@
 }
 
 @keyframes nav-glow-pulse {
+	45% {
+		text-shadow: 0 0 5px var(--nav-glow), 0 0 11px var(--nav-glow);
+		filter: drop-shadow(0 0 2px var(--nav-glow));
+	}
+}
+
+
+/* Focus twin with a DIFFERENT animation name: identical visuals, but a
+   distinct name guarantees the flash restarts on keyboard focus even when
+   the element is ALSO hovered (a continuously-matched :hover keeps the same
+   animation declaration applied, which never restarts — seen live 2026-12-07
+   as "translate card doesn't flash on Tab" while the cursor rested on it). */
+@keyframes nav-glow-focus-pulse {
+	0%,
+100% {
+		text-shadow: 0 0 0 rgb(0 0 0 / 0%);
+		filter: drop-shadow(0 0 0 rgb(0 0 0 / 0%));
+	}
+}
+
+@keyframes nav-glow-focus-pulse {
 	45% {
 		text-shadow: 0 0 5px var(--nav-glow), 0 0 11px var(--nav-glow);
 		filter: drop-shadow(0 0 2px var(--nav-glow));
