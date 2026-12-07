@@ -30,9 +30,10 @@
 		<p id="search-error" class="form-error" role="alert" hidden></p>
 	</div>
 
-	<div id="popular-searches" class="popular-searches" hidden data-popular-url="https://script.google.com/macros/s/AKfycbx0yWPOf18_JZxL5IG3f7nelPxFO_SwULaUjzoVzomFWyCu9g3-0pNxlsk8UpzYNeRGXw/exec">
+	<div id="popular-searches" class="popular-searches" data-state="loading" data-popular-url="https://script.google.com/macros/s/AKfycbx0yWPOf18_JZxL5IG3f7nelPxFO_SwULaUjzoVzomFWyCu9g3-0pNxlsk8UpzYNeRGXw/exec">
 		<h2 class="popular-title">{{ @search.popular_title }}</h2>
-		<ul class="popular-list"></ul>
+		<div class="popular-loading" aria-hidden="true"><span class="spinner popular-spinner"></span></div>
+		<ul class="popular-list" hidden></ul>
 		<button id="popular-more" class="link-btn popular-more" type="button" aria-haspopup="dialog" hidden>{{ @search.popular_top100 }}</button>
 	</div>
 

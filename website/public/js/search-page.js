@@ -586,7 +586,8 @@
 				list.appendChild(li);
 			});
 			if (moreBtn && terms.length > 10) moreBtn.hidden = false;
-			box.hidden = false;
+			list.hidden = false;
+			box.dataset.state = 'ready';
 		};
 		function onModalKey(e) {
 			if (e.key === 'Escape') {
@@ -666,12 +667,18 @@
 			return render();
 		}
 		fetch(box.dataset.popularUrl).then((res) => res.ok ? res.json() : null).then((data) => {
-			if (!data || !Array.isArray(data.terms) || !data.terms.length) return;
+			if (!data || !Array.isArray(data.terms) || !data.terms.length) {
+				box.dataset.state = 'error';
+				return;
+			}
 			terms = data.terms.map(norm).filter((entry) => entry && typeof entry.term === 'string' && entry.term);
-			if (!terms.length) return;
+			if (!terms.length) {
+				box.dataset.state = 'error';
+				return;
+			}
 			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: terms })); } catch (e) {}
 			render();
-		}).catch(() => {});
+		}).catch(() => { box.dataset.state = 'error'; });
 	}
 
 	bind();

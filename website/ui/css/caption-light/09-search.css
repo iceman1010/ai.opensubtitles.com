@@ -536,3 +536,52 @@
 		animation: none;
 	}
 }
+
+
+/* Loading state: widget is visible from page load with a spinner in a
+   reserved-height slot, so the content below does not shift when the terms
+   arrive (user request 2026-12-07). Min-heights = measured height of the
+   pills + Top-100 button row with live data, per breakpoint. Error state
+   hides the widget again. Spinner reuses the lang-detect-spin keyframes. */
+.popular-loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 7.5rem;
+}
+
+.popular-spinner {
+	display: inline-block;
+	width: 1.5rem;
+	height: 1.5rem;
+	border: 3px solid color-mix(in srgb, var(--ink) 15%, transparent);
+	border-top-color: var(--accent);
+	border-radius: 50%;
+	animation: lang-detect-spin 0.9s linear infinite;
+}
+
+.popular-searches[data-state='error'] {
+	display: none;
+}
+
+.popular-searches[data-state='ready'] .popular-loading {
+	display: none;
+}
+
+@media (max-width: 48em) {
+	.popular-loading {
+		min-height: 10.5rem;
+	}
+}
+
+@media (max-width: 640px) {
+	.popular-loading {
+		min-height: 16.75rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.popular-spinner {
+		animation-duration: 2s;
+	}
+}
