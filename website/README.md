@@ -92,6 +92,14 @@ file deployed next to `config.php` (not via git).
   the subtitle card's language pill shows the circle flag plus the full
   language name (API list first, `Intl.DisplayNames` fallback); languages
   without a mapped flag use the generic gray `xx.svg`.
+- Model/pricing cache: `Services\PricingCache` fetches `/info/services` +
+  `/info/credits` into `cache/pricing.json` (6 h TTL, `pricing_cache_ttl`),
+  feeding `/pricing` and llms.txt. Force-refresh: `GET /cache/clear?key=…`
+  (`Controllers\Cache`, key hardcoded there) — refetches immediately and
+  returns old/new `fetched_at` as JSON, 404 on a wrong key; on a failed API
+  fetch it deletes the stale file so the next page hit retries instead of
+  waiting out another full TTL. A failed fetch alone would keep stale data
+  for another 6 h (`markFailedAttempt` re-stamps `fetched_at`).
 
 ### API reference page (`/api-docs`)
 - Generated from the OpenAPI spec `assets/opensubtitles_openapi.json` (single

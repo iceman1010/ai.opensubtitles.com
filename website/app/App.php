@@ -48,6 +48,7 @@ class App
 
         $f3->route('GET /api-docs/openapi.json', 'Controllers\ApiDocs->openapi');
         $f3->route('GET /.well-known/ard.json', 'Controllers\Ard->manifest');
+        $f3->route('GET /cache/clear', 'Controllers\Cache->clearPricing');
 
         $f3->set('ONERROR', 'Controllers\Error->show');
 
