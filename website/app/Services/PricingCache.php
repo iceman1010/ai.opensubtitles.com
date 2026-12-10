@@ -38,6 +38,16 @@ class PricingCache
         return $services;
     }
 
+    public function raw(): array
+    {
+        $this->ensureFresh();
+        if (!is_file($this->file)) {
+            return [];
+        }
+        $data = json_decode((string) file_get_contents($this->file), true);
+        return is_array($data['services'] ?? null) ? $data['services'] : [];
+    }
+
     public function packages(): array
     {
         $this->ensureFresh();

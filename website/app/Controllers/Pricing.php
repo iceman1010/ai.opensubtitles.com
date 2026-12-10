@@ -4,13 +4,95 @@ namespace Controllers;
 
 class Pricing extends Base
 {
+    private const EXAMPLES = [
+        ['id' => 'matrix', 'feature_id' => 646193, 'title' => 'The Matrix', 'year' => 1999, 'runtime_min' => 136, 'cues' => 1279, 'characters' => 39217, 'words' => 7636],
+        ['id' => 'inception', 'feature_id' => 554572, 'title' => 'Inception', 'year' => 2010, 'runtime_min' => 148, 'cues' => 1746, 'characters' => 64225, 'words' => 12352],
+        ['id' => 'toystory', 'feature_id' => 517435, 'title' => 'Toy Story', 'year' => 1995, 'runtime_min' => 81, 'cues' => 1143, 'characters' => 39181, 'words' => 7712],
+    ];
+
+    private const EXAMPLE_GROUPS = ['Transcription' => 'runtime_min', 'Translation' => 'characters'];
+
     public function index(\Base $f3): void
     {
         $cache = new \Services\PricingCache($f3);
         $f3->set('services', $cache->get());
         $f3->set('packages', $cache->packages());
+        $this->setExamples($f3, $cache->raw());
         $f3->set('page_title', $f3->get('pricing.title'));
         $f3->set('page_description', $f3->get('pricing.meta_description'));
         $this->render($f3, 'pricing.html', '/pricing');
+    }
+
+    private function setExamples(\Base $f3, array $services): void
+    {
+        if ($services === []) {
+            return;
+        }
+
+        $movies = [];
+        foreach (self::EXAMPLES as $movie) {
+            $movie['poster'] = self::posterUrl((int) $movie['feature_id']);
+            unset($movie['feature_id']);
+            $movies[] = $movie;
+        }
+        $default = $movies[0]['id'];
+        foreach ($movies as &$movie) {
+            $movie['checked_attr'] = $movie['id'] === $default ? ' checked' : '';
+        }
+        unset($movie);
+
+        $units = [];
+        foreach ($movies as $movie) {
+            if ($movie['id'] === $default) {
+                foreach (self::EXAMPLE_GROUPS as $group => $field) {
+                    $units[$group] = $group === 'Transcription' ? $movie[$field] * 60 : $movie[$field];
+                }
+            }
+        }
+
+        $rows = [];
+        foreach (self::EXAMPLE_GROUPS as $group => $field) {
+            $list = $services[$group] ?? null;
+            if (!is_array($list)) {
+                continue;
+            }
+            $table = [];
+            foreach ($list as $svc) {
+                if (!is_array($svc) || !isset($svc['price'])) {
+                    continue;
+                }
+                $table[] = [
+                    'display_name' => (string) ($svc['display_name'] ?? $svc['name'] ?? ''),
+                    'credits' => self::fmtCost((float) $svc['price'] * $units[$group]),
+                ];
+            }
+            usort($table, static fn(array $a, array $b): float => (float) $a['credits'] <=> (float) $b['credits']);
+            if ($table !== []) {
+                $rows[$group] = $table;
+            }
+        }
+        if ($rows === []) {
+            return;
+        }
+
+        $f3->set('examples', $movies);
+        $f3->set('example_default', $default);
+        $f3->set('example_units', $units);
+        $f3->set('example_rows', $rows);
+        $f3->set('examples_data', json_encode(
+            ['default' => $default, 'movies' => $movies, 'services' => $services],
+            JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT
+        ));
+    }
+
+    private static function posterUrl(int $featureId): string
+    {
+        $s = (string) $featureId;
+        return 'https://s8.opensubtitles.com/features/' . substr($s, -1) . '/' . substr($s, -2, 1) . '/' . substr($s, -3, 1) . '/' . $s . '.jpg';
+    }
+
+    private static function fmtCost(float $credits): string
+    {
+        return (string) (int) ceil($credits);
     }
 }

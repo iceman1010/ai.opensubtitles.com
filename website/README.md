@@ -149,6 +149,29 @@ file deployed next to `config.php` (not via git).
   `/ai/credits/buy` (matched by package name) and opens checkout in a new
   tab. (In-page iframe modal was tried and reverted: shop sends
   frame-blocking headers.)
+- Pricing "Real-world examples" calculator (between the model tables and
+  credit packages): three selectable movie cards (The Matrix, Inception,
+  Toy Story) with the poster as full-card background (OpenSubtitles feature
+  CDN, path derived from `feature_id`; inline style attr, cover/centered,
+  portrait `aspect-ratio:2/3`, title centered on top, metadata stack pinned
+  to the card bottom via `margin-top:auto`), showing runtime, subtitle
+  language, cue count, word count and the exact subtitle character count
+  measured from each movie's real downloaded English SRT (constants in
+  `Controllers\Pricing::EXAMPLES`). Layout: 3 cards in one row on desktop
+  and tablet (≥690px viewport); on phones the picker is a horizontal
+  swipe carousel (scroll-snap, ~1.3 cards visible) instead of wrapping.
+  Selecting a card recomputes both cost
+  tables (one row per model, credits only — no USD by decision, discounts
+  vary): transcription = per-second price × runtime seconds, translation =
+  per-character price × subtitle characters, totals shown as whole credits
+  rounded up (matches billing; llms pricing.md states "totals are rounded
+  up"). The controller server-renders
+  the default movie (first card) so no-JS visitors still see real numbers;
+  `public/js/pricing.js` re-renders on selection from a JSON payload
+  (`#pricing-examples-data`, `PricingCache->raw()` unformatted prices —
+  stays correct when API prices change). Unit-word labels are dict keys
+  (`pricing.examples_*`, en + de); llms.txt pricing.md is generated
+  separately and does not include this section.
 - ffmpeg.wasm + mediainfo.js + subsrt-ts are self-hosted in `public/lib/`
   (`ffmpeg/`, `mediainfo/`, `subsrt-ts/`).
 - Subtitle previews (search results, dashboard/job files) open in a modal with
