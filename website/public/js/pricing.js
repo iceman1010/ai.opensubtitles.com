@@ -140,9 +140,28 @@
 	}
 
 	var radios = document.querySelectorAll('input[name="pricing-example"]');
+	var resultsEl = document.querySelector('.example-results');
+	var pickerEl = document.querySelector('.example-picker');
+	var pointerNavAt = 0;
+	if (pickerEl) {
+		pickerEl.addEventListener('pointerdown', function () {
+			pointerNavAt = Date.now();
+		}, { passive: true });
+		pickerEl.addEventListener('keydown', function () {
+			pointerNavAt = 0;
+		}, { passive: true });
+	}
+	function focusResults() {
+		if (!resultsEl) return;
+		var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		resultsEl.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+		resultsEl.focus({ preventScroll: true });
+	}
 	Array.prototype.forEach.call(radios, function (radio) {
 		radio.addEventListener('change', function () {
-			if (radio.checked) render(radio.value);
+			if (!radio.checked) return;
+			render(radio.value);
+			if (Date.now() - pointerNavAt < 1000) focusResults();
 		});
 	});
 })();

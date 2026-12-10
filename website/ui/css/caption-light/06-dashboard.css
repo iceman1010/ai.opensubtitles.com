@@ -55,20 +55,20 @@
 }
 
 
-@media (max-width: 64em) {
+@media (max-width: $bp-desktop) {
 	.dash-cols {
 		flex-direction: column;
 	}
 }
 
-@media (max-width: 64em) {
+@media (max-width: $bp-desktop) {
 	.dash-cols > .card {
 		flex: none;
 		width: 100%;
 	}
 }
 
-@media (max-width: 64em) {
+@media (max-width: $bp-desktop) {
 	.dash-cols > .card + .card {
 		margin-top: var(--gap);
 	}

@@ -231,11 +231,36 @@
 	position:relative;
 }
 
+.cost-teaser {
+	text-align:center;
+}
+
+.teaser-card {
+	background:var(--surface);
+	border:var(--border);
+	border-radius:var(--radius);
+	padding:var(--gap);
+	text-align:left;
+}
+
+.teaser-intro,
+.teaser-note {
+	margin:var(--gap-xs) 0 var(--gap);
+}
+
+.teaser-note {
+	margin-bottom:0;
+}
+
+.teaser-link {
+	margin:var(--gap) 0 0;
+}
+
 .example-nav {
 	display:none;
 }
 
-@media (max-width:689px) {
+@media (max-width: $bp-tablet) {
 	.example-picker {
 		display:flex;
 		overflow-x:auto;

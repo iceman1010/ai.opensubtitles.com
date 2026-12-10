@@ -99,13 +99,13 @@
 }
 
 
-@media (max-width: 640px) {
+@media (max-width: $bp-mobile) {
 	.site-header {
 		padding: var(--gap-sm) 1rem;
 	}
 }
 
-@media (max-width: 640px) {
+@media (max-width: $bp-mobile) {
 	.site-header nav {
 		flex-wrap: wrap;
 		justify-content: flex-end;
@@ -113,7 +113,7 @@
 	}
 }
 
-@media (max-width: 72em) {
+@media (max-width: $bp-wide) {
 	.site-header .btn-label {
 		position: absolute;
 		width: 1px;
@@ -127,7 +127,7 @@
 	}
 }
 
-@media (max-width: 72em) {
+@media (max-width: $bp-wide) {
 	.site-header .nav-pill {
 		padding: 0.3rem 0.45rem;
 	}

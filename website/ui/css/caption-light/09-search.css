@@ -291,7 +291,7 @@
 }
 
 
-@media (max-width: 640px) {
+@media (max-width: $bp-mobile) {
 	.search-row {
 		flex-direction: column;
 	}
@@ -579,13 +579,13 @@
 	display: none;
 }
 
-@media (max-width: 48em) {
+@media (max-width: $bp-tablet) {
 	.popular-loading {
 		min-height: 10.5rem;
 	}
 }
 
-@media (max-width: 640px) {
+@media (max-width: $bp-mobile) {
 	.popular-loading {
 		min-height: 16.75rem;
 	}

@@ -24,6 +24,7 @@ class Base
         foreach (glob($cssDir . '*.css') ?: [] as $cssFile) {
             $cssVersion = max($cssVersion, filemtime($cssFile));
         }
+        $cssVersion = max($cssVersion, filemtime(dirname(__DIR__, 2) . '/app/css_tokens.php'));
         $links = ['</assets/css/caption-light/main.css?v=' . $cssVersion . '>; rel="preload"; as="style"'];
         if (isset($markdown[$page])) {
             $links[] = '<' . $markdown[$page] . '>; rel="alternate"; type="text/markdown"';

@@ -13,6 +13,30 @@
 		<li><strong>3</strong>{{ @translate.how_3_t }} — {{ @translate.how_3_d }}</li>
 	</ol>
 </section>
+<check if="{{ @teaser_rows }}">
+<section class="cost-teaser" aria-labelledby="translate-calc-h2">
+	<h2 id="translate-calc-h2">{{ @translate.calc_h2 }}</h2>
+	<p class="muted teaser-intro">{{ @translate.calc_intro }}</p>
+	<div class="teaser-card">
+		<p class="muted examples-units">{{ @units.subtext }}: <span><span class="ex-units-n">{{ @teaser_units }}</span> {{ @units.chars }}</span> · {{ @teaser_movie.title }} ({{ @teaser_movie.year }})</p>
+		<table class="example-table">
+			<thead>
+				<tr><th scope="col">{{ @units.model }}</th><th scope="col">{{ @units.cost }}</th></tr>
+			</thead>
+			<tbody>
+				<repeat group="{{ @teaser_rows }}" value="{{ @row }}">
+					<tr>
+						<th scope="row">{{ @row.display_name | esc }}</th>
+						<td><strong class="ex-credits">{{ @row.credits }}</strong> {{ @units.credits }}</td>
+					</tr>
+				</repeat>
+			</tbody>
+		</table>
+		<p><a class="btn btn-ghost teaser-link" href="/pricing">{{ @translate.calc_link }}</a></p>
+		<p class="muted teaser-note">{{ @translate.calc_note }}</p>
+	</div>
+</section>
+</check>
 <section class="features">
 	<h2>{{ @translate.get_title }}</h2>
 	<ul>

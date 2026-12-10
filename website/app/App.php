@@ -56,7 +56,28 @@ class App
             $dir = dirname(__DIR__) . '/ui/css/caption-light/';
             $files = array_map('basename', glob($dir . '*.css') ?: []);
             sort($files);
-            echo \Web::instance()->minify($files, 'text/css', true, $dir);
+            $tokens = require dirname(__DIR__) . '/app/css_tokens.php';
+            $newest = filemtime(dirname(__DIR__) . '/app/css_tokens.php');
+            foreach ($files as $file) {
+                $newest = max($newest, filemtime($dir . $file));
+            }
+            $cacheDir = dirname(__DIR__) . '/tmp/cache';
+            if (!is_dir($cacheDir)) {
+                mkdir($cacheDir, 0775, true);
+            }
+            $snapshot = $cacheDir . '/main-css-src.css';
+            if (!is_file($snapshot) || filemtime($snapshot) < $newest) {
+                $src = '';
+                foreach ($files as $file) {
+                    $src .= "\n" . file_get_contents($dir . $file);
+                }
+                $map = [];
+                foreach ($tokens as $name => $value) {
+                    $map['$' . $name] = $value;
+                }
+                file_put_contents($snapshot, strtr($src, $map));
+            }
+            echo \Web::instance()->minify(['main-css-src.css'], 'text/css', true, $cacheDir . '/');
         }, 31536000);
 
         // JS bundle whitelist — public/js files assembled per request. Documented in

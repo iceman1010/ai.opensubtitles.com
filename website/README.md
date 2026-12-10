@@ -158,7 +158,7 @@ file deployed next to `config.php` (not via git).
   language, cue count, word count and the exact subtitle character count
   measured from each movie's real downloaded English SRT (constants in
   `Controllers\Pricing::EXAMPLES`). Layout: 3 cards in one row on desktop
-  and tablet (≥690px viewport); on phones the picker is a horizontal
+  and tablet (≥768px viewport); on phones and small tablets the picker is a horizontal
   swipe carousel (scroll-snap, ~1.3 cards visible) instead of wrapping.
   Selecting a card recomputes both cost
   tables (one row per model, credits only — no USD by decision, discounts
@@ -169,9 +169,26 @@ file deployed next to `config.php` (not via git).
   the default movie (first card) so no-JS visitors still see real numbers;
   `public/js/pricing.js` re-renders on selection from a JSON payload
   (`#pricing-examples-data`, `PricingCache->raw()` unformatted prices —
-  stays correct when API prices change). Unit-word labels are dict keys
-  (`pricing.examples_*`, en + de); llms.txt pricing.md is generated
+  stays correct when API prices change). Selecting a card with pointer/tap
+  also scrolls the results region to the viewport top and moves focus there
+  (`tabindex="-1"`; keyboard arrow selection keeps radio focus so the
+  radiogroup stays arrow-navigable — announced via the aria-live region
+  instead). Unit-word labels are dict keys
+  in the SHARED `units.*` namespace (`common.*`/`nav.*`/`units.*` are the
+  only cross-page namespaces — see docs/scripts/README.md), translated in
+  all 51 locales 2026-12-10 — register calibrated per locale from its own
+  `pricing.lead`/`per_min`/`per_kchars`
+  translations); llms.txt pricing.md is generated
   separately and does not include this section.
+- Cost teasers on `/transcribe` and `/translate` (2026-12-10): a
+  server-rendered `.cost-teaser` section between the how-it-works steps and
+  the features block — the first movie/character numbers of the pricing
+  calculator as a mini table (3 cheapest models, credits rounded up, same
+  `Pricing::EXAMPLES` constants via `Pricing::setTeaser()`, hidden when the
+  pricing cache is empty). Page-unique dict keys (`transcribe.calc_*`,
+  `translate.calc_*` — SEO: genuinely different wording per page), unit
+  words from the shared `units.*` namespace; translated in all 51 locales
+  same-day via `dict_tools.py merge-all` (2 batches 26+24).
 - ffmpeg.wasm + mediainfo.js + subsrt-ts are self-hosted in `public/lib/`
   (`ffmpeg/`, `mediainfo/`, `subsrt-ts/`).
 - Subtitle previews (search results, dashboard/job files) open in a modal with

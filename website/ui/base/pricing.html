@@ -46,38 +46,38 @@
 		<h2 id="pricing-examples-h2">{{ @pricing.examples_h2 }}</h2>
 		<p class="muted examples-intro">{{ @pricing.examples_intro }}</p>
 		<div class="example-carousel">
-			<button type="button" class="example-nav example-nav-prev" aria-label="{{ @pricing.examples_prev }}">&#8249;</button>
+			<button type="button" class="example-nav example-nav-prev" aria-label="{{ @units.prev_movie }}">&#8249;</button>
 			<div class="packages example-picker" role="radiogroup" aria-label="{{ @pricing.examples_h2 }}">
 				<repeat group="{{ @examples }}" value="{{ @ex }}">
 					<label class="package-card example-card" style="background-image:url('{{ @ex.poster }}')">
 						<input type="radio" name="pricing-example" value="{{ @ex.id }}"{{ @ex.checked_attr }}>
 						<span class="example-title">{{ @ex.title | esc }} <span class="example-year">({{ @ex.year }})</span></span>
 						<span class="example-meta">
-							<span>{{ @ex.runtime_min }} {{ @pricing.examples_min }}</span>
+							<span>{{ @ex.runtime_min }} {{ @units.min }}</span>
 							<span>{{ @pricing.examples_lang }}</span>
-							<span>{{ @ex.cues }} {{ @pricing.examples_cues }}</span>
-							<span>{{ @ex.words }} {{ @pricing.examples_words }}</span>
-							<span>{{ @ex.characters }} {{ @pricing.examples_chars }}</span>
+							<span>{{ @ex.cues }} {{ @units.cues }}</span>
+							<span>{{ @ex.words }} {{ @units.words }}</span>
+							<span>{{ @ex.characters }} {{ @units.chars }}</span>
 						</span>
 					</label>
 				</repeat>
 			</div>
-			<button type="button" class="example-nav example-nav-next" aria-label="{{ @pricing.examples_next }}">&#8250;</button>
+			<button type="button" class="example-nav example-nav-next" aria-label="{{ @units.next_movie }}">&#8250;</button>
 		</div>
-		<div class="example-results" aria-live="polite">
+		<div class="example-results" tabindex="-1" aria-live="polite">
 			<check if="{{ @example_rows.Transcription }}">
 				<div class="example-block">
 					<h3>{{ @pricing.transcription }}</h3>
-					<p class="muted examples-units">{{ @pricing.examples_media }}: <span data-units="Transcription"><span class="ex-units-n">{{ @example_units.Transcription }}</span> {{ @pricing.examples_seconds }}</span></p>
+					<p class="muted examples-units">{{ @units.media_length }}: <span data-units="Transcription"><span class="ex-units-n">{{ @example_units.Transcription }}</span> {{ @units.seconds }}</span></p>
 					<table class="example-table" data-group="Transcription">
 						<thead>
-							<tr><th scope="col">{{ @pricing.examples_model }}</th><th scope="col">{{ @pricing.examples_cost }}</th></tr>
+							<tr><th scope="col">{{ @units.model }}</th><th scope="col">{{ @units.cost }}</th></tr>
 						</thead>
 						<tbody>
 							<repeat group="{{ @example_rows.Transcription }}" value="{{ @row }}">
 								<tr>
 									<th scope="row">{{ @row.display_name | esc }}</th>
-									<td><strong class="ex-credits">{{ @row.credits }}</strong> {{ @pricing.examples_credits }}</td>
+									<td><strong class="ex-credits">{{ @row.credits }}</strong> {{ @units.credits }}</td>
 								</tr>
 							</repeat>
 						</tbody>
@@ -87,16 +87,16 @@
 			<check if="{{ @example_rows.Translation }}">
 				<div class="example-block">
 					<h3>{{ @pricing.translation }}</h3>
-					<p class="muted examples-units">{{ @pricing.examples_subtext }}: <span data-units="Translation"><span class="ex-units-n">{{ @example_units.Translation }}</span> {{ @pricing.examples_chars }}</span></p>
+					<p class="muted examples-units">{{ @units.subtext }}: <span data-units="Translation"><span class="ex-units-n">{{ @example_units.Translation }}</span> {{ @units.chars }}</span></p>
 					<table class="example-table" data-group="Translation">
 						<thead>
-							<tr><th scope="col">{{ @pricing.examples_model }}</th><th scope="col">{{ @pricing.examples_cost }}</th></tr>
+							<tr><th scope="col">{{ @units.model }}</th><th scope="col">{{ @units.cost }}</th></tr>
 						</thead>
 						<tbody>
 							<repeat group="{{ @example_rows.Translation }}" value="{{ @row }}">
 								<tr>
 									<th scope="row">{{ @row.display_name | esc }}</th>
-									<td><strong class="ex-credits">{{ @row.credits }}</strong> {{ @pricing.examples_credits }}</td>
+									<td><strong class="ex-credits">{{ @row.credits }}</strong> {{ @units.credits }}</td>
 								</tr>
 							</repeat>
 						</tbody>
@@ -138,5 +138,5 @@
 </check>
 
 <script type="application/json" id="pricing-examples-data">{{ @examples_data | raw }}</script>
-<script type="application/json" id="pricing-examples-labels">{"credits":"{{ @pricing.examples_credits }}"}</script>
+<script type="application/json" id="pricing-examples-labels">{"credits":"{{ @units.credits }}"}</script>
 <script src="/js/pricing.js" defer></script>

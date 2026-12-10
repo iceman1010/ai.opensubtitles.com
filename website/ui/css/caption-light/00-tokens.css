@@ -2,6 +2,11 @@
  * Every --variable the site uses, light + dark. Components only ever
  * reference var(--…). Joined + minified server-side into
  * /assets/css/caption-light/main.css (F3 route in app/App.php).
+ *
+ * Size media queries: NEVER raw px/em — write `@media (max-width: $bp-tablet)`.
+ * The $bp-* values live in app/css_tokens.php (em only) and are substituted
+ * server-side before minify; var() is invalid inside @media preconditions,
+ * so breakpoints cannot be :root custom properties.
  */
 
 :root {

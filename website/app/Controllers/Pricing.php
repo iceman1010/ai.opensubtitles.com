@@ -85,6 +85,34 @@ class Pricing extends Base
         ));
     }
 
+    public static function setTeaser(\Base $f3, array $services, string $group): void
+    {
+        $list = $services[$group] ?? null;
+        if (!is_array($list) || $list === []) {
+            return;
+        }
+        $movie = self::EXAMPLES[0];
+        $units = $group === 'Transcription' ? $movie['runtime_min'] * 60 : $movie['characters'];
+        $table = [];
+        foreach ($list as $svc) {
+            if (!is_array($svc) || !isset($svc['price'])) {
+                continue;
+            }
+            $table[] = [
+                'display_name' => (string) ($svc['display_name'] ?? $svc['name'] ?? ''),
+                'credits' => self::fmtCost((float) $svc['price'] * $units),
+            ];
+        }
+        usort($table, static fn(array $a, array $b): float => (float) $a['credits'] <=> (float) $b['credits']);
+        $table = array_slice($table, 0, 3);
+        if ($table === []) {
+            return;
+        }
+        $f3->set('teaser_movie', ['title' => $movie['title'], 'year' => $movie['year']]);
+        $f3->set('teaser_units', $units);
+        $f3->set('teaser_rows', $table);
+    }
+
     private static function posterUrl(int $featureId): string
     {
         $s = (string) $featureId;
