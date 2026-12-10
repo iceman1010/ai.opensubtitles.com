@@ -34,6 +34,35 @@
 		});
 	}
 
+	var carousel = document.querySelector('.example-carousel');
+	if (carousel) {
+		var picker = carousel.querySelector('.example-picker');
+		var prevBtn = carousel.querySelector('.example-nav-prev');
+		var nextBtn = carousel.querySelector('.example-nav-next');
+		if (picker && prevBtn && nextBtn) {
+			var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+			var cardStep = function () {
+				var card = picker.querySelector('.example-card');
+				var gap = parseFloat(window.getComputedStyle(picker).columnGap);
+				if (!isFinite(gap)) gap = 16;
+				return card ? card.getBoundingClientRect().width + gap : 240;
+			};
+			var navUpdate = function () {
+				var max = picker.scrollWidth - picker.clientWidth;
+				prevBtn.disabled = picker.scrollLeft <= 1;
+				nextBtn.disabled = max <= 1 || picker.scrollLeft >= max - 1;
+			};
+			var navGo = function (dir) {
+				picker.scrollBy({ left: dir * cardStep(), behavior: reduced ? 'auto' : 'smooth' });
+			};
+			prevBtn.addEventListener('click', function () { navGo(-1); });
+			nextBtn.addEventListener('click', function () { navGo(1); });
+			picker.addEventListener('scroll', navUpdate, { passive: true });
+			window.addEventListener('resize', navUpdate);
+			navUpdate();
+		}
+	}
+
 	var dataEl = document.getElementById('pricing-examples-data');
 	if (!dataEl) return;
 

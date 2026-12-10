@@ -490,6 +490,8 @@
   "pricing.examples_cost": "Cost",
   "pricing.examples_credits": "credits",
   "pricing.examples_note": "Actual costs depend on the exact duration and character count of your own file.",
+  "pricing.examples_prev": "Previous movie",
+  "pricing.examples_next": "Next movie",
   "job.quality_pass": "Quality check passed",
   "job.quality_fail": "Quality check failed — {n} credits refunded",
   "job.quality_fail_note": "The file is still fully downloadable. Because it didn’t pass our quality standards, this one is on us — if you’d like a better result, just rerun the job.",

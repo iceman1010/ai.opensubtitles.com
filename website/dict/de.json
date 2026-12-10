@@ -490,6 +490,8 @@
   "pricing.examples_cost": "Kosten",
   "pricing.examples_credits": "Credits",
   "pricing.examples_note": "Die tatsächlichen Kosten hängen von der genauen Länge und Zeichenanzahl der eigenen Datei ab.",
+  "pricing.examples_prev": "Vorheriger Film",
+  "pricing.examples_next": "Nächster Film",
   "job.quality_pass": "Qualitätsprüfung bestanden",
   "job.quality_fail": "Qualitätsprüfung fehlgeschlagen – {n} Credits zurückerstattet",
   "job.quality_fail_note": "Die Datei bleibt weiterhin vollständig herunterladbar. Da sie unsere Qualitätsstandards nicht erfüllt hat, geht dieser Auftrag auf unsere Kosten – wenn du ein besseres Ergebnis möchtest, führe den Auftrag einfach erneut aus.",

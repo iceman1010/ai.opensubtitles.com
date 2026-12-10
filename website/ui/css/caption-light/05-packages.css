@@ -227,6 +227,14 @@
 	gap:var(--gap-xs);
 }
 
+.example-carousel {
+	position:relative;
+}
+
+.example-nav {
+	display:none;
+}
+
 @media (max-width:689px) {
 	.example-picker {
 		display:flex;
@@ -234,10 +242,51 @@
 		-webkit-overflow-scrolling:touch;
 		scroll-snap-type:x mandatory;
 		scroll-padding:var(--gap-sm);
+		scrollbar-width:none;
+	}
+	.example-picker::-webkit-scrollbar {
+		display:none;
 	}
 	.example-card {
 		flex:0 0 72%;
 		scroll-snap-align:start;
+	}
+	.example-nav {
+		display:flex;
+		align-items:center;
+		justify-content:center;
+		position:absolute;
+		top:50%;
+		transform:translateY(-50%);
+		z-index:2;
+		width:2.6rem;
+		height:2.6rem;
+		border-radius:50%;
+		border:var(--border);
+		background:color-mix(in srgb, var(--surface) 82%, transparent);
+		color:var(--ink);
+		font-size:1.5rem;
+		line-height:1;
+		padding:0 0 0.15rem;
+		cursor:pointer;
+		box-shadow:var(--shadow);
+	}
+	.example-nav:not([disabled]):hover {
+		background:var(--surface);
+	}
+	.example-nav[disabled] {
+		opacity:0.35;
+		cursor:default;
+	}
+	.example-nav:focus-visible {
+		outline:2px solid var(--accent);
+		outline-offset:2px;
+	}
+	.example-nav-prev {
+		left:0.4rem;
+	}
+	.example-nav-next {
+		right:0.4rem;
 	}
 }
 

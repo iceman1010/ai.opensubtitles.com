@@ -45,20 +45,24 @@
 	<section class="pricing-examples" aria-labelledby="pricing-examples-h2">
 		<h2 id="pricing-examples-h2">{{ @pricing.examples_h2 }}</h2>
 		<p class="muted examples-intro">{{ @pricing.examples_intro }}</p>
-		<div class="packages example-picker" role="radiogroup" aria-label="{{ @pricing.examples_h2 }}">
-			<repeat group="{{ @examples }}" value="{{ @ex }}">
-				<label class="package-card example-card" style="background-image:url('{{ @ex.poster }}')">
-					<input type="radio" name="pricing-example" value="{{ @ex.id }}"{{ @ex.checked_attr }}>
-					<span class="example-title">{{ @ex.title | esc }} <span class="example-year">({{ @ex.year }})</span></span>
-					<span class="example-meta">
-						<span>{{ @ex.runtime_min }} {{ @pricing.examples_min }}</span>
-						<span>{{ @pricing.examples_lang }}</span>
-						<span>{{ @ex.cues }} {{ @pricing.examples_cues }}</span>
-						<span>{{ @ex.words }} {{ @pricing.examples_words }}</span>
-						<span>{{ @ex.characters }} {{ @pricing.examples_chars }}</span>
-					</span>
-				</label>
-			</repeat>
+		<div class="example-carousel">
+			<button type="button" class="example-nav example-nav-prev" aria-label="{{ @pricing.examples_prev }}">&#8249;</button>
+			<div class="packages example-picker" role="radiogroup" aria-label="{{ @pricing.examples_h2 }}">
+				<repeat group="{{ @examples }}" value="{{ @ex }}">
+					<label class="package-card example-card" style="background-image:url('{{ @ex.poster }}')">
+						<input type="radio" name="pricing-example" value="{{ @ex.id }}"{{ @ex.checked_attr }}>
+						<span class="example-title">{{ @ex.title | esc }} <span class="example-year">({{ @ex.year }})</span></span>
+						<span class="example-meta">
+							<span>{{ @ex.runtime_min }} {{ @pricing.examples_min }}</span>
+							<span>{{ @pricing.examples_lang }}</span>
+							<span>{{ @ex.cues }} {{ @pricing.examples_cues }}</span>
+							<span>{{ @ex.words }} {{ @pricing.examples_words }}</span>
+							<span>{{ @ex.characters }} {{ @pricing.examples_chars }}</span>
+						</span>
+					</label>
+				</repeat>
+			</div>
+			<button type="button" class="example-nav example-nav-next" aria-label="{{ @pricing.examples_next }}">&#8250;</button>
 		</div>
 		<div class="example-results" aria-live="polite">
 			<check if="{{ @example_rows.Transcription }}">

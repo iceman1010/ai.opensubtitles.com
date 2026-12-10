@@ -490,6 +490,8 @@
   "pricing.examples_cost": "Table column header for the cost; values are credits only (no USD — discount-dependent by decision).",
   "pricing.examples_credits": "Unit word after the cost number in the table cells; brand unit, keep as in de.json notes.",
   "pricing.examples_note": "Muted disclaimer under the tables: real files are billed by exact duration and character count.",
+  "pricing.examples_prev": "aria-label for the icon-only previous button of the mobile poster carousel (chevron glyph is decorative).",
+  "pricing.examples_next": "aria-label for the icon-only next button of the mobile poster carousel.",
   "job.quality_pass": "Status text on job page: quality check passed. Short.",
   "job.quality_fail": "Status text on failed check: quality failed, N credits refunded. MUST keep the {n} placeholder.",
   "job.quality_fail_note": "Shown directly under the refund alert (job.quality_fail), only when the quality check FAILED: the file stays downloadable, the failed job is free of charge (\"on us\"), and rerunning the job may yield better quality. IMPORTANT: never use a straight apostrophe in this string — it is embedded in a single-quoted JS literal (window.JOB_I18N in job.html) and a straight quote breaks the whole inline script. Use the typographic apostrophe U+2019 instead. No placeholders.",
