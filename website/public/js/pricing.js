@@ -154,13 +154,29 @@
 	function focusResults() {
 		if (!resultsEl) return;
 		var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-		resultsEl.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+		var rect = resultsEl.getBoundingClientRect();
+		var visible = Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0);
+		if (visible < rect.height * 0.25) {
+			resultsEl.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+		}
 		resultsEl.focus({ preventScroll: true });
+	}
+	function flashResults() {
+		if (!resultsEl) return;
+		resultsEl.classList.remove('flash');
+		void resultsEl.offsetWidth;
+		resultsEl.classList.add('flash');
+	}
+	if (resultsEl) {
+		resultsEl.addEventListener('animationend', function () {
+			resultsEl.classList.remove('flash');
+		});
 	}
 	Array.prototype.forEach.call(radios, function (radio) {
 		radio.addEventListener('change', function () {
 			if (!radio.checked) return;
 			render(radio.value);
+			flashResults();
 			if (Date.now() - pointerNavAt < 1000) focusResults();
 		});
 	});

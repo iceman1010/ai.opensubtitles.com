@@ -51,7 +51,15 @@
 				<repeat group="{{ @examples }}" value="{{ @ex }}">
 					<label class="package-card example-card" style="background-image:url('{{ @ex.poster }}')">
 						<input type="radio" name="pricing-example" value="{{ @ex.id }}"{{ @ex.checked_attr }}>
-						<span class="example-title">{{ @ex.title | esc }} <span class="example-year">({{ @ex.year }})</span></span>
+						<check if="{{ @ex.series }}">
+							<true>
+								<span class="example-title">{{ @ex.series | esc }} <span class="example-year">({{ @ex.year }})</span></span>
+								<span class="example-episode">{{ @ex.title | esc }} · {{ @ex.se }}</span>
+							</true>
+							<false>
+								<span class="example-title">{{ @ex.title | esc }} <span class="example-year">({{ @ex.year }})</span></span>
+							</false>
+						</check>
 						<span class="example-meta">
 							<span>{{ @ex.runtime_min }} {{ @units.min }}</span>
 							<span>{{ @pricing.examples_lang }}</span>

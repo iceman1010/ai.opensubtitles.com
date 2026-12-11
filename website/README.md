@@ -150,16 +150,30 @@ file deployed next to `config.php` (not via git).
   tab. (In-page iframe modal was tried and reverted: shop sends
   frame-blocking headers.)
 - Pricing "Real-world examples" calculator (between the model tables and
-  credit packages): three selectable movie cards (The Matrix, Inception,
-  Toy Story) with the poster as full-card background (OpenSubtitles feature
+  credit packages): eight selectable example cards — three films (The Matrix,
+  Inception, Toy Story) plus five series episodes (Simpsons "Marge vs. the
+  Monorail" + "Last Exit to Springfield", The Office "Dinner Party", Breaking
+  Bad "Ozymandias", Game of Thrones "Hardhome") — with the poster as
+  full-card background (OpenSubtitles feature
   CDN, path derived from `feature_id`; inline style attr, cover/centered,
   portrait `aspect-ratio:2/3`, title centered on top, metadata stack pinned
-  to the card bottom via `margin-top:auto`), showing runtime, subtitle
+  to the card bottom via `margin-top:auto`). Episode cards show the SERIES
+  name as the prominent title with episode title + season/episode code in a
+  smaller line beneath (`.example-episode`); film cards keep a plain title,
+  no episode line. Cards show runtime, subtitle
   language, cue count, word count and the exact subtitle character count
-  measured from each movie's real downloaded English SRT (constants in
-  `Controllers\Pricing::EXAMPLES`). Layout: 3 cards in one row on desktop
-  and tablet (≥768px viewport); on phones and small tablets the picker is a horizontal
-  swipe carousel (scroll-snap, ~1.3 cards visible) instead of wrapping.
+  measured from each example's real downloaded English SRT (constants in
+  `Controllers\Pricing::EXAMPLES`; measured + poster-verified via
+  `docs/scripts/examples_research.py`). A muted note under the tables (dict
+  `pricing.examples_note`, all 51 locales) spells out the dialogue-density
+  insight: subtitle text per minute varies wildly between titles, so for
+  translation the character count — not runtime — is what drives cost.
+  Selecting a card scrolls the results into view only when less than 25%
+  of them are visible (none of that yank on large screens) and plays the
+  one-shot nav-glow blue flash on the cost tables every time they re-render. Layout: a carousel at ALL widths —
+  exactly 3 cards per view on tablet/desktop (`flex-basis:
+  calc((100% - 2 * var(--gap)) / 3)` from `$bp-tablet` up), one card + peek
+  on smaller viewports; prev/next buttons visible whenever scrollable.
   Selecting a card recomputes both cost
   tables (one row per model, credits only — no USD by decision, discounts
   vary): transcription = per-second price × runtime seconds, translation =

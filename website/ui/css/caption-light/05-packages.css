@@ -161,11 +161,27 @@
 
 /* Real-world example calculator (pricing.html) */
 
+/* Carousel at ALL widths: mobile shows one card + peek, $bp-tablet and up
+ * shows exactly 3 cards per view; everything beyond view is reached via the
+ * prev/next buttons. 8 example entries (films + series episodes). */
+
 .example-picker {
-	grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));
+	display:flex;
+	gap:var(--gap);
+	overflow-x:auto;
+	-webkit-overflow-scrolling:touch;
+	scroll-snap-type:x mandatory;
+	scroll-padding:var(--gap-sm);
+	scrollbar-width:none;
+}
+
+.example-picker::-webkit-scrollbar {
+	display:none;
 }
 
 .example-card {
+	flex:0 0 72%;
+	scroll-snap-align:start;
 	cursor:pointer;
 	position:relative;
 	background-size:cover;
@@ -210,6 +226,13 @@
 	font-weight:800;
 	font-size:calc(var(--fs-xl) * 1.2);
 	line-height:var(--gap);
+	overflow-wrap:anywhere;
+}
+
+.example-episode {
+	font-weight:400;
+	font-size:calc(var(--fs-md) * 1.2);
+	line-height:1.3;
 	overflow-wrap:anywhere;
 }
 
@@ -262,61 +285,51 @@
 }
 
 .example-nav {
-	display:none;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	position:absolute;
+	top:50%;
+	transform:translateY(-50%);
+	z-index:2;
+	width:2.6rem;
+	height:2.6rem;
+	border-radius:50%;
+	border:var(--border);
+	background:color-mix(in srgb, var(--surface) 82%, transparent);
+	color:var(--ink);
+	font-size:1.5rem;
+	line-height:1;
+	padding:0 0 0.15rem;
+	cursor:pointer;
+	box-shadow:var(--shadow);
 }
 
-@media (max-width: $bp-tablet) {
-	.example-picker {
-		display:flex;
-		overflow-x:auto;
-		-webkit-overflow-scrolling:touch;
-		scroll-snap-type:x mandatory;
-		scroll-padding:var(--gap-sm);
-		scrollbar-width:none;
-	}
-	.example-picker::-webkit-scrollbar {
-		display:none;
-	}
+.example-nav:not([disabled]):hover {
+	background:var(--surface);
+}
+
+.example-nav[disabled] {
+	opacity:0.35;
+	cursor:default;
+}
+
+.example-nav:focus-visible {
+	outline:2px solid var(--accent);
+	outline-offset:2px;
+}
+
+.example-nav-prev {
+	left:0.4rem;
+}
+
+.example-nav-next {
+	right:0.4rem;
+}
+
+@media (min-width: $bp-tablet) {
 	.example-card {
-		flex:0 0 72%;
-		scroll-snap-align:start;
-	}
-	.example-nav {
-		display:flex;
-		align-items:center;
-		justify-content:center;
-		position:absolute;
-		top:50%;
-		transform:translateY(-50%);
-		z-index:2;
-		width:2.6rem;
-		height:2.6rem;
-		border-radius:50%;
-		border:var(--border);
-		background:color-mix(in srgb, var(--surface) 82%, transparent);
-		color:var(--ink);
-		font-size:1.5rem;
-		line-height:1;
-		padding:0 0 0.15rem;
-		cursor:pointer;
-		box-shadow:var(--shadow);
-	}
-	.example-nav:not([disabled]):hover {
-		background:var(--surface);
-	}
-	.example-nav[disabled] {
-		opacity:0.35;
-		cursor:default;
-	}
-	.example-nav:focus-visible {
-		outline:2px solid var(--accent);
-		outline-offset:2px;
-	}
-	.example-nav-prev {
-		left:0.4rem;
-	}
-	.example-nav-next {
-		right:0.4rem;
+		flex-basis:calc((100% - 2 * var(--gap)) / 3);
 	}
 }
 
@@ -325,6 +338,20 @@
 	display:grid;
 	grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));
 	gap:var(--gap);
+}
+
+/* Re-render flash — same one-shot nav-glow-pulse as the navbar (keyframes
+   in 02-header-footer.css, themed --nav-glow). JS adds .flash on the region
+   every time the tables re-render (selection change) and removes it on
+   animationend. */
+.example-results.flash .example-table {
+	animation: nav-glow-pulse 0.9s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.example-results.flash .example-table {
+		animation: none;
+	}
 }
 
 .example-block h3 {

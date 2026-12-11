@@ -5,9 +5,14 @@ namespace Controllers;
 class Pricing extends Base
 {
     private const EXAMPLES = [
-        ['id' => 'matrix', 'feature_id' => 646193, 'title' => 'The Matrix', 'year' => 1999, 'runtime_min' => 136, 'cues' => 1279, 'characters' => 39217, 'words' => 7636],
-        ['id' => 'inception', 'feature_id' => 554572, 'title' => 'Inception', 'year' => 2010, 'runtime_min' => 148, 'cues' => 1746, 'characters' => 64225, 'words' => 12352],
-        ['id' => 'toystory', 'feature_id' => 517435, 'title' => 'Toy Story', 'year' => 1995, 'runtime_min' => 81, 'cues' => 1143, 'characters' => 39181, 'words' => 7712],
+        ['id' => 'matrix', 'feature_id' => 646193, 'title' => 'The Matrix', 'series' => null, 'se' => null, 'year' => 1999, 'runtime_min' => 136, 'cues' => 1279, 'characters' => 39217, 'words' => 7636],
+        ['id' => 'inception', 'feature_id' => 554572, 'title' => 'Inception', 'series' => null, 'se' => null, 'year' => 2010, 'runtime_min' => 148, 'cues' => 1746, 'characters' => 64225, 'words' => 12352],
+        ['id' => 'toystory', 'feature_id' => 517435, 'title' => 'Toy Story', 'series' => null, 'se' => null, 'year' => 1995, 'runtime_min' => 81, 'cues' => 1143, 'characters' => 39181, 'words' => 7712],
+        ['id' => 'monorail', 'feature_id' => 29505, 'title' => 'Marge vs. the Monorail', 'series' => 'The Simpsons', 'se' => 'S04 E12', 'year' => 1993, 'runtime_min' => 22, 'cues' => 362, 'characters' => 14202, 'words' => 2752],
+        ['id' => 'lastexit', 'feature_id' => 29515, 'title' => 'Last Exit to Springfield', 'series' => 'The Simpsons', 'se' => 'S04 E17', 'year' => 1993, 'runtime_min' => 24, 'cues' => 328, 'characters' => 12199, 'words' => 2363],
+        ['id' => 'dinnerparty', 'feature_id' => 74791, 'title' => 'Dinner Party', 'series' => 'The Office', 'se' => 'S04 E13', 'year' => 2008, 'runtime_min' => 22, 'cues' => 447, 'characters' => 14886, 'words' => 2969],
+        ['id' => 'ozymandias', 'feature_id' => 178979, 'title' => 'Ozymandias', 'series' => 'Breaking Bad', 'se' => 'S05 E14', 'year' => 2013, 'runtime_min' => 47, 'cues' => 545, 'characters' => 16152, 'words' => 3279],
+        ['id' => 'hardhome', 'feature_id' => 278358, 'title' => 'Hardhome', 'series' => 'Game of Thrones', 'se' => 'S05 E08', 'year' => 2015, 'runtime_min' => 62, 'cues' => 658, 'characters' => 20888, 'words' => 4175],
     ];
 
     private const EXAMPLE_GROUPS = ['Transcription' => 'runtime_min', 'Translation' => 'characters'];
