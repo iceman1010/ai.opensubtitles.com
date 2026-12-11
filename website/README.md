@@ -169,7 +169,10 @@ file deployed next to `config.php` (not via git).
   the default movie (first card) so no-JS visitors still see real numbers;
   `public/js/pricing.js` re-renders on selection from a JSON payload
   (`#pricing-examples-data`, `PricingCache->raw()` unformatted prices —
-  stays correct when API prices change). Selecting a card with pointer/tap
+  stays correct when API prices change). The section is anchorable as
+  `/pricing#examples` (`id="examples"`, `scroll-margin-top` clears the
+  sticky header) — the cost teasers on `/transcribe` and `/translate` link
+  there. Selecting a card with pointer/tap
   also scrolls the results region to the viewport top and moves focus there
   (`tabindex="-1"`; keyboard arrow selection keeps radio focus so the
   radiogroup stays arrow-navigable — announced via the aria-live region

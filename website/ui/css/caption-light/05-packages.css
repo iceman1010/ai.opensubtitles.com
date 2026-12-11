@@ -227,6 +227,11 @@
 	gap:var(--gap-xs);
 }
 
+.pricing-examples {
+	/* clears the sticky header (~4.2rem) when jumped to via #examples */
+	scroll-margin-top: 5rem;
+}
+
 .example-carousel {
 	position:relative;
 }
