@@ -315,7 +315,7 @@
   "read.line_length": "行長",
   "read.line_count": "行数",
   "search.title": "字幕検索 — AI OpenSubtitles",
-  "search.meta_description": "映画・ドラマの字幕を多言語で検索します。無料でダウンロードするか、AIで生成できます。",
+  "search.meta_description": "映画・ドラマの字幕を数十言語で検索 — 無料、アカウント不要。無料アカウントでSRTとしてダウンロードできます。AI生成の字幕にはクレジットが必要です。",
   "search.h1": "数十言語の字幕を検索",
   "search.lightbox_title": "ポスタープレビュー",
   "search.mode_label": "検索モード",

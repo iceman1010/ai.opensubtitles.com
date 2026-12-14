@@ -315,7 +315,7 @@
   "read.line_length": "Rivin pituus",
   "read.line_count": "Rivien määrä",
   "search.title": "Hae tekstejä — AI OpenSubtitles",
-  "search.meta_description": "Hae tekstejä elokuviin ja sarjoihin monilla kielillä. Lataa ilmaiseksi tai luo tekoälyllä.",
+  "search.meta_description": "Hae tekstityksiä elokuviin ja sarjoihin kymmenillä kielillä — ilmaiseksi, ilman tiliä. Lataa ne SRT-muodossa ilmaisella tilillä; tekoälyllä luodut tekstitykset maksavat kreditejä.",
   "search.h1": "Hae tekstityksiä kymmenillä kielillä",
   "search.lightbox_title": "Julisteen esikatselu",
   "search.mode_label": "Hakutila",

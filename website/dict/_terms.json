@@ -1,0 +1,789 @@
+{
+  "_note": "Fact-term lexicon per locale for the `facts` lint — lowercased surface forms that must occur in a translation when the key's FACTS list tags the concept. Managed via: dict_tools.py terms-set",
+  "af": {
+    "free": [
+      "gratis"
+    ],
+    "account": [
+      "rekening"
+    ],
+    "credits": [
+      "krediet"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "ar": {
+    "free": [
+      "مجان"
+    ],
+    "account": [
+      "حساب"
+    ],
+    "credits": [
+      "أرصد",
+      "رصيد"
+    ],
+    "ai": [
+      "ai",
+      "الذكاء الاصطناعي",
+      "ذكاء اصطناعي",
+      "ذكاء الاصطناعي"
+    ]
+  },
+  "az": {
+    "free": [
+      "pulsuz"
+    ],
+    "account": [
+      "hesab"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "be": {
+    "free": [
+      "бясплатн"
+    ],
+    "account": [
+      "акаўнт",
+      "запіс"
+    ],
+    "credits": [
+      "крэдыт"
+    ],
+    "ai": [
+      "ai",
+      "шi"
+    ]
+  },
+  "bg": {
+    "free": [
+      "безплатн"
+    ],
+    "account": [
+      "акаунт",
+      "профил"
+    ],
+    "credits": [
+      "кредит"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "bs": {
+    "free": [
+      "besplatn"
+    ],
+    "account": [
+      "račun"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "ca": {
+    "free": [
+      "gratu",
+      "sense càrrec"
+    ],
+    "account": [
+      "compte"
+    ],
+    "credits": [
+      "crèdit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "cs": {
+    "free": [
+      "bezplatn",
+      "zdarma"
+    ],
+    "account": [
+      "účt"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "da": {
+    "free": [
+      "gratis",
+      "kostnadsfri"
+    ],
+    "account": [
+      "konto"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "de": {
+    "free": [
+      "gebührenfrei",
+      "gratis",
+      "kostenlos"
+    ],
+    "account": [
+      "kont"
+    ],
+    "credits": [
+      "credit",
+      "gutschrift",
+      "kredit"
+    ],
+    "ai": [
+      "ai",
+      "ki"
+    ]
+  },
+  "el": {
+    "free": [
+      "δωρεάν"
+    ],
+    "account": [
+      "λογαριασμ"
+    ],
+    "credits": [
+      "πιστώ"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "es": {
+    "free": [
+      "gratis",
+      "gratuit"
+    ],
+    "account": [
+      "cuenta"
+    ],
+    "credits": [
+      "crédit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "et": {
+    "free": [
+      "tasuta"
+    ],
+    "account": [
+      "kont"
+    ],
+    "credits": [
+      "kredii"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "fa": {
+    "free": [
+      "رایگان",
+      "مجانی"
+    ],
+    "account": [
+      "حساب"
+    ],
+    "credits": [
+      "کردیت"
+    ],
+    "ai": [
+      "ai",
+      "هوش مصنوعی"
+    ]
+  },
+  "fi": {
+    "free": [
+      "ilmais",
+      "maksut",
+      "veloituksetta"
+    ],
+    "account": [
+      "tili"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai",
+      "tekoäly"
+    ]
+  },
+  "fr": {
+    "free": [
+      "gratuit"
+    ],
+    "account": [
+      "compte"
+    ],
+    "credits": [
+      "crédit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "gl": {
+    "free": [
+      "gratu",
+      "sen cargo"
+    ],
+    "account": [
+      "conta"
+    ],
+    "credits": [
+      "crédit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "he": {
+    "free": [
+      "בחינם",
+      "חינם",
+      "ללא תשלום"
+    ],
+    "account": [
+      "חשבו",
+      "חשבון"
+    ],
+    "credits": [
+      "קרדיט"
+    ],
+    "ai": [
+      "ai",
+      "בינה מלאכותית"
+    ]
+  },
+  "hi": {
+    "free": [
+      "निःशुल्क",
+      "मुफ़्त",
+      "मुफ्त"
+    ],
+    "account": [
+      "अकाउंट"
+    ],
+    "credits": [
+      "क्रेडिट"
+    ],
+    "ai": [
+      "ai",
+      "एआई"
+    ]
+  },
+  "hr": {
+    "free": [
+      "besplatn"
+    ],
+    "account": [
+      "račun"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "hu": {
+    "free": [
+      "díjmentes",
+      "ingyen"
+    ],
+    "account": [
+      "fiók"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "id": {
+    "free": [
+      "gratis"
+    ],
+    "account": [
+      "akun"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "is": {
+    "free": [
+      "án gjalds",
+      "ókeypis"
+    ],
+    "account": [
+      "aðgang",
+      "reikning"
+    ],
+    "credits": [
+      "eining"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "it": {
+    "free": [
+      "gratis",
+      "gratuit"
+    ],
+    "account": [
+      "account"
+    ],
+    "credits": [
+      "credit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "ja": {
+    "free": [
+      "無料"
+    ],
+    "account": [
+      "アカウント"
+    ],
+    "credits": [
+      "クレジット"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "ko": {
+    "free": [
+      "무료"
+    ],
+    "account": [
+      "계정"
+    ],
+    "credits": [
+      "크레딧"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "lt": {
+    "free": [
+      "nemokam"
+    ],
+    "account": [
+      "paskyr"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "lv": {
+    "free": [
+      "bez maksas",
+      "bezmaksas"
+    ],
+    "account": [
+      "kont"
+    ],
+    "credits": [
+      "kredīt"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "mk": {
+    "free": [
+      "бесплатно"
+    ],
+    "account": [
+      "сметк"
+    ],
+    "credits": [
+      "кредит"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "ms": {
+    "free": [
+      "percuma"
+    ],
+    "account": [
+      "akaun"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "nl": {
+    "free": [
+      "gratis",
+      "kosteloos"
+    ],
+    "account": [
+      "account"
+    ],
+    "credits": [
+      "credit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "no": {
+    "free": [
+      "gratis",
+      "kostnadsfritt"
+    ],
+    "account": [
+      "konto"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "pl": {
+    "free": [
+      "bezpłatn",
+      "darmo"
+    ],
+    "account": [
+      "kont"
+    ],
+    "credits": [
+      "kredyt"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "pt-br": {
+    "free": [
+      "gratuit",
+      "grátis",
+      "sem custo"
+    ],
+    "account": [
+      "conta"
+    ],
+    "credits": [
+      "crédit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "pt": {
+    "free": [
+      "gratuit",
+      "grátis",
+      "sem custos"
+    ],
+    "account": [
+      "conta"
+    ],
+    "credits": [
+      "crédit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "ro": {
+    "free": [
+      "gratuit"
+    ],
+    "account": [
+      "cont"
+    ],
+    "credits": [
+      "credit"
+    ],
+    "ai": [
+      "ai",
+      "ia"
+    ]
+  },
+  "ru": {
+    "free": [
+      "бесплатн"
+    ],
+    "account": [
+      "аккаунт",
+      "учетн",
+      "учётн"
+    ],
+    "credits": [
+      "кредит"
+    ],
+    "ai": [
+      "ai",
+      "ии"
+    ]
+  },
+  "sk": {
+    "free": [
+      "bezplatn",
+      "zadarmo",
+      "zdarma"
+    ],
+    "account": [
+      "účt"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "sl": {
+    "free": [
+      "brezplačn",
+      "zastonj"
+    ],
+    "account": [
+      "račun"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "sq": {
+    "free": [
+      "falas"
+    ],
+    "account": [
+      "llogari"
+    ],
+    "credits": [
+      "kredi"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "sr": {
+    "free": [
+      "besplatn"
+    ],
+    "account": [
+      "nalog",
+      "naloz"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "sv": {
+    "free": [
+      "gratis",
+      "kostnadsfri"
+    ],
+    "account": [
+      "konto"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "th": {
+    "free": [
+      "ฟรี"
+    ],
+    "account": [
+      "บัญชี"
+    ],
+    "credits": [
+      "เครดิต"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "tl": {
+    "free": [
+      "libre"
+    ],
+    "account": [
+      "account"
+    ],
+    "credits": [
+      "credit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "tr": {
+    "free": [
+      "bedava",
+      "gratis",
+      "ücretsiz"
+    ],
+    "account": [
+      "hesab",
+      "hesap"
+    ],
+    "credits": [
+      "kredi"
+    ],
+    "ai": [
+      "ai",
+      "yapay zeka",
+      "yapay zekâ",
+      "yz"
+    ]
+  },
+  "uk": {
+    "free": [
+      "безкоштовн"
+    ],
+    "account": [
+      "аккаунт",
+      "запис"
+    ],
+    "credits": [
+      "кредит"
+    ],
+    "ai": [
+      "ai",
+      "шi"
+    ]
+  },
+  "ur": {
+    "free": [
+      "مفت"
+    ],
+    "account": [
+      "اکاؤنٹ"
+    ],
+    "credits": [
+      "کریڈٹ"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "uz": {
+    "free": [
+      "bepul"
+    ],
+    "account": [
+      "hisob"
+    ],
+    "credits": [
+      "kredit"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "vi": {
+    "free": [
+      "miễn phí"
+    ],
+    "account": [
+      "tài khoản"
+    ],
+    "credits": [
+      "tín dụng"
+    ],
+    "ai": [
+      "ai"
+    ]
+  },
+  "zh-cn": {
+    "free": [
+      "免费"
+    ],
+    "account": [
+      "帐号",
+      "帐户",
+      "账号",
+      "账户"
+    ],
+    "credits": [
+      "点数",
+      "积分"
+    ],
+    "ai": [
+      "ai",
+      "人工智能"
+    ]
+  },
+  "zh-tw": {
+    "free": [
+      "免費"
+    ],
+    "account": [
+      "帳戶",
+      "帳號"
+    ],
+    "credits": [
+      "點數"
+    ],
+    "ai": [
+      "ai",
+      "人工智慧"
+    ]
+  }
+}
