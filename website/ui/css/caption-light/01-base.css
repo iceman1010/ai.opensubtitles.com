@@ -50,6 +50,22 @@ body {
 	filter: blur(50px);
 }
 
+html.theme-accent-transition,
+html.theme-accent-transition *,
+html.theme-accent-transition *::before,
+html.theme-accent-transition *::after {
+	transition: background-color 1.5s, color 1.5s, border-color 1.5s, box-shadow 1.5s, outline-color 1.5s, fill 1.5s, stroke 1.5s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html.theme-accent-transition,
+	html.theme-accent-transition *,
+	html.theme-accent-transition *::before,
+	html.theme-accent-transition *::after {
+		transition: none !important;
+	}
+}
+
 
 a {
 	color: inherit;

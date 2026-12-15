@@ -26,17 +26,32 @@
 		};
 	}
 
-	function apply(name) {
+	var transitionTimer = 0;
+
+	function apply(name, animate) {
 		var map = colors();
 		var color = map[name];
-		if (name === 'blue' || !color) {
-			root.style.removeProperty('--accent');
-			root.style.removeProperty('--brand-glow');
-			root.style.removeProperty('--nav-glow');
-		} else {
-			root.style.setProperty('--accent', color);
-			root.style.setProperty('--brand-glow', glow(color, 0.5));
-			root.style.setProperty('--nav-glow', glow(color, 0.6));
+		var cur = root.style.getPropertyValue('--accent').trim();
+		var want = (name === 'blue' || !color) ? '' : color;
+		var changed = cur !== want;
+		if (changed && animate) {
+			root.classList.add('theme-accent-transition');
+			if (transitionTimer) clearTimeout(transitionTimer);
+			transitionTimer = setTimeout(function () {
+				root.classList.remove('theme-accent-transition');
+				transitionTimer = 0;
+			}, 1500);
+		}
+		if (changed) {
+			if (!want) {
+				root.style.removeProperty('--accent');
+				root.style.removeProperty('--brand-glow');
+				root.style.removeProperty('--nav-glow');
+			} else {
+				root.style.setProperty('--accent', want);
+				root.style.setProperty('--brand-glow', glow(want, 0.5));
+				root.style.setProperty('--nav-glow', glow(want, 0.6));
+			}
 		}
 		var dots = document.querySelectorAll('.theme-accent-dot[data-accent]');
 		for (var i = 0; i < dots.length; i++) {
@@ -59,7 +74,7 @@
 	}
 
 	var current = read();
-	apply(current);
+	apply(current, false);
 
 	document.addEventListener('click', function (e) {
 		var btn = e.target.closest ? e.target.closest('.theme-accent-dot[data-accent]') : null;
@@ -68,6 +83,6 @@
 		if (name !== 'blue' && name !== 'green' && name !== 'red') return;
 		current = name;
 		save(name);
-		apply(name);
+		apply(name, true);
 	});
 })();

@@ -14,6 +14,7 @@
 	var STORE_KEY = 'bg-bokeh-state';
 	var blobs = [];
 	var raf = 0;
+	var colorTween = null;
 
 	function rgbToHsl(r, g, b) {
 		r /= 255; g /= 255; b /= 255;
@@ -159,15 +160,69 @@
 		}
 	}
 
-	function recolor() {
-		var p = palette();
+	function lerp(a, b, t) { return a + (b - a) * t; }
+
+	function lerpHue(a, b, t) {
+		var d = b - a;
+		if (d > 180) d -= 360;
+		if (d < -180) d += 360;
+		return a + d * t;
+	}
+
+	function applyTween(now) {
+		if (!colorTween) return false;
+		var t = (now - colorTween.start) / colorTween.dur;
+		if (t >= 1) t = 1;
 		for (var i = 0; i < blobs.length; i++) {
-			blobs[i].h = p.h;
-			blobs[i].s = Math.floor(Math.random() * p.sRange + p.sMin);
-			blobs[i].l = Math.floor(Math.random() * p.lRange + p.lMin);
-			blobs[i].a = p.a;
+			var f = colorTween.from[i];
+			var to = colorTween.to[i];
+			var b = blobs[i];
+			b.h = lerpHue(f.h, to.h, t);
+			b.s = lerp(f.s, to.s, t);
+			b.l = lerp(f.l, to.l, t);
+			b.a = lerp(f.a, to.a, t);
 		}
-		draw();
+		if (t >= 1) colorTween = null;
+		return true;
+	}
+
+	function recolor(animate) {
+		var p = palette();
+		var from = [];
+		var to = [];
+		for (var i = 0; i < blobs.length; i++) {
+			var b = blobs[i];
+			from.push({ h: b.h, s: b.s, l: b.l, a: b.a });
+			to.push({
+				h: p.h,
+				s: Math.floor(Math.random() * p.sRange + p.sMin),
+				l: Math.floor(Math.random() * p.lRange + p.lMin),
+				a: p.a
+			});
+		}
+		if (animate === false || reduce.matches) {
+			colorTween = null;
+			for (var j = 0; j < blobs.length; j++) {
+				blobs[j].h = to[j].h; blobs[j].s = to[j].s; blobs[j].l = to[j].l; blobs[j].a = to[j].a;
+			}
+			draw();
+			return;
+		}
+		colorTween = { from: from, to: to, start: performance.now(), dur: 1500 };
+		if (!raf) tweenOnly();
+	}
+
+	function tweenOnly() {
+		function tick(now) {
+			applyTween(now);
+			draw();
+			if (colorTween) {
+				raf = window.requestAnimationFrame(tick);
+			} else {
+				raf = 0;
+			}
+		}
+		raf = window.requestAnimationFrame(tick);
 	}
 
 	function draw() {
@@ -183,7 +238,7 @@
 		}
 	}
 
-	function step() {
+	function step(now) {
 		var w = window.innerWidth;
 		var h = window.innerHeight;
 		for (var i = 0; i < blobs.length; i++) {
@@ -197,6 +252,7 @@
 			b.ax += 0.002;
 			b.ay += 0.002;
 		}
+		applyTween(now || performance.now());
 		draw();
 		raf = window.requestAnimationFrame(step);
 	}
