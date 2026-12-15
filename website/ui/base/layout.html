@@ -52,6 +52,7 @@
 		<symbol id="icon-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
 		<symbol id="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
 		<symbol id="icon-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="6" x2="12" y2="18"/><path d="M14.7 8.2H10.6a1.9 1.9 0 0 0 0 3.8h2.7a1.9 1.9 0 0 1 0 3.8H8.7"/></symbol>
+		<symbol id="icon-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
 		<symbol id="icon-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
 		<symbol id="icon-more" viewBox="0 0 24 24" fill="currentColor" stroke="none"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></symbol>
 		<symbol id="icon-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
@@ -103,6 +104,18 @@
 			<button id="theme-toggle" class="theme-toggle" type="button" aria-label="{{ @common.theme_toggle }}" aria-pressed="false">◐</button>
 		</nav>
 	</header>
+	<div id="credits-strip" class="credits-strip" hidden>
+		<div class="credits-strip-inner">
+			<a class="credits-pill" href="{{ @lp }}/dashboard" id="credits-link" aria-label="{{ @nav.credits_balance }}">
+				<svg class="btn-icon" aria-hidden="true"><use href="#icon-coin"/></svg>
+				<span class="credits-label">{{ @nav.credits }}</span>
+				<span id="credits-amount" class="credits-amount" aria-live="polite"></span>
+			</a>
+			<button id="credits-refresh" class="credits-refresh" type="button" aria-label="{{ @nav.credits_refresh }}">
+				<svg class="btn-icon" aria-hidden="true"><use href="#icon-refresh"/></svg>
+			</button>
+		</div>
+	</div>
 	<script>
 		(function () {
 			var t = localStorage.getItem('ai_opensubtitles_token');
@@ -111,6 +124,18 @@
 			document.querySelectorAll('[data-auth]').forEach(function (el) {
 				el.hidden = el.getAttribute('data-auth') === 'in' ? !on : on;
 			});
+			var strip = document.getElementById('credits-strip');
+			if (on && strip) {
+				try {
+					var c = JSON.parse(localStorage.getItem('ai_credits_cache') || 'null');
+					if (c && typeof c.v === 'number' && (Date.now() - c.t) < 3600000) {
+						var a = document.getElementById('credits-amount');
+						if (a) a.textContent = String(Math.round(c.v));
+						strip.hidden = false;
+						strip.classList.add('is-open');
+					}
+				} catch (err) {}
+			}
 		})();
 	</script>
 	<main id="main-content" tabindex="-1">

@@ -186,6 +186,14 @@
 			}
 		}
 
+		if (data.credits_left !== undefined) {
+			var finalBalance = Number(data.credits_left || 0);
+			if (data.quality && data.quality.valid !== true && data.quality_refund > 0) {
+				finalBalance = finalBalance + Number(data.quality_refund);
+			}
+			document.dispatchEvent(new CustomEvent('ai:credits-update', { detail: { credits: Math.round(finalBalance), animate: true } }));
+		}
+
 		if (data.readability) {
 			try {
 				renderReadability(data.readability);

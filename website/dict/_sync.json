@@ -5278,7 +5278,10 @@
     "prompt.question": "eb856771:9f7f57da",
     "prompt.english": "649df08a:edd873d6",
     "prompt.note": "64ff752b:43bed62f",
-    "prompt.close": "bbfa773e:44424b18"
+    "prompt.close": "bbfa773e:44424b18",
+    "nav.credits": "~bfac50d6:bfac50d6",
+    "nav.credits_balance": "~c0e411d1:a6850dd3",
+    "nav.credits_refresh": "~932e2e52:dae9e1c2"
   },
   "el": {
     "nav.transcribe": "5a635355:550b05b7",
