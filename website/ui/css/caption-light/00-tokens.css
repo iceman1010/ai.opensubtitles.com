@@ -22,6 +22,9 @@
 	--caption-fg: #ffffff;
 	--brand-glow: rgb(37 99 235 / 45%);
 	--nav-glow: rgb(37 99 235 / 55%);
+	--theme-accent-blue: #2563eb;
+	--theme-accent-green: #22a06a;
+	--theme-accent-red: #e05252;
 	--radius: 14px;
 	--radius-xs: 6px;
 	--radius-sm: 8px;
@@ -69,6 +72,7 @@
 	--caption-fg: #101216;
 	--brand-glow: rgb(59 130 246 / 55%);
 	--nav-glow: rgb(59 130 246 / 65%);
+	--theme-accent-blue: #3b82f6;
 	--ok: rgb(140 200 150);
 	--ok-ink: rgb(134 239 172);
 	--danger: rgb(255 140 140);

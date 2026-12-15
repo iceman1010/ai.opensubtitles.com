@@ -145,6 +145,11 @@
 		<p>© {{ date('Y') }} {{ @site_name }} · <a href="https://www.opensubtitles.com">{{ @footer.main_site }}</a></p>
 		<p><a href="{{ @lp }}/support">{{ @nav.support }}</a> · <a href="{{ @lp }}/privacy">{{ @nav.privacy }}</a> · <a href="{{ @lp }}/terms">{{ @nav.terms }}</a></p>
 	</footer>
+	<div class="theme-accent-picker" id="theme-accent-picker" aria-label="Accent color">
+		<button type="button" class="theme-accent-dot" data-accent="blue" style="background:var(--theme-accent-blue)" aria-label="Blue" title="Blue"></button>
+		<button type="button" class="theme-accent-dot" data-accent="green" style="background:var(--theme-accent-green)" aria-label="Green" title="Green"></button>
+		<button type="button" class="theme-accent-dot" data-accent="red" style="background:var(--theme-accent-red)" aria-label="Red" title="Red"></button>
+	</div>
 	<div id="cookie-banner" class="cookie-banner" role="region" aria-labelledby="cookie-text" hidden>
 		<p id="cookie-text">{{ @cookie.text }}</p>
 		<div class="cookie-actions">

@@ -33,9 +33,17 @@
 	}
 
 	function parseColor(str) {
-		var m = String(str || '').match(/rgba?\(\s*([0-9.]+)[,\s]+([0-9.]+)[,\s]+([0-9.]+)/i);
-		if (!m) return null;
-		return rgbToHsl(parseFloat(m[1]), parseFloat(m[2]), parseFloat(m[3]));
+		var s = String(str || '').trim();
+		var m = s.match(/rgba?\(\s*([0-9.]+)[,\s]+([0-9.]+)[,\s]+([0-9.]+)/i);
+		if (m) return rgbToHsl(parseFloat(m[1]), parseFloat(m[2]), parseFloat(m[3]));
+		m = s.match(/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i);
+		if (m) {
+			var hex = m[1];
+			if (hex.length === 3) hex = hex[0] + hex[0] + hex[1] + hex[1] + hex[2] + hex[2];
+			var n = parseInt(hex, 16);
+			return rgbToHsl((n >> 16) & 255, (n >> 8) & 255, n & 255);
+		}
+		return null;
 	}
 
 	function readAccent() {
@@ -219,9 +227,10 @@
 
 	new MutationObserver(function (mutations) {
 		for (var i = 0; i < mutations.length; i++) {
-			if (mutations[i].attributeName === 'data-theme') { recolor(); return; }
+			var name = mutations[i].attributeName;
+			if (name === 'data-theme' || name === 'style') { recolor(); return; }
 		}
-	}).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+	}).observe(root, { attributes: true, attributeFilter: ['data-theme', 'style'] });
 
 	var onReduce = function () { start(); };
 	if (reduce.addEventListener) reduce.addEventListener('change', onReduce);
