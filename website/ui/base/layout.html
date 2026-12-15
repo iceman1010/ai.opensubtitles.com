@@ -33,6 +33,7 @@
 	<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
 	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 	<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');</script>
+	<script>(function(){try{var a=localStorage.getItem('theme-accent'),c=a==='green'?'#22a06a':a==='red'?'#e05252':'',r=document.documentElement;if(c){var n=parseInt(c.slice(1),16),R=(n>>16)&255,G=(n>>8)&255,B=n&255;r.style.setProperty('--accent',c);r.style.setProperty('--brand-glow','rgb('+R+' '+G+' '+B+' / 0.5)');r.style.setProperty('--nav-glow','rgb('+R+' '+G+' '+B+' / 0.6)');}}catch(e){}})();</script>
 	<script>document.documentElement.classList.add('js-steps-reveal');</script>
 	<script src="/assets/js/core-head.js?v={{ @js_v }}" defer></script>
 </head>
