@@ -266,7 +266,11 @@
 		const scope = currentKind === 'media' ? transcribeOptions : translateOptions;
 		const apiSelect = scope.querySelector('select[name="model"]');
 		if (!apiSelect || !apiSelect.value) return null;
-		const price = prices[currentKind][apiSelect.value];
+		let price = prices[currentKind][apiSelect.value];
+		if (!isFinite(price)) {
+			const base = apiSelect.value.replace(/_(advanced|low)$/, '');
+			if (base !== apiSelect.value) price = prices[currentKind][base];
+		}
 		if (!isFinite(price)) return null;
 		const units = currentKind === 'media' ? duration : currentChars;
 		return { price: price, units: isFinite(units) ? units : null };
