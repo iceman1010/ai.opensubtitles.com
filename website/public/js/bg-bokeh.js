@@ -15,11 +15,61 @@
 	var blobs = [];
 	var raf = 0;
 
-	function palette() {
-		if (root.dataset.theme === 'dark') {
-			return { h: 220, sMin: 60, sRange: 40, lMin: 18, lRange: 37, a: 0.45 };
+	function rgbToHsl(r, g, b) {
+		r /= 255; g /= 255; b /= 255;
+		var max = Math.max(r, g, b), min = Math.min(r, g, b);
+		var h = 0, s = 0, l = (max + min) / 2;
+		if (max !== min) {
+			var d = max - min;
+			s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+			switch (max) {
+				case r: h = (g - b) / d + (g < b ? 6 : 0); break;
+				case g: h = (b - r) / d + 2; break;
+				case b: h = (r - g) / d + 4; break;
+			}
+			h /= 6;
 		}
-		return { h: 215, sMin: 35, sRange: 30, lMin: 80, lRange: 13, a: 1 };
+		return { h: h * 360, s: s * 100, l: l * 100 };
+	}
+
+	function parseColor(str) {
+		var m = String(str || '').match(/rgba?\(\s*([0-9.]+)[,\s]+([0-9.]+)[,\s]+([0-9.]+)/i);
+		if (!m) return null;
+		return rgbToHsl(parseFloat(m[1]), parseFloat(m[2]), parseFloat(m[3]));
+	}
+
+	function readAccent() {
+		try {
+			var v = getComputedStyle(root).getPropertyValue('--accent').trim();
+			return parseColor(v);
+		} catch (e) {
+			return null;
+		}
+	}
+
+	function palette() {
+		var accent = readAccent();
+		var dark = root.dataset.theme === 'dark';
+		var h = accent ? accent.h : (dark ? 220 : 215);
+		var baseS = accent ? accent.s : (dark ? 90 : 65);
+		if (dark) {
+			return {
+				h: h,
+				sMin: Math.max(20, Math.min(90, baseS - 30)),
+				sRange: 35,
+				lMin: 18,
+				lRange: 37,
+				a: 0.45
+			};
+		}
+		return {
+			h: h,
+			sMin: Math.max(10, Math.min(80, baseS - 45)),
+			sRange: 30,
+			lMin: 80,
+			lRange: 13,
+			a: 1
+		};
 	}
 
 	function loadState() {
