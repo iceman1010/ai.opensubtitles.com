@@ -72,9 +72,15 @@ a {
 }
 
 
+html {
+	scrollbar-color: var(--accent) transparent;
+}
+
+
 progress {
 	width: 100%;
 	height: 0.8rem;
+	accent-color: var(--accent);
 }
 
 
