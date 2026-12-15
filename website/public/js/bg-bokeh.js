@@ -11,6 +11,7 @@
 	var ctx = canvas.getContext('2d');
 	if (!ctx) return;
 
+	var STORE_KEY = 'bg-bokeh-state';
 	var blobs = [];
 	var raf = 0;
 
@@ -19,6 +20,35 @@
 			return { h: 220, sMin: 60, sRange: 40, lMin: 18, lRange: 37, a: 0.45 };
 		}
 		return { h: 215, sMin: 35, sRange: 30, lMin: 80, lRange: 13, a: 1 };
+	}
+
+	function loadState() {
+		try {
+			var raw = localStorage.getItem(STORE_KEY);
+			if (!raw) return null;
+			var data = JSON.parse(raw);
+			if (!Array.isArray(data) || !data.length) return null;
+			var out = [];
+			for (var i = 0; i < data.length; i++) {
+				var b = data[i];
+				if (!b || typeof b.r !== 'number' || typeof b.x !== 'number' || typeof b.y !== 'number' || typeof b.ax !== 'number' || typeof b.ay !== 'number') return null;
+				out.push({ r: b.r, x: b.x, y: b.y, ax: b.ax, ay: b.ay });
+			}
+			return out;
+		} catch (e) {
+			return null;
+		}
+	}
+
+	function saveState() {
+		try {
+			var out = [];
+			for (var i = 0; i < blobs.length; i++) {
+				var b = blobs[i];
+				out.push({ r: b.r, x: b.x, y: b.y, ax: b.ax, ay: b.ay });
+			}
+			localStorage.setItem(STORE_KEY, JSON.stringify(out));
+		} catch (e) {}
 	}
 
 	function size() {
@@ -51,8 +81,24 @@
 
 	function build() {
 		var d = size();
+		var p = palette();
+		var saved = loadState();
 		blobs = [];
-		for (var i = 0; i < 15; i++) blobs.push(makeBlob(d.w, d.h));
+		if (saved) {
+			for (var i = 0; i < saved.length; i++) {
+				var s = saved[i];
+				blobs.push({
+					r: s.r, x: s.x, y: s.y,
+					h: p.h,
+					s: Math.floor(Math.random() * p.sRange + p.sMin),
+					l: Math.floor(Math.random() * p.lRange + p.lMin),
+					a: p.a,
+					ax: s.ax, ay: s.ay
+				});
+			}
+		} else {
+			for (var j = 0; j < 15; j++) blobs.push(makeBlob(d.w, d.h));
+		}
 	}
 
 	function recolor() {
@@ -113,6 +159,12 @@
 	window.addEventListener('resize', function () {
 		size();
 		draw();
+	});
+
+	function persist() { saveState(); }
+	window.addEventListener('pagehide', persist);
+	document.addEventListener('visibilitychange', function () {
+		if (document.visibilityState === 'hidden') persist();
 	});
 
 	new MutationObserver(function (mutations) {
