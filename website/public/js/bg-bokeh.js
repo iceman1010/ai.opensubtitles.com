@@ -1,0 +1,127 @@
+(function () {
+	'use strict';
+
+	var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+	var root = document.documentElement;
+	var canvas = document.createElement('canvas');
+	canvas.id = 'bg-bokeh';
+	canvas.setAttribute('aria-hidden', 'true');
+	(document.body || root).prepend(canvas);
+
+	var ctx = canvas.getContext('2d');
+	if (!ctx) return;
+
+	var blobs = [];
+	var raf = 0;
+
+	function palette() {
+		if (root.dataset.theme === 'dark') {
+			return { h: 220, sMin: 60, sRange: 40, lMin: 18, lRange: 37, a: 0.45 };
+		}
+		return { h: 215, sMin: 35, sRange: 30, lMin: 80, lRange: 13, a: 1 };
+	}
+
+	function size() {
+		var dpr = Math.min(window.devicePixelRatio || 1, 2);
+		var w = window.innerWidth;
+		var h = window.innerHeight;
+		canvas.width = Math.floor(w * dpr);
+		canvas.height = Math.floor(h * dpr);
+		canvas.style.width = w + 'px';
+		canvas.style.height = h + 'px';
+		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+		return { w: w, h: h };
+	}
+
+	function makeBlob(w, h) {
+		var p = palette();
+		var r = Math.random() * 80 + 50;
+		return {
+			r: r,
+			x: Math.random() * w,
+			y: Math.random() * h,
+			h: p.h,
+			s: Math.floor(Math.random() * p.sRange + p.sMin),
+			l: Math.floor(Math.random() * p.lRange + p.lMin),
+			a: p.a,
+			ax: Math.random() * 4 - 2,
+			ay: Math.random() * 4 - 2
+		};
+	}
+
+	function build() {
+		var d = size();
+		blobs = [];
+		for (var i = 0; i < 15; i++) blobs.push(makeBlob(d.w, d.h));
+	}
+
+	function recolor() {
+		var p = palette();
+		for (var i = 0; i < blobs.length; i++) {
+			blobs[i].h = p.h;
+			blobs[i].s = Math.floor(Math.random() * p.sRange + p.sMin);
+			blobs[i].l = Math.floor(Math.random() * p.lRange + p.lMin);
+			blobs[i].a = p.a;
+		}
+		draw();
+	}
+
+	function draw() {
+		var w = window.innerWidth;
+		var h = window.innerHeight;
+		ctx.clearRect(0, 0, w, h);
+		for (var i = 0; i < blobs.length; i++) {
+			var b = blobs[i];
+			ctx.beginPath();
+			ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2, false);
+			ctx.fillStyle = 'hsla(' + b.h + ',' + b.s + '%,' + b.l + '%,' + b.a + ')';
+			ctx.fill();
+		}
+	}
+
+	function step() {
+		var w = window.innerWidth;
+		var h = window.innerHeight;
+		for (var i = 0; i < blobs.length; i++) {
+			var b = blobs[i];
+			b.x += Math.cos(b.ax);
+			b.y += Math.sin(b.ay);
+			if (b.x < -b.r) b.x = w + b.r;
+			if (b.x > w + b.r) b.x = -b.r;
+			if (b.y < -b.r) b.y = h + b.r;
+			if (b.y > h + b.r) b.y = -b.r;
+			b.ax += 0.002;
+			b.ay += 0.002;
+		}
+		draw();
+		raf = window.requestAnimationFrame(step);
+	}
+
+	function stop() {
+		if (raf) { window.cancelAnimationFrame(raf); raf = 0; }
+	}
+
+	function start() {
+		stop();
+		draw();
+		if (!reduce.matches) raf = window.requestAnimationFrame(step);
+	}
+
+	build();
+	start();
+
+	window.addEventListener('resize', function () {
+		size();
+		draw();
+	});
+
+	new MutationObserver(function (mutations) {
+		for (var i = 0; i < mutations.length; i++) {
+			if (mutations[i].attributeName === 'data-theme') { recolor(); return; }
+		}
+	}).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+
+	var onReduce = function () { start(); };
+	if (reduce.addEventListener) reduce.addEventListener('change', onReduce);
+	else if (reduce.addListener) reduce.addListener(onReduce);
+})();

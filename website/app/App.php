@@ -85,7 +85,7 @@ class App
         $f3->route('GET /assets/js/@bundle.js', function (\Base $f3, array $args): void {
             $bundles = [
                 'core-head' => ['common.js', 'config.js', 'api.js', 'auth.js'],
-                'core-tail' => ['theme-toggle.js', 'nav-menu.js', 'lang-select.js', 'cookie-consent.js', 'locale-prompt.js'],
+                'core-tail' => ['theme-toggle.js', 'nav-menu.js', 'lang-select.js', 'cookie-consent.js', 'locale-prompt.js', 'bg-bokeh.js'],
                 'page-steps-reveal' => ['steps-reveal.js'],
                 'subsrt' => ['subsrt.iife.js'],
                 'page-search' => ['subtitle-viewer.js', 'preview-modal.js', 'search-page.js'],
