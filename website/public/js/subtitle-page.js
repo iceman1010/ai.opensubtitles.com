@@ -259,7 +259,7 @@
 				loadLanguageSelects(translateApi, from ? from.value : '', detail.querySelector('[data-role="to"]').value).then(loadEstimatePrice);
 			});
 			await loadLanguageSelects(translateApi, '', targetLang || stored.lastUsedLanguage);
-			loadEstimatePrice();
+			await loadEstimatePrice();
 			countCharacters();
 			loadBalance();
 			box.hidden = false;
@@ -300,7 +300,11 @@
 	function renderEstimate() {
 		const el = detail.querySelector('.sub-estimate');
 		if (!el) return;
-		const price = priceIndex && priceIndex[translateApi];
+		let price = priceIndex && priceIndex[translateApi];
+		if (!price && priceIndex) {
+			const base = translateApi.replace(/_(advanced|low)$/, '');
+			if (base !== translateApi) price = priceIndex[base];
+		}
 		if (!price) {
 			el.hidden = true;
 			return;
