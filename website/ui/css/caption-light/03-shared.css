@@ -25,6 +25,11 @@
 }
 
 
+.auth-card label.checkbox {
+	display: flex;
+}
+
+
 .auth-card input {
 	display: block;
 	width: 100%;
@@ -35,6 +40,14 @@
 	background: var(--paper);
 	color: var(--ink);
 	font: inherit;
+}
+
+
+.auth-card .checkbox input {
+	display: inline-block;
+	width: auto;
+	margin-top: 0;
+	padding: 0;
 }
 
 
