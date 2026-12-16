@@ -278,7 +278,12 @@
 	function persist() { saveState(); }
 	window.addEventListener('pagehide', persist);
 	document.addEventListener('visibilitychange', function () {
-		if (document.visibilityState === 'hidden') persist();
+		if (document.visibilityState === 'hidden') {
+			persist();
+			stop();
+		} else if (document.visibilityState === 'visible') {
+			start();
+		}
 	});
 
 	new MutationObserver(function (mutations) {

@@ -77,6 +77,7 @@ class App
                 }
                 file_put_contents($snapshot, strtr($src, $map));
             }
+            clearstatcache(true, $snapshot);
             echo \Web::instance()->minify(['main-css-src.css'], 'text/css', true, $cacheDir . '/');
         }, 31536000);
 
@@ -102,6 +103,7 @@ class App
             header('Content-Type: text/javascript; charset=UTF-8');
             $dir = dirname(__DIR__) . '/public/js/';
             foreach ($files as $file) {
+                clearstatcache(true, $dir . $file);
                 echo \Web::instance()->minify([$file], 'text/javascript', false, $dir), "\n";
             }
         }, 31536000);
