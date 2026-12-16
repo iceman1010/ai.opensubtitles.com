@@ -34,12 +34,13 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	padding: 1rem 2rem;
+	padding: 0 2rem;
 	border-bottom: var(--border);
 	position: sticky;
 	top: 0;
 	background: var(--paper);
 	z-index: var(--z-header);
+	height: 4rem;
 }
 
 
@@ -51,7 +52,7 @@
 
 
 .brand img {
-	height: 32px;
+	height: 3.8rem;
 	width: auto;
 	display: block;
 }
@@ -101,7 +102,12 @@
 
 @media (max-width: $bp-mobile) {
 	.site-header {
-		padding: var(--gap-sm) 1rem;
+		padding: 0.25rem 1rem;
+		height: auto;
+		min-height: 3.5rem;
+	}
+	.brand img {
+		height: 2rem;
 	}
 }
 
