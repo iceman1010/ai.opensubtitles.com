@@ -26,7 +26,7 @@
 	<check if="{{ @noindex }}"><true><meta name="robots" content="noindex, nofollow"></true></check>
 	<repeat group="{{ @alternates }}" key="{{ @hl }}" value="{{ @url }}"><link rel="alternate" hreflang="{{ @hl }}" href="https://ai.opensubtitles.com{{ @url }}">
 	</repeat>
-	<link rel="preload" as="image" href="/assets/img/logo.png" fetchpriority="high">
+	<link rel="preload" as="image" href="/assets/img/logo-64.png" fetchpriority="high">
 	<link rel="ard" href="https://ai.opensubtitles.com/.well-known/ard.json">
 	<link rel="stylesheet" href="/assets/css/caption-light/main.css?v={{ @css_v }}">
 	<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -69,7 +69,7 @@
 	</svg>
 	<a class="skip-link" href="#main-content">{{ @common.skip_to_content }}</a>
 	<header class="site-header">
-		<a class="brand" href="{{ @lp ?: '/' }}"><img src="/assets/img/logo.png" alt="{{ @site_name }}" width="64" height="64" fetchpriority="high"></a>
+		<a class="brand" href="{{ @lp ?: '/' }}"><img src="/assets/img/logo-64.png" alt="{{ @site_name }}" width="64" height="64" fetchpriority="high"></a>
 		<nav>
 			<a class="nav-pill" href="{{ @lp }}/transcribe"><span class="nav-icon"><svg class="btn-icon" aria-hidden="true"><use href="#icon-mic"/></svg></span><span class="btn-label">{{ @nav.transcribe }}</span></a>
 			<a class="nav-pill" href="{{ @lp }}/translate"><span class="nav-icon"><svg class="btn-icon" aria-hidden="true"><use href="#icon-languages"/></svg></span><span class="btn-label">{{ @nav.translate }}</span></a>
