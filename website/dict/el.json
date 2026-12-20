@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Μόνο ξενόγλωσσες διαλογές",
   "subtitle.trusted": "Αξιόπιστο",
   "subtitle.on_demand": "Παράγεται αυτόματα από AI κατά τη λήψη.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Προεπισκόπηση αφίσας",
   "subtitle.model": "Μοντέλο",
   "subtitle.translate_to": "Σε γλώσσα",

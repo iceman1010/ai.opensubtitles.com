@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Vetëm pjesët e huaja",
   "subtitle.trusted": "I besuar",
   "subtitle.on_demand": "Krijohet automatikisht nga AI gjatë shkarkimit.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Parapamje e posterit",
   "subtitle.model": "Modeli",
   "subtitle.translate_to": "Përkthe në",

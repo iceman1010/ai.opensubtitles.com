@@ -24,4 +24,5 @@ return [
     'GET /search/legacy/@legacy_subtitle_id' => 'Controllers\Search->legacy',
     'GET /jobs' => 'Controllers\Job->index',
     'GET /jobs/@type/@id' => 'Controllers\Job->show',
+    'GET /proxy/download/@id' => 'Controllers\Redirect->proxyDownload',
 ];

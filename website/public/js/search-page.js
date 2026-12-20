@@ -152,6 +152,10 @@
 				od.title = i18n.on_demand;
 				od.textContent = 'AI';
 				uploader.appendChild(od);
+				const note = document.createElement('p');
+				note.className = 'sub-ondemand-note';
+				note.textContent = i18n.on_demand_note;
+				uploader.after(note);
 			}
 			if (imdbId) {
 				uploader.appendChild(document.createTextNode(' · '));
@@ -167,6 +171,7 @@
 			card.querySelector('[data-action="preview"] .btn-label').textContent = i18n.preview;
 			card.querySelector('[data-action="download"] .btn-label').textContent = i18n.download;
 			card.querySelector('[data-action="translate"] .btn-label').textContent = i18n.translate;
+			if (a.ai_translated || onDemand) card.querySelector('[data-action="translate"]').remove();
 
 			card.querySelectorAll('[data-slot]').forEach((n) => n.removeAttribute('data-slot'));
 			frag.appendChild(card);

@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Nur fremdsprachige Teile",
   "subtitle.trusted": "Vertrauenswürdig",
   "subtitle.on_demand": "Wird beim Herunterladen automatisch von KI erzeugt.",
+  "search.on_demand_note": "Dieser Untertitel existiert noch nicht — er wird on demand erstellt. Ohne ausreichend Guthaben wird nur eine kurze Vorschau erzeugt. Mit ausreichend Guthaben wird die vollständige Übersetzung on demand mit dem kostengünstigsten Modell erstellt.",
   "subtitle.lightbox_title": "Poster-Vorschau",
   "subtitle.model": "Modell",
   "subtitle.translate_to": "Übersetzen nach",

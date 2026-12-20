@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Kun fremmedspråklige dialoger",
   "subtitle.trusted": "Betrodd",
   "subtitle.on_demand": "Opprettes automatisk av AI ved nedlasting.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Forhåndsvisning av plakat",
   "subtitle.model": "Modell",
   "subtitle.translate_to": "Til språk",

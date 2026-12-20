@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Solo partes extranjeras",
   "subtitle.trusted": "Confiable",
   "subtitle.on_demand": "Se genera automáticamente con IA al descargarlo.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Vista previa del póster",
   "subtitle.model": "Modelo",
   "subtitle.translate_to": "Traducir al",

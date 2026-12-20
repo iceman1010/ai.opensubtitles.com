@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "僅外語部分",
   "subtitle.trusted": "可信",
   "subtitle.on_demand": "下載時由 AI 自動建立。",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "海報預覽",
   "subtitle.model": "模型",
   "subtitle.translate_to": "翻譯為",

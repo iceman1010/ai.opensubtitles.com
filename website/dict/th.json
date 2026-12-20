@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "เฉพาะบทสนทนาในภาษาอื่น",
   "subtitle.trusted": "เชื่อถือได้",
   "subtitle.on_demand": "สร้างขึ้นโดยอัตโนมัติด้วย AI เมื่อดาวน์โหลด",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "ดูตัวอย่างโปสเตอร์",
   "subtitle.model": "โมเดล",
   "subtitle.translate_to": "เป็นภาษา",

@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Doar dialoguri străine",
   "subtitle.trusted": "De încredere",
   "subtitle.on_demand": "Se creează automat de către AI la descărcare.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Previzualizare poster",
   "subtitle.model": "Model",
   "subtitle.translate_to": "În limba",

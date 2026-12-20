@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Yalnızca yabancı diyaloglar",
   "subtitle.trusted": "Güvenilir",
   "subtitle.on_demand": "İndirilirken YZ tarafından otomatik olarak oluşturulur.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Poster önizlemesi",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Hedef dil",

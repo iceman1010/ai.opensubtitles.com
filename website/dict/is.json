@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Aðeins erlendir hlutar",
   "subtitle.trusted": "Traust",
   "subtitle.on_demand": "Búið til sjálfkrafa af AI við niðurhal.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Forskoðun veggspjalds",
   "subtitle.model": "Líkan",
   "subtitle.translate_to": "Þýða á",

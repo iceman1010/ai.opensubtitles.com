@@ -212,6 +212,13 @@
 }
 
 
+.sub-ondemand-note {
+	margin: 0.5rem 0 0;
+	font-size: var(--fs-sm);
+	color: var(--ink-soft);
+}
+
+
 .sub-imdb {
 	color: var(--accent);
 }

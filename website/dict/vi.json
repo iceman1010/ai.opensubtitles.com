@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Chỉ thoại nước ngoài",
   "subtitle.trusted": "Đáng tin cậy",
   "subtitle.on_demand": "Được AI tạo tự động khi tải xuống.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Xem trước áp phích",
   "subtitle.model": "Mô hình",
   "subtitle.translate_to": "Đến ngôn ngữ",

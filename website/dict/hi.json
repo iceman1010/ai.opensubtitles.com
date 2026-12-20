@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "केवल विदेशी संवाद",
   "subtitle.trusted": "विश्वसनीय",
   "subtitle.on_demand": "डाउनलोड करते समय AI द्वारा स्वतः बनाया जाता है।",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "पोस्टर पूर्वावलोकन",
   "subtitle.model": "मॉडल",
   "subtitle.translate_to": "लक्ष्य भाषा",

@@ -355,6 +355,7 @@
   "subtitle.foreign_parts": "Len cudzie dialógy",
   "subtitle.trusted": "Dôveryhodné",
   "subtitle.on_demand": "Pri stiahnutí sa automaticky vytvoria pomocou AI.",
+  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
   "subtitle.lightbox_title": "Náhľad plagátu",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Do jazyka",
