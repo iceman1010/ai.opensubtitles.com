@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Ainult võõrkeelsed osad",
   "subtitle.trusted": "Usaldusväärne",
   "subtitle.on_demand": "Loodakse allalaadimisel automaatselt AI poolt.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "See subtiiter ei eksisteeri veel — see luuakse nõudmisel. Piisava krediidi puudumisel genereeritakse ainult lühieelvaade. Piisava krediidi olemasolul luuakse täistõlge nõudmisel kõige kulutõhusama mudeliga.",
   "subtitle.lightbox_title": "Plakati eelvaade",
   "subtitle.model": "Mudel",
   "subtitle.translate_to": "Tõlgi keelde",

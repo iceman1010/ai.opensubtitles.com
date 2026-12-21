@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "外国語セリフのみ",
   "subtitle.trusted": "信頼済み",
   "subtitle.on_demand": "ダウンロード時にAIが自動的に作成します。",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "この字幕はまだ存在しません — オンデマンドで作成されます。クレジットが不足している場合は短いプレビューのみが生成されます。クレジットが十分あれば、完全な翻訳が最も費用対効果の高いモデルでオンデマンド作成されます。",
   "subtitle.lightbox_title": "ポスタープレビュー",
   "subtitle.model": "モデル",
   "subtitle.translate_to": "翻訳先言語",

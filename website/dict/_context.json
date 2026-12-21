@@ -406,7 +406,7 @@
   "subtitle.foreign_parts": "Chip: only foreign-language parts are subtitled.",
   "subtitle.trusted": "Chip: uploaded by a trusted source.",
   "subtitle.on_demand": "Tooltip on the small 'AI' marker next to the uploader. Deliberately worded differently from search.on_demand (SEO: identical >8-word values are not allowed). FACTS: (1) the subtitle is created automatically by [ai] when it is downloaded",
-  "search.on_demand_note": "Visible note on the subtitle detail page (below the uploader line) shown ONLY for on-demand entries (uploader AI.OpenSubtitles.com). Explains preview-on-low-credits vs full translation with credits + cheapest model. Plain text, no HTML. FACTS: (1) the subtitle file does not exist yet, it is created [ai] on demand; (2) without enough [credits] only a short preview is generated; (3) with [credits] the full translation is created on demand using the most cost-effective model",
+  "search.on_demand_note": "Visible note on the search result card (below the uploader line) shown ONLY for on-demand entries (uploader AI.OpenSubtitles.com). Explains preview-on-low-credits vs full translation with credits + cheapest model. Plain text, no HTML. FACTS: (1) the subtitle file does not exist yet, it will be created on demand; (2) without enough [credits] only a short preview is generated; (3) with [credits] the full translation is created on demand using the most cost-effective model",
   "subtitle.lightbox_title": "aria-label of the poster lightbox dialog.",
   "subtitle.model": "Form label: translation model select on the subtitle detail page. One word.",
   "subtitle.translate_to": "Form label: translate-to language on the subtitle detail page. Short.",

@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Faqat xorijiy qismlar",
   "subtitle.trusted": "Ishonchli",
   "subtitle.on_demand": "Yuklab olinganda AI tomonidan avtomatik yaratiladi.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Bu subtitr hali mavjud emas — talab asosida yaratiladi. Yetarli kredit bo'lmasa, faqat qisqa ko'rish imkoniyati yaratiladi. Yetarli kredit bo'lsa, to'liq tarjima eng tejamkor model bilan talab asosida yaratiladi.",
   "subtitle.lightbox_title": "Poster koʻrinishi",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Tilga tarjima qilish",

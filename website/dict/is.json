@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Aðeins erlendir hlutar",
   "subtitle.trusted": "Traust",
   "subtitle.on_demand": "Búið til sjálfkrafa af AI við niðurhal.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Þessi skjátexti er ekki til enn — hann verður búinn til eftir þörfum. Án nægra eininga er aðeins stutt forsýn búin til. Með nógum einingum verður full þýðingin búin til eftir þörfum með hagkvæmasta líkaninu.",
   "subtitle.lightbox_title": "Forskoðun veggspjalds",
   "subtitle.model": "Líkan",
   "subtitle.translate_to": "Þýða á",

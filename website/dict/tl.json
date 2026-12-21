@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Mga banyagang bahagi lamang",
   "subtitle.trusted": "Pinagkakatiwalaan",
   "subtitle.on_demand": "Awtomatikong ginagawa ng AI kapag dina-download.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Wala pang umiiral na subtitle na ito — ito ay gawa on demand. Kapag kulang ang credit, maikling preview lamang ang nagagawa. Kapag sapat ang credit, ang buong salin ay ginagawa on demand gamit ang pinaka-matipid na modelo.",
   "subtitle.lightbox_title": "Preview ng poster",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Isalin sa",

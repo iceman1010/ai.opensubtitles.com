@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Slegs buitenlandse dele",
   "subtitle.trusted": "Betroubaar",
   "subtitle.on_demand": "Word outomaties deur AI geskep wanneer dit afgelaai word.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Hierdie onderskrif bestaan nog nie — dit word op aanvraag geskep. Sonder genoeg krediet word slegs 'n kort voorskou gegenereer. Met genoeg krediet word die volledige vertaling op aanvraag met die mees kostedoeltreffende model geskep.",
   "subtitle.lightbox_title": "Postervoorskou",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Vertaal na",

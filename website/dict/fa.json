@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "فقط بخش‌های خارجی",
   "subtitle.trusted": "معتبر",
   "subtitle.on_demand": "هنگام دانلود به‌طور خودکار توسط هوش مصنوعی ساخته می‌شود.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "این زیرنویس هنوز وجود ندارد — در صورت درخواست ساخته می‌شود. بدون کردیت کافی فقط یک پیش‌نمایش کوتاه تولید می‌شود. با کردیت کافی، ترجمه کامل با اقتصادی‌ترین مدل بر اساس درخواست ساخته می‌شود.",
   "subtitle.lightbox_title": "پیش‌نمایش پوستر",
   "subtitle.model": "مدل",
   "subtitle.translate_to": "ترجمه به",

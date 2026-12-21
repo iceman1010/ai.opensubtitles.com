@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Толькі замежныя часткі",
   "subtitle.trusted": "Давераны",
   "subtitle.on_demand": "Ствараецца аўтаматычна з дапамогай AI пры спампоўванні.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Гэты субтытр яшчэ не існуе — ён будзе створаны па запыце. Без дастатковай колькасці крэдытаў ствараецца толькі кароткі прагляд. З дастатковай колькасцю крэдытаў поўны пераклад ствараецца па запыце з дапамогай найбольш эканамічнай мадэлі.",
   "subtitle.lightbox_title": "Папярэдні прагляд постара",
   "subtitle.model": "Мадэль",
   "subtitle.translate_to": "Перакласці на",

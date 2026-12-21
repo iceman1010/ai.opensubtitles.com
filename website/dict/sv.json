@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Endast utländska dialoger",
   "subtitle.trusted": "Betrodd",
   "subtitle.on_demand": "Skapas automatiskt av AI vid nedladdning.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Denna undertext finns inte än — den skapas on demand. Utan tillräckligt med kredit genereras bara en kort förhandsvisning. Med tillräckligt med kredit skapas den fullständiga översättningen on demand med den mest kostnadseffektiva modellen.",
   "subtitle.lightbox_title": "Förhandsvisning av affisch",
   "subtitle.model": "Modell",
   "subtitle.translate_to": "Till språk",

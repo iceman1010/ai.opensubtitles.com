@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Alleen vreemde dialogen",
   "subtitle.trusted": "Betrouwbaar",
   "subtitle.on_demand": "Wordt bij download automatisch door AI aangemaakt.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Deze ondertitel bestaat nog niet — hij wordt op aanvraag aangemaakt. Zonder voldoende credits wordt alleen een korte voorvertoning gegenereerd. Met voldoende credits wordt de volledige vertaling op aanvraag aangemaakt met het meest kostenefficiënte model.",
   "subtitle.lightbox_title": "Postervoorbeeld",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Naar taal",

@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "외국어 대사만",
   "subtitle.trusted": "신뢰됨",
   "subtitle.on_demand": "다운로드 시 AI가 자동으로 생성합니다.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "이 자막은 아직 존재하지 않습니다 — 요청 시 생성됩니다. 크레딧이 부족하면 짧은 미리보기만 생성됩니다. 크레딧이 충분하면 전체 번역이 가장 비용 효율적인 모델로 요청 시 생성됩니다.",
   "subtitle.lightbox_title": "포스터 미리보기",
   "subtitle.model": "모델",
   "subtitle.translate_to": "번역할 언어",

@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Tylko dialogi obcojęzyczne",
   "subtitle.trusted": "Zaufany",
   "subtitle.on_demand": "Tworzone automatycznie przez AI przy pobieraniu.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Ten plik napisów jeszcze nie istnieje — zostanie utworzony na żądanie. Bez wystarczającej liczby kredytów generowany jest tylko krótki podgląd. Przy wystarczającej liczbie kredytów pełne tłumaczenie jest tworzone na żądanie najbardziej opłacalnym modelem.",
   "subtitle.lightbox_title": "Podgląd plakatu",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Na język",

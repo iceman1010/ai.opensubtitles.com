@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "الأجزاء الأجنبية فقط",
   "subtitle.trusted": "موثوق",
   "subtitle.on_demand": "يُنشأ تلقائياً بواسطة الذكاء الاصطناعي عند التنزيل.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "ملف الترجمة هذا غير موجود بعد — سيُنشأ عند الطلب. دون أرصدة كافية، يتم توليد معاينة قصيرة فقط. مع أرصدة كافية، تُنشأ الترجمة الكاملة عند الطلب باستخدام النموذج الأوفر تكلفة.",
   "subtitle.lightbox_title": "معاينة الملصق",
   "subtitle.model": "النموذج",
   "subtitle.translate_to": "الترجمة إلى",

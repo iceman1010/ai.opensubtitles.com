@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Tikai ārzemju daļas",
   "subtitle.trusted": "Uzticams",
   "subtitle.on_demand": "Tiek izveidoti automātiski ar AI lejupielādes laikā.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Šie subtitri vēl nepastāv — tie tiks izveidoti pēc pieprasījuma. Bez pietiekamiem kredītiem tiek ģenerēts tikai īss priekšskatījums. Ar pietiekamiem kredītiem pilnais tulkojums tiek izveidots pēc pieprasījuma ar izdevīgāko modeli.",
   "subtitle.lightbox_title": "Plakāta priekšskatījums",
   "subtitle.model": "Modelis",
   "subtitle.translate_to": "Tulkot uz",

@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Samo strani dijelovi",
   "subtitle.trusted": "Pouzdano",
   "subtitle.on_demand": "Stvara se automatski pomoću AI-ja prilikom preuzimanja.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Ovaj titl još ne postoji — bit će generisan na zahtjev. Bez dovoljno kredita generiše se samo kratki pregled. Sa dovoljno kredita potpuni prijevod se generiše na zahtjev pomoću najisplativijeg modela.",
   "subtitle.lightbox_title": "Pregled postera",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Prevedi na",

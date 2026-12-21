@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "חלקים זרים בלבד",
   "subtitle.trusted": "מהימן",
   "subtitle.on_demand": "נוצר באופן אוטומטי על ידי AI בעת ההורדה.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "כתוביות אלה עדיין לא קיימות — הן ייווצרו לפי דרישה. ללא מספיק קרדיט ייווצר רק תצוגה מקדימה קצרה. עם מספיק קרדיט, התרגום המלא ייווצר לפי דרישה במודל החסכוני ביותר.",
   "subtitle.lightbox_title": "תצוגה מקדימה של הפוסטר",
   "subtitle.model": "מודל",
   "subtitle.translate_to": "תרגום אל",

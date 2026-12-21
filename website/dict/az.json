@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Yalnız xarici hissələr",
   "subtitle.trusted": "Etibarlı",
   "subtitle.on_demand": "Endirilərkən AI tərəfindən avtomatik yaradılır.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Bu subtitr hələ mövcud deyil — tələb əsasında yaradılacaq. Kifayət qədər kredit olmadığı təqdirdə yalnız qısa önizləmə yaradılır. Kifayət qədər kredit olduqda tam tərcümə ən səmərəli model ilə tələb əsasında yaradılır.",
   "subtitle.lightbox_title": "Poster önizləməsi",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Dilə tərcümə et",

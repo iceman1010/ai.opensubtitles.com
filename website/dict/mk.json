@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Само странски делови",
   "subtitle.trusted": "Доверливо",
   "subtitle.on_demand": "Се создава автоматски од AI при преземање.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Овие преводи уште не постојат — ќе бидат создадени по барање. Без доволно кредити се генерира само краток преглед. Со доволно кредити, целосниот превод се создава по барање со најекономичниот модел.",
   "subtitle.lightbox_title": "Преглед на постерот",
   "subtitle.model": "Модел",
   "subtitle.translate_to": "Преведи на",

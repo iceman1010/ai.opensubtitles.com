@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Pouze cizojazyčné dialogy",
   "subtitle.trusted": "Důvěryhodné",
   "subtitle.on_demand": "Při stažení se automaticky vytvoří pomocí AI.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Tyto titulky zatím neexistují — budou vytvořeny na vyžádání. Bez dostatečného kreditu se vygeneruje pouze krátký náhled. S dostatečným kreditem se kompletní překlad vytvoří na vyžádání pomocí nejvýhodnějšího modelu.",
   "subtitle.lightbox_title": "Náhled plakátu",
   "subtitle.model": "Model",
   "subtitle.translate_to": "Do jazyka",

@@ -355,7 +355,7 @@
   "subtitle.foreign_parts": "Só partes estrangeiras",
   "subtitle.trusted": "De confiança",
   "subtitle.on_demand": "Criada automaticamente pela IA ao descarregar.",
-  "search.on_demand_note": "This subtitle doesn’t exist yet — it will be created on demand. Without enough credits, only a short preview is generated. With enough credits, the full translation is created on demand using the most cost-effective model.",
+  "search.on_demand_note": "Estas legendas ainda não existem — serão criadas a pedido. Sem créditos suficientes, é gerada apenas uma pré-visualização curta. Com créditos suficientes, a tradução completa é criada a pedido com o modelo mais económico.",
   "subtitle.lightbox_title": "Pré-visualização do cartaz",
   "subtitle.model": "Modelo",
   "subtitle.translate_to": "Traduzir para",
