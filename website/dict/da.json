@@ -20,6 +20,8 @@
   "common.app_cta": "Åbn webapp",
   "common.theme_toggle": "Skift tema",
   "common.skip_to_content": "Spring til indholdet",
+  "common.christmas_greeting": "Glædelig jul!",
+  "common.new_year_greeting": "Godt nytår!",
   "error.404.h1": "Siden blev ikke fundet",
   "error.404.lead": "Siden, du leder efter, findes ikke (eller er flyttet).",
   "error.generic.h1": "Noget gik galt",

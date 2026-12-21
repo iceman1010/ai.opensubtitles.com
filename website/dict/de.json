@@ -20,6 +20,8 @@
   "common.app_cta": "Web-App öffnen",
   "common.theme_toggle": "Dunkelmodus umschalten",
   "common.skip_to_content": "Zum Inhalt springen",
+  "common.christmas_greeting": "Frohe Weihnachten!",
+  "common.new_year_greeting": "Frohes neues Jahr!",
   "error.404.h1": "Seite nicht gefunden",
   "error.404.lead": "Die gesuchte Seite existiert nicht (oder wurde verschoben).",
   "error.generic.h1": "Etwas ist schiefgelaufen",

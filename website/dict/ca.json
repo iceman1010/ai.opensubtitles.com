@@ -20,6 +20,8 @@
   "common.app_cta": "Obre l'aplicació web",
   "common.theme_toggle": "Canvia el mode fosc",
   "common.skip_to_content": "Salta al contingut",
+  "common.christmas_greeting": "Bon Nadal!",
+  "common.new_year_greeting": "Feliç Any Nou!",
   "error.404.h1": "No s'ha trobat la pàgina",
   "error.404.lead": "La pàgina que busques no existeix (o ha canviat d'ubicació).",
   "error.generic.h1": "Alguna cosa ha anat malament",

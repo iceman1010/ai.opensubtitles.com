@@ -20,6 +20,8 @@
   "common.app_cta": "Ouvrir l’application web",
   "common.theme_toggle": "Basculer le mode sombre",
   "common.skip_to_content": "Aller au contenu",
+  "common.christmas_greeting": "Joyeux Noël !",
+  "common.new_year_greeting": "Bonne année !",
   "error.404.h1": "Page introuvable",
   "error.404.lead": "La page que vous cherchez n'existe pas (ou a été déplacée).",
   "error.generic.h1": "Une erreur est survenue",

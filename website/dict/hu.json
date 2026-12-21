@@ -20,6 +20,8 @@
   "common.app_cta": "Webes alkalmazás megnyitása",
   "common.theme_toggle": "Sötét mód bekapcsolása",
   "common.skip_to_content": "Ugrás a tartalomra",
+  "common.christmas_greeting": "Boldog karácsonyt!",
+  "common.new_year_greeting": "Boldog új évet!",
   "error.404.h1": "Az oldal nem található",
   "error.404.lead": "A keresett oldal nem létezik (vagy áthelyezték).",
   "error.generic.h1": "Hiba történt",

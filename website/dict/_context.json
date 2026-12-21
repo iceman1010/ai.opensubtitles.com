@@ -71,6 +71,8 @@
   "common.app_cta": "Button in the FAQ teaser opening the web app. Short button label.",
   "common.theme_toggle": "aria-label of the dark-mode toggle button in the header. Not visible text. Short.",
   "common.skip_to_content": "Skip link: first element in the page, jumps keyboard focus past header/nav to main content.",
+  "common.christmas_greeting": "Seasonal greeting shown next to the Christmas tree ornament in the site header (config-driven seasonal feature, all pages, only within the Christmas window). Short festive exclamation, keep the exclamation mark. No digits.",
+  "common.new_year_greeting": "Seasonal greeting shown next to the fireworks ornament in the site header (config-driven seasonal feature, all pages, only within the New Year window Dec 29 - Jan 2). Short festive exclamation, keep the exclamation mark. No digits.",
   "error.404.h1": "Heading on the 404 error page (page not found).",
   "error.404.lead": "Sub-line on the 404 error page.",
   "error.generic.h1": "Heading on the generic error page (500 and other codes).",

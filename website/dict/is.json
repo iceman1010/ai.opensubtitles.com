@@ -20,6 +20,8 @@
   "common.app_cta": "Opna vefforritið",
   "common.theme_toggle": "Skipta um dökka stillingu",
   "common.skip_to_content": "Fara beint í efni",
+  "common.christmas_greeting": "Gleðileg jól!",
+  "common.new_year_greeting": "Gleðilegt nýtt ár!",
   "error.404.h1": "Síða fannst ekki",
   "error.404.lead": "Síðan sem þú leitar að er ekki til (eða hefur verið flutt).",
   "error.generic.h1": "Eitthvað fór úrskeiðis",

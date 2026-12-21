@@ -20,6 +20,8 @@
   "common.app_cta": "Ava veebirakendus",
   "common.theme_toggle": "Lülita tume režiim",
   "common.skip_to_content": "Liigu sisule",
+  "common.christmas_greeting": "Häid jõule!",
+  "common.new_year_greeting": "Head uut aastat!",
   "error.404.h1": "Lehekülge ei leitud",
   "error.404.lead": "Lehekülge, mida otsid, ei ole olemas (või on see teisaldatud).",
   "error.generic.h1": "Midagi läks valesti",

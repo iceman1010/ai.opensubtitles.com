@@ -20,6 +20,8 @@
   "common.app_cta": "Odprite spletno aplikacijo",
   "common.theme_toggle": "Preklopi temni način",
   "common.skip_to_content": "Preskoči na vsebino",
+  "common.christmas_greeting": "Vesel božič!",
+  "common.new_year_greeting": "Srečno novo leto!",
   "error.404.h1": "Strani ni bilo mogoče najti",
   "error.404.lead": "Stran, ki jo iščete, ne obstaja (ali je bila premaknjena).",
   "error.generic.h1": "Nekaj je šlo narobe",

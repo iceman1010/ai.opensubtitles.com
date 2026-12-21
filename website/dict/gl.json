@@ -20,6 +20,8 @@
   "common.app_cta": "Abrir a aplicación web",
   "common.theme_toggle": "Cambiar o modo escuro",
   "common.skip_to_content": "Saltar ao contido",
+  "common.christmas_greeting": "Bo Nadal!",
+  "common.new_year_greeting": "Feliz Aninovo!",
   "error.404.h1": "Páxina non atopada",
   "error.404.lead": "A páxina que buscas non existe (ou foi movida).",
   "error.generic.h1": "Algo saíu mal",

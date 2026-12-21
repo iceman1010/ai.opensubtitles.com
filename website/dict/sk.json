@@ -20,6 +20,8 @@
   "common.app_cta": "Otvoriť webovú aplikáciu",
   "common.theme_toggle": "Prepnúť tému",
   "common.skip_to_content": "Preskočiť na obsah",
+  "common.christmas_greeting": "Veselé Vianoce!",
+  "common.new_year_greeting": "Šťastný nový rok!",
   "error.404.h1": "Stránka sa nenašla",
   "error.404.lead": "Stránka, ktorú hľadáte, neexistuje (alebo bola presunutá).",
   "error.generic.h1": "Niečo sa pokazilo",

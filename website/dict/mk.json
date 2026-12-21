@@ -20,6 +20,8 @@
   "common.app_cta": "Отворете ја веб-апликацијата",
   "common.theme_toggle": "Префрли темен режим",
   "common.skip_to_content": "Прескокни до содржината",
+  "common.christmas_greeting": "Среќен Божиќ!",
+  "common.new_year_greeting": "Среќна Нова Година!",
   "error.404.h1": "Страницата не е пронајдена",
   "error.404.lead": "Страницата која ја барате не постои (или е преместена).",
   "error.generic.h1": "Нешто тргна наопаку",

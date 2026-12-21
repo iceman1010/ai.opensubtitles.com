@@ -20,6 +20,8 @@
   "common.app_cta": "เปิดเว็บแอป",
   "common.theme_toggle": "เปลี่ยนธีม",
   "common.skip_to_content": "ข้ามไปที่เนื้อหา",
+  "common.christmas_greeting": "สุขสันต์วันคริสต์มาส!",
+  "common.new_year_greeting": "สวัสดีปีใหม่!",
   "error.404.h1": "ไม่พบหน้านี้",
   "error.404.lead": "หน้าที่คุณกำลังมองหาไม่มีอยู่ (หรือถูกย้ายไปแล้ว)",
   "error.generic.h1": "เกิดข้อผิดพลาดบางอย่าง",

@@ -20,6 +20,8 @@
   "common.app_cta": "Άνοιγμα διαδικτυακής εφαρμογής",
   "common.theme_toggle": "Εναλλαγή θέματος",
   "common.skip_to_content": "Μετάβαση στο περιεχόμενο",
+  "common.christmas_greeting": "Καλά Χριστούγεννα!",
+  "common.new_year_greeting": "Καλή Χρονιά!",
   "error.404.h1": "Η σελίδα δεν βρέθηκε",
   "error.404.lead": "Η σελίδα που αναζητάτε δεν υπάρχει (ή έχει μετακινηθεί).",
   "error.generic.h1": "Κάτι πήγε στραβά",

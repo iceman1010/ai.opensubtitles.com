@@ -20,6 +20,8 @@
   "common.app_cta": "Otvorite web-aplikaciju",
   "common.theme_toggle": "Prebaci tamni režim",
   "common.skip_to_content": "Preskoči na sadržaj",
+  "common.christmas_greeting": "Sretan Božić!",
+  "common.new_year_greeting": "Sretna Nova godina!",
   "error.404.h1": "Stranica nije pronađena",
   "error.404.lead": "Stranica koju tražite ne postoji (ili je premještena).",
   "error.generic.h1": "Nešto je pošlo po zlu",

@@ -20,6 +20,8 @@
   "common.app_cta": "פתחו את אפליקציית הווב",
   "common.theme_toggle": "החלפת מצב כהה",
   "common.skip_to_content": "מעבר לתוכן",
+  "common.christmas_greeting": "חג מולד שמח!",
+  "common.new_year_greeting": "שנה טובה!",
   "error.404.h1": "העמוד לא נמצא",
   "error.404.lead": "העמוד שאתה מחפש לא קיים (או הועבר).",
   "error.generic.h1": "משהו השתבש",

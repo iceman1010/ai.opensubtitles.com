@@ -1,0 +1,35 @@
+{
+  "version": 5,
+  "enabled": true,
+  "regions": {
+    "christmas-wide": ["AD", "AR", "AT", "AU", "BE", "BA", "BR", "CA", "CL", "CO", "CR", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LT", "LU", "MT", "MX", "NL", "NZ", "NO", "PA", "PE", "PL", "PT", "RO", "SK", "SI", "ZA", "ES", "SE", "CH", "GB", "US", "UY", "VE"]
+  },
+  "slots": {
+    "nav-ornament": { "min-viewport": 1100 },
+    "background": { "min-viewport": 0, "static-under": 700, "save-data": "skip" },
+    "card-corner": { "min-viewport": 0 }
+  },
+  "events": [
+    {
+      "id": "christmas",
+      "enabled": true,
+      "priority": 10,
+      "recurrence": { "type": "fixed", "start": "12-13", "end": "12-26" },
+      "regions": ["christmas-wide"],
+      "slots": {
+        "nav-ornament": { "asset": "christmas/nav", "motion": "glow", "greeting": "christmas_greeting" },
+        "background": { "asset": "christmas/flake", "effect": "snowfall", "count": 20 }
+      }
+    },
+    {
+      "id": "new-year",
+      "enabled": true,
+      "priority": 20,
+      "recurrence": { "type": "fixed", "start": "12-29", "end": "01-02" },
+      "slots": {
+        "nav-ornament": { "asset": "new-year/nav", "motion": "float", "greeting": "new_year_greeting" },
+        "background": { "effect": "fireworks", "hue-min": 0, "hue-max": 360, "intensity": 30, "opacity": 0.5 }
+      }
+    }
+  ]
+}

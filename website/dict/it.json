@@ -20,6 +20,8 @@
   "common.app_cta": "Apri la web app",
   "common.theme_toggle": "Attiva o disattiva la modalità scura",
   "common.skip_to_content": "Vai al contenuto",
+  "common.christmas_greeting": "Buon Natale!",
+  "common.new_year_greeting": "Buon anno!",
   "error.404.h1": "Pagina non trovata",
   "error.404.lead": "La pagina che stai cercando non esiste (oppure è stata spostata).",
   "error.generic.h1": "Qualcosa è andato storto",

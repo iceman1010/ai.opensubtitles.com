@@ -91,6 +91,11 @@
 		return btn;
 	}
 
+	// Loads a script once (resolves immediately when already loaded).
+	// WARNING: marker becomes a DOMStringMap key (script.dataset[marker]) and
+	// must be a valid JS identifier — NO HYPHENS. dataset['a-b'] THROWS
+	// synchronously and the load silently dies (incident 2026-12-22,
+	// seasonal.js used 'seasonal-fw'). label exists only for the error message.
 	function loadScript(src, marker, label) {
 		return new Promise((resolve, reject) => {
 			const existing = document.querySelector('script[data-' + marker + '="1"]');

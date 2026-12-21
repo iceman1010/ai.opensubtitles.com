@@ -20,6 +20,8 @@
   "common.app_cta": "Atidaryti žiniatinklio programą",
   "common.theme_toggle": "Perjungti tamsųjį režimą",
   "common.skip_to_content": "Peršokti į turinį",
+  "common.christmas_greeting": "Linksmų Kalėdų!",
+  "common.new_year_greeting": "Su Naujaisiais Metais!",
   "error.404.h1": "Puslapis nerastas",
   "error.404.lead": "Puslapio, kurio ieškote, nėra (arba jis buvo perkeltas).",
   "error.generic.h1": "Kažkas nepavyko",

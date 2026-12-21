@@ -20,6 +20,8 @@
   "common.app_cta": "Webアプリを開く",
   "common.theme_toggle": "テーマ切替",
   "common.skip_to_content": "本文へスキップ",
+  "common.christmas_greeting": "メリークリスマス！",
+  "common.new_year_greeting": "あけましておめでとう！",
   "error.404.h1": "ページが見つかりません",
   "error.404.lead": "お探しのページは存在しないか、移動しました。",
   "error.generic.h1": "問題が発生しました",

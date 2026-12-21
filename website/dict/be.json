@@ -20,6 +20,8 @@
   "common.app_cta": "Адкрыйце вэб-праграму",
   "common.theme_toggle": "Пераключыць цёмны рэжым",
   "common.skip_to_content": "Перайсці да змесціва",
+  "common.christmas_greeting": "З Калядамі!",
+  "common.new_year_greeting": "З Новым годам!",
   "error.404.h1": "Старонка не знойдзена",
   "error.404.lead": "Старонкі, якую вы шукаеце, не існуе (або яна была перамешчана).",
   "error.generic.h1": "Нешта пайшло не так",

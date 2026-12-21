@@ -224,13 +224,17 @@
 				meta.appendChild(s);
 			}
 			if (imdbId) {
-				const s = document.createElement('span');
-				s.textContent = 'IMDb ' + String(imdbId);
-				meta.appendChild(s);
+				const link = document.createElement('a');
+				link.className = 'sub-imdb';
+				link.href = 'https://www.imdb.com/title/tt' + String(imdbId).padStart(7, '0');
+				link.target = '_blank';
+				link.rel = 'noopener';
+				link.textContent = 'IMDb ' + String(imdbId);
+				meta.appendChild(link);
 			}
 
 			const actions = card.querySelector('[data-slot="actions"]');
-			if (imdbId) {
+			if (imdbId && a.subtitles_count !== 0) {
 				actions.querySelector('.btn-label').textContent = i18n.find_subtitles;
 			} else {
 				actions.remove();

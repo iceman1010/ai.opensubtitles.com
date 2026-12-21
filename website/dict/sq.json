@@ -20,6 +20,8 @@
   "common.app_cta": "Hapni aplikacionin web",
   "common.theme_toggle": "Kalo në modalitetin e errët",
   "common.skip_to_content": "Kalo te përmbajtja",
+  "common.christmas_greeting": "Gëzuar Krishtlindjet!",
+  "common.new_year_greeting": "Gëzuar Vitin e Ri!",
   "error.404.h1": "Faqja nuk u gjet",
   "error.404.lead": "Faqja që kërkoni nuk ekziston (ose është zhvendosur).",
   "error.generic.h1": "Diçka shkoi keq",

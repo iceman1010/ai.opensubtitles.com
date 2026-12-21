@@ -20,6 +20,8 @@
   "common.app_cta": "Mở ứng dụng web",
   "common.theme_toggle": "Chuyển giao diện",
   "common.skip_to_content": "Tới nội dung",
+  "common.christmas_greeting": "Giáng sinh an lành!",
+  "common.new_year_greeting": "Chúc mừng năm mới!",
   "error.404.h1": "Không tìm thấy trang",
   "error.404.lead": "Trang bạn đang tìm không tồn tại (hoặc đã được di chuyển).",
   "error.generic.h1": "Đã xảy ra lỗi",

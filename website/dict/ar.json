@@ -20,6 +20,8 @@
   "common.app_cta": "افتح تطبيق الويب",
   "common.theme_toggle": "تبديل الوضع الداكن",
   "common.skip_to_content": "تجاوز إلى المحتوى",
+  "common.christmas_greeting": "عيد ميلاد مجيد!",
+  "common.new_year_greeting": "سنة جديدة سعيدة!",
   "error.404.h1": "الصفحة غير موجودة",
   "error.404.lead": "الصفحة التي تبحث عنها غير موجودة (أو تم نقلها).",
   "error.generic.h1": "حدث خطأ ما",

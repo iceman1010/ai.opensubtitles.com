@@ -20,6 +20,8 @@
   "common.app_cta": "Atvērt tīmekļa lietotni",
   "common.theme_toggle": "Pārslēgt tumšo režīmu",
   "common.skip_to_content": "Pāriet uz saturu",
+  "common.christmas_greeting": "Priecīgus Ziemassvētkus!",
+  "common.new_year_greeting": "Laimīgu Jauno gadu!",
   "error.404.h1": "Lapa nav atrasta",
   "error.404.lead": "Meklētā lapa neeksistē (vai ir pārvietota).",
   "error.generic.h1": "Kaut kas nogāja greizi",

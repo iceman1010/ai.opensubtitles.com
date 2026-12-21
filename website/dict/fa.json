@@ -20,6 +20,8 @@
   "common.app_cta": "باز کردن وب‌اپ",
   "common.theme_toggle": "تغییر حالت تیره",
   "common.skip_to_content": "پرش به محتوا",
+  "common.christmas_greeting": "کریسمس مبارک!",
+  "common.new_year_greeting": "سال نو مبارک!",
   "error.404.h1": "صفحه پیدا نشد",
   "error.404.lead": "صفحه‌ای که دنبال آن هستید وجود ندارد (یا جابه‌جا شده است).",
   "error.generic.h1": "مشکلی پیش آمد",

@@ -20,6 +20,8 @@
   "common.app_cta": "Veb tətbiqi açın",
   "common.theme_toggle": "Qaranlıq rejimi dəyiş",
   "common.skip_to_content": "Məzmununa keçid",
+  "common.christmas_greeting": "Milad Bayramınız mübarək!",
+  "common.new_year_greeting": "Yeni iliniz mübarək!",
   "error.404.h1": "Səhifə tapılmadı",
   "error.404.lead": "Axtardığınız səhifə mövcud deyil (və ya köçürülüb).",
   "error.generic.h1": "Bir xəta baş verdi",

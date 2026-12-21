@@ -20,6 +20,8 @@
   "common.app_cta": "Open the web app",
   "common.theme_toggle": "Toggle dark mode",
   "common.skip_to_content": "Skip to content",
+  "common.christmas_greeting": "Merry Christmas!",
+  "common.new_year_greeting": "Happy New Year!",
   "error.404.h1": "Page not found",
   "error.404.lead": "The page you're looking for doesn't exist (or has moved).",
   "error.generic.h1": "Something went wrong",

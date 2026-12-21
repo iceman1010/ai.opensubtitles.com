@@ -20,6 +20,8 @@
   "common.app_cta": "Avaa verkkosovellus",
   "common.theme_toggle": "Vaihda teemaa",
   "common.skip_to_content": "Siirry sisältöön",
+  "common.christmas_greeting": "Hyvää joulua!",
+  "common.new_year_greeting": "Onnellista uutta vuotta!",
   "error.404.h1": "Sivua ei löytynyt",
   "error.404.lead": "Etsimääsi sivua ei ole olemassa (tai se on siirretty).",
   "error.generic.h1": "Jokin meni pieleen",

@@ -20,6 +20,8 @@
   "common.app_cta": "Web uygulamasını aç",
   "common.theme_toggle": "Karanlık modu değiştir",
   "common.skip_to_content": "İçeriğe atla",
+  "common.christmas_greeting": "Mutlu Noeller!",
+  "common.new_year_greeting": "Mutlu Yıllar!",
   "error.404.h1": "Sayfa bulunamadı",
   "error.404.lead": "Aradığınız sayfa mevcut değil (veya taşınmış).",
   "error.generic.h1": "Bir şeyler ters gitti",

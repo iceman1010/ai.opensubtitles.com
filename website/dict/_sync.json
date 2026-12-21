@@ -530,7 +530,9 @@
     "nav.credits": "bfac50d6:b1393a81",
     "nav.credits_balance": "c0e411d1:74607a6f",
     "nav.credits_refresh": "932e2e52:f738eafa",
-    "search.on_demand_note": "08373d59:0d735213"
+    "search.on_demand_note": "08373d59:0d735213",
+    "common.christmas_greeting": "76702400:67ce3698",
+    "common.new_year_greeting": "631a78f4:e03d2a5d"
   },
   "ar": {
     "nav.transcribe": "5a635355:b1b80605",
@@ -1062,7 +1064,9 @@
     "nav.credits": "bfac50d6:f96a754e",
     "nav.credits_balance": "c0e411d1:f96a754e",
     "nav.credits_refresh": "932e2e52:f4cec6a5",
-    "search.on_demand_note": "08373d59:ea571fea"
+    "search.on_demand_note": "08373d59:ea571fea",
+    "common.christmas_greeting": "76702400:48958473",
+    "common.new_year_greeting": "631a78f4:542bf3d4"
   },
   "az": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -1594,7 +1598,9 @@
     "nav.credits": "bfac50d6:9e12621c",
     "nav.credits_balance": "c0e411d1:138cd211",
     "nav.credits_refresh": "932e2e52:0a346b8a",
-    "search.on_demand_note": "08373d59:05c5af0b"
+    "search.on_demand_note": "08373d59:05c5af0b",
+    "common.christmas_greeting": "76702400:dfe5537d",
+    "common.new_year_greeting": "631a78f4:0b641f58"
   },
   "be": {
     "nav.transcribe": "5a635355:5aef2fc7",
@@ -2126,7 +2132,9 @@
     "nav.credits": "bfac50d6:bb55961c",
     "nav.credits_balance": "c0e411d1:3529f66f",
     "nav.credits_refresh": "932e2e52:9eda1b7f",
-    "search.on_demand_note": "08373d59:c8d222e0"
+    "search.on_demand_note": "08373d59:c8d222e0",
+    "common.christmas_greeting": "76702400:c74dbcfd",
+    "common.new_year_greeting": "631a78f4:f98ebcf5"
   },
   "bg": {
     "nav.transcribe": "5a635355:6ba51fb8",
@@ -2658,7 +2666,9 @@
     "nav.credits": "bfac50d6:a46813b6",
     "nav.credits_balance": "c0e411d1:921e3d53",
     "nav.credits_refresh": "932e2e52:cc4914bc",
-    "search.on_demand_note": "08373d59:4c024dd8"
+    "search.on_demand_note": "08373d59:4c024dd8",
+    "common.christmas_greeting": "76702400:1bf08810",
+    "common.new_year_greeting": "631a78f4:ab70cfc9"
   },
   "bs": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -3190,7 +3200,9 @@
     "nav.credits": "bfac50d6:9f9a3d72",
     "nav.credits_balance": "c0e411d1:ab9ae156",
     "nav.credits_refresh": "932e2e52:7dc3aa5c",
-    "search.on_demand_note": "08373d59:c39f1058"
+    "search.on_demand_note": "08373d59:c39f1058",
+    "common.christmas_greeting": "76702400:76bbe26b",
+    "common.new_year_greeting": "631a78f4:3dd3bae8"
   },
   "ca": {
     "nav.transcribe": "5a635355:b80bf14b",
@@ -3722,7 +3734,9 @@
     "nav.credits": "bfac50d6:8566c37e",
     "nav.credits_balance": "c0e411d1:f745607f",
     "nav.credits_refresh": "932e2e52:3a2a207a",
-    "search.on_demand_note": "08373d59:4a5d09a5"
+    "search.on_demand_note": "08373d59:4a5d09a5",
+    "common.christmas_greeting": "76702400:23e0c1b6",
+    "common.new_year_greeting": "631a78f4:684f382e"
   },
   "cs": {
     "nav.transcribe": "5a635355:a01b4fee",
@@ -4254,7 +4268,9 @@
     "nav.credits": "bfac50d6:5f4b1810",
     "nav.credits_balance": "c0e411d1:c556a068",
     "nav.credits_refresh": "932e2e52:eca61410",
-    "search.on_demand_note": "08373d59:9ad6ac9a"
+    "search.on_demand_note": "08373d59:9ad6ac9a",
+    "common.christmas_greeting": "76702400:4b1901e5",
+    "common.new_year_greeting": "631a78f4:b4d5f2e7"
   },
   "da": {
     "nav.transcribe": "5a635355:cacdf1b6",
@@ -4786,7 +4802,9 @@
     "nav.credits": "bfac50d6:a9be1900",
     "nav.credits_balance": "c0e411d1:e555b239",
     "nav.credits_refresh": "932e2e52:cd7989b6",
-    "search.on_demand_note": "08373d59:116abb0e"
+    "search.on_demand_note": "08373d59:116abb0e",
+    "common.christmas_greeting": "76702400:67e67fc2",
+    "common.new_year_greeting": "631a78f4:1df26102"
   },
   "de": {
     "nav.transcribe": "5a635355:961b9778",
@@ -5318,7 +5336,9 @@
     "nav.credits": "bfac50d6:bfac50d6",
     "nav.credits_balance": "c0e411d1:a6850dd3",
     "nav.credits_refresh": "932e2e52:dae9e1c2",
-    "search.on_demand_note": "08373d59:af3bfd23"
+    "search.on_demand_note": "08373d59:af3bfd23",
+    "common.christmas_greeting": "76702400:51e558ac",
+    "common.new_year_greeting": "631a78f4:221d947a"
   },
   "el": {
     "nav.transcribe": "5a635355:550b05b7",
@@ -5850,7 +5870,9 @@
     "nav.credits": "bfac50d6:bf9a0297",
     "nav.credits_balance": "c0e411d1:433625df",
     "nav.credits_refresh": "932e2e52:76e948b6",
-    "search.on_demand_note": "08373d59:02999639"
+    "search.on_demand_note": "08373d59:02999639",
+    "common.christmas_greeting": "76702400:c23babea",
+    "common.new_year_greeting": "631a78f4:52b3156b"
   },
   "es": {
     "nav.transcribe": "5a635355:f5870407",
@@ -6382,7 +6404,9 @@
     "nav.credits": "bfac50d6:fa59a529",
     "nav.credits_balance": "c0e411d1:18f2504c",
     "nav.credits_refresh": "932e2e52:dead80c7",
-    "search.on_demand_note": "08373d59:c88947e2"
+    "search.on_demand_note": "08373d59:c88947e2",
+    "common.christmas_greeting": "76702400:e33f6d68",
+    "common.new_year_greeting": "631a78f4:422174f8"
   },
   "et": {
     "nav.transcribe": "5a635355:2eff5b69",
@@ -6914,7 +6938,9 @@
     "nav.credits": "bfac50d6:7198b2ca",
     "nav.credits_balance": "c0e411d1:55ac626a",
     "nav.credits_refresh": "932e2e52:84747268",
-    "search.on_demand_note": "08373d59:35d6bc22"
+    "search.on_demand_note": "08373d59:35d6bc22",
+    "common.christmas_greeting": "76702400:ce1c4c91",
+    "common.new_year_greeting": "631a78f4:73cbda53"
   },
   "fa": {
     "nav.transcribe": "5a635355:055b66e5",
@@ -7446,7 +7472,9 @@
     "nav.credits": "bfac50d6:1141596b",
     "nav.credits_balance": "c0e411d1:df592814",
     "nav.credits_refresh": "932e2e52:cc1f555b",
-    "search.on_demand_note": "08373d59:04dfe027"
+    "search.on_demand_note": "08373d59:04dfe027",
+    "common.christmas_greeting": "76702400:65a0073c",
+    "common.new_year_greeting": "631a78f4:a8a3f591"
   },
   "fi": {
     "nav.transcribe": "5a635355:5dc1bcf8",
@@ -7978,7 +8006,9 @@
     "nav.credits": "bfac50d6:a029fed0",
     "nav.credits_balance": "c0e411d1:9add42cc",
     "nav.credits_refresh": "932e2e52:2f826ea1",
-    "search.on_demand_note": "08373d59:16dea947"
+    "search.on_demand_note": "08373d59:16dea947",
+    "common.christmas_greeting": "76702400:439ecc00",
+    "common.new_year_greeting": "631a78f4:2da778dc"
   },
   "fr": {
     "nav.transcribe": "5a635355:e54fb391",
@@ -8510,7 +8540,9 @@
     "nav.credits": "bfac50d6:293a6081",
     "nav.credits_balance": "c0e411d1:711ee2be",
     "nav.credits_refresh": "932e2e52:8c703601",
-    "search.on_demand_note": "08373d59:47dbe0b3"
+    "search.on_demand_note": "08373d59:47dbe0b3",
+    "common.christmas_greeting": "76702400:9815c80b",
+    "common.new_year_greeting": "631a78f4:3cb103cf"
   },
   "gl": {
     "nav.transcribe": "5a635355:d28d6a1b",
@@ -9042,7 +9074,9 @@
     "nav.credits": "bfac50d6:fa59a529",
     "nav.credits_balance": "c0e411d1:18f2504c",
     "nav.credits_refresh": "932e2e52:3d35f37d",
-    "search.on_demand_note": "08373d59:3f9c73f6"
+    "search.on_demand_note": "08373d59:3f9c73f6",
+    "common.christmas_greeting": "76702400:3b6c50e8",
+    "common.new_year_greeting": "631a78f4:53ced4b0"
   },
   "he": {
     "nav.transcribe": "5a635355:147380b7",
@@ -9574,7 +9608,9 @@
     "nav.credits": "bfac50d6:0756fca0",
     "nav.credits_balance": "c0e411d1:5ade81be",
     "nav.credits_refresh": "932e2e52:f3c2686a",
-    "search.on_demand_note": "08373d59:4a5ed35f"
+    "search.on_demand_note": "08373d59:4a5ed35f",
+    "common.christmas_greeting": "76702400:17a2c739",
+    "common.new_year_greeting": "631a78f4:07f0cc35"
   },
   "hi": {
     "nav.transcribe": "5a635355:fab2facb",
@@ -10106,7 +10142,9 @@
     "nav.credits": "bfac50d6:ac38a2c8",
     "nav.credits_balance": "c0e411d1:e6e66809",
     "nav.credits_refresh": "932e2e52:b4d36b3d",
-    "search.on_demand_note": "08373d59:8ad89fb2"
+    "search.on_demand_note": "08373d59:8ad89fb2",
+    "common.christmas_greeting": "76702400:927a0263",
+    "common.new_year_greeting": "631a78f4:8719d553"
   },
   "hr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -10638,7 +10676,9 @@
     "nav.credits": "bfac50d6:9f9a3d72",
     "nav.credits_balance": "c0e411d1:ab9ae156",
     "nav.credits_refresh": "932e2e52:7dc3aa5c",
-    "search.on_demand_note": "08373d59:7e579637"
+    "search.on_demand_note": "08373d59:7e579637",
+    "common.christmas_greeting": "76702400:76bbe26b",
+    "common.new_year_greeting": "631a78f4:3dd3bae8"
   },
   "hu": {
     "nav.transcribe": "5a635355:cffc65f2",
@@ -11170,7 +11210,9 @@
     "nav.credits": "bfac50d6:9e12621c",
     "nav.credits_balance": "c0e411d1:0774fb68",
     "nav.credits_refresh": "932e2e52:f446ea0c",
-    "search.on_demand_note": "08373d59:1d928366"
+    "search.on_demand_note": "08373d59:1d928366",
+    "common.christmas_greeting": "76702400:8bc643bf",
+    "common.new_year_greeting": "631a78f4:295067c3"
   },
   "id": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -11702,7 +11744,9 @@
     "nav.credits": "bfac50d6:9e12621c",
     "nav.credits_balance": "c0e411d1:ccaf5a03",
     "nav.credits_refresh": "932e2e52:5216ba93",
-    "search.on_demand_note": "08373d59:ffc1fb07"
+    "search.on_demand_note": "08373d59:ffc1fb07",
+    "common.christmas_greeting": "76702400:bd431873",
+    "common.new_year_greeting": "631a78f4:da91d312"
   },
   "is": {
     "nav.transcribe": "5a635355:35945ea1",
@@ -12234,7 +12278,9 @@
     "nav.credits": "bfac50d6:5c36a898",
     "nav.credits_balance": "c0e411d1:bb6d6496",
     "nav.credits_refresh": "932e2e52:12273dac",
-    "search.on_demand_note": "08373d59:921b4c61"
+    "search.on_demand_note": "08373d59:921b4c61",
+    "common.christmas_greeting": "76702400:36d599a6",
+    "common.new_year_greeting": "631a78f4:5a08f1ad"
   },
   "it": {
     "nav.transcribe": "5a635355:b2df9b47",
@@ -12766,7 +12812,9 @@
     "nav.credits": "bfac50d6:023310c5",
     "nav.credits_balance": "c0e411d1:8b4fb546",
     "nav.credits_refresh": "932e2e52:1ad8e931",
-    "search.on_demand_note": "08373d59:f7cd2f64"
+    "search.on_demand_note": "08373d59:f7cd2f64",
+    "common.christmas_greeting": "76702400:9833cbe2",
+    "common.new_year_greeting": "631a78f4:61a48070"
   },
   "ja": {
     "nav.transcribe": "5a635355:6b12500f",
@@ -13298,7 +13346,9 @@
     "nav.credits": "bfac50d6:2c18a65a",
     "nav.credits_balance": "c0e411d1:0d1bef4e",
     "nav.credits_refresh": "932e2e52:a5288009",
-    "search.on_demand_note": "08373d59:0f9e6d90"
+    "search.on_demand_note": "08373d59:0f9e6d90",
+    "common.christmas_greeting": "76702400:0d421db2",
+    "common.new_year_greeting": "631a78f4:4951b000"
   },
   "ko": {
     "nav.transcribe": "5a635355:a92a51de",
@@ -13830,7 +13880,9 @@
     "nav.credits": "bfac50d6:5c82c415",
     "nav.credits_balance": "c0e411d1:0a5433ba",
     "nav.credits_refresh": "932e2e52:6c5dd042",
-    "search.on_demand_note": "08373d59:a7b4b584"
+    "search.on_demand_note": "08373d59:a7b4b584",
+    "common.christmas_greeting": "76702400:9c58eae3",
+    "common.new_year_greeting": "631a78f4:dadfd935"
   },
   "lt": {
     "nav.transcribe": "5a635355:4c705747",
@@ -14362,7 +14414,9 @@
     "nav.credits": "bfac50d6:6d7559d7",
     "nav.credits_balance": "c0e411d1:705288f7",
     "nav.credits_refresh": "932e2e52:0e3d34fe",
-    "search.on_demand_note": "08373d59:05e4199e"
+    "search.on_demand_note": "08373d59:05e4199e",
+    "common.christmas_greeting": "76702400:46b99228",
+    "common.new_year_greeting": "631a78f4:44fef182"
   },
   "lv": {
     "nav.transcribe": "5a635355:edf0886c",
@@ -14894,7 +14948,9 @@
     "nav.credits": "bfac50d6:469eb20f",
     "nav.credits_balance": "c0e411d1:bda0b5f3",
     "nav.credits_refresh": "932e2e52:4c1b5092",
-    "search.on_demand_note": "08373d59:d2548cf3"
+    "search.on_demand_note": "08373d59:d2548cf3",
+    "common.christmas_greeting": "76702400:22f5324a",
+    "common.new_year_greeting": "631a78f4:a693f4d8"
   },
   "mk": {
     "nav.transcribe": "5a635355:564e8198",
@@ -15426,7 +15482,9 @@
     "nav.credits": "bfac50d6:a46813b6",
     "nav.credits_balance": "c0e411d1:3bca22e2",
     "nav.credits_refresh": "932e2e52:2967a85a",
-    "search.on_demand_note": "08373d59:250d722f"
+    "search.on_demand_note": "08373d59:250d722f",
+    "common.christmas_greeting": "76702400:86f4d265",
+    "common.new_year_greeting": "631a78f4:4eca79ca"
   },
   "ms": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -15958,7 +16016,9 @@
     "nav.credits": "bfac50d6:9e12621c",
     "nav.credits_balance": "c0e411d1:6113961e",
     "nav.credits_refresh": "932e2e52:29f31785",
-    "search.on_demand_note": "08373d59:6e705a66"
+    "search.on_demand_note": "08373d59:6e705a66",
+    "common.christmas_greeting": "76702400:bdbe5531",
+    "common.new_year_greeting": "631a78f4:da91d312"
   },
   "nl": {
     "nav.transcribe": "5a635355:93a4aac0",
@@ -16490,7 +16550,9 @@
     "nav.credits": "bfac50d6:bfac50d6",
     "nav.credits_balance": "c0e411d1:5f1b665f",
     "nav.credits_refresh": "932e2e52:80c7ae49",
-    "search.on_demand_note": "08373d59:8f9824de"
+    "search.on_demand_note": "08373d59:8f9824de",
+    "common.christmas_greeting": "76702400:93358a6b",
+    "common.new_year_greeting": "631a78f4:2c44b421"
   },
   "no": {
     "nav.transcribe": "5a635355:09eff679",
@@ -17022,7 +17084,9 @@
     "nav.credits": "bfac50d6:a9be1900",
     "nav.credits_balance": "c0e411d1:2b617342",
     "nav.credits_refresh": "932e2e52:166400bd",
-    "search.on_demand_note": "08373d59:3a6b0634"
+    "search.on_demand_note": "08373d59:3a6b0634",
+    "common.christmas_greeting": "76702400:9f761d41",
+    "common.new_year_greeting": "631a78f4:8429839c"
   },
   "pl": {
     "nav.transcribe": "5a635355:01cb3b08",
@@ -17554,7 +17618,9 @@
     "nav.credits": "bfac50d6:d99f8186",
     "nav.credits_balance": "c0e411d1:0565725c",
     "nav.credits_refresh": "932e2e52:9dfe75f9",
-    "search.on_demand_note": "08373d59:68b1af2f"
+    "search.on_demand_note": "08373d59:68b1af2f",
+    "common.christmas_greeting": "76702400:b3602432",
+    "common.new_year_greeting": "631a78f4:c9d0ebcb"
   },
   "pt-br": {
     "nav.transcribe": "5a635355:21d62062",
@@ -18086,7 +18152,9 @@
     "nav.credits": "bfac50d6:fa59a529",
     "nav.credits_balance": "c0e411d1:18f2504c",
     "nav.credits_refresh": "932e2e52:88716257",
-    "search.on_demand_note": "08373d59:99b9e04a"
+    "search.on_demand_note": "08373d59:99b9e04a",
+    "common.christmas_greeting": "76702400:f023082a",
+    "common.new_year_greeting": "631a78f4:cf80930c"
   },
   "pt": {
     "nav.transcribe": "5a635355:21d62062",
@@ -18618,7 +18686,9 @@
     "nav.credits": "bfac50d6:fa59a529",
     "nav.credits_balance": "c0e411d1:18f2504c",
     "nav.credits_refresh": "932e2e52:88716257",
-    "search.on_demand_note": "08373d59:0ca371e6"
+    "search.on_demand_note": "08373d59:0ca371e6",
+    "common.christmas_greeting": "76702400:f023082a",
+    "common.new_year_greeting": "631a78f4:cf80930c"
   },
   "ro": {
     "nav.transcribe": "5a635355:11c9880e",
@@ -19150,7 +19220,9 @@
     "nav.credits": "bfac50d6:e48f5f06",
     "nav.credits_balance": "c0e411d1:dd7145bf",
     "nav.credits_refresh": "932e2e52:09dce846",
-    "search.on_demand_note": "08373d59:6e322c5a"
+    "search.on_demand_note": "08373d59:6e322c5a",
+    "common.christmas_greeting": "76702400:0b9047c9",
+    "common.new_year_greeting": "631a78f4:05e51d97"
   },
   "ru": {
     "nav.transcribe": "5a635355:5c6bed70",
@@ -19682,7 +19754,9 @@
     "nav.credits": "bfac50d6:c34965ff",
     "nav.credits_balance": "c0e411d1:aa239fed",
     "nav.credits_refresh": "932e2e52:e781524a",
-    "search.on_demand_note": "08373d59:45fce5e2"
+    "search.on_demand_note": "08373d59:45fce5e2",
+    "common.christmas_greeting": "76702400:05885ae8",
+    "common.new_year_greeting": "631a78f4:5446586b"
   },
   "sk": {
     "nav.transcribe": "5a635355:2aca54f9",
@@ -20214,7 +20288,9 @@
     "nav.credits": "bfac50d6:5f4b1810",
     "nav.credits_balance": "c0e411d1:10cf432c",
     "nav.credits_refresh": "932e2e52:e2e434fe",
-    "search.on_demand_note": "08373d59:49f533f6"
+    "search.on_demand_note": "08373d59:49f533f6",
+    "common.christmas_greeting": "76702400:b16535d6",
+    "common.new_year_greeting": "631a78f4:b4d5f2e7"
   },
   "sl": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -20746,7 +20822,9 @@
     "nav.credits": "bfac50d6:9f9a3d72",
     "nav.credits_balance": "c0e411d1:943f5934",
     "nav.credits_refresh": "932e2e52:6ef9f24b",
-    "search.on_demand_note": "08373d59:4a0f951b"
+    "search.on_demand_note": "08373d59:4a0f951b",
+    "common.christmas_greeting": "76702400:50254e01",
+    "common.new_year_greeting": "631a78f4:2a6a3f64"
   },
   "sq": {
     "nav.transcribe": "5a635355:d9d47a64",
@@ -21278,7 +21356,9 @@
     "nav.credits": "bfac50d6:e9a8c9e0",
     "nav.credits_balance": "c0e411d1:84b9b875",
     "nav.credits_refresh": "932e2e52:a87f3c0e",
-    "search.on_demand_note": "08373d59:f8c76d47"
+    "search.on_demand_note": "08373d59:f8c76d47",
+    "common.christmas_greeting": "76702400:6ff0b099",
+    "common.new_year_greeting": "631a78f4:439d039c"
   },
   "sr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -21810,7 +21890,9 @@
     "nav.credits": "bfac50d6:9f9a3d72",
     "nav.credits_balance": "c0e411d1:ab9ae156",
     "nav.credits_refresh": "932e2e52:7dc3aa5c",
-    "search.on_demand_note": "08373d59:15c6c5b7"
+    "search.on_demand_note": "08373d59:15c6c5b7",
+    "common.christmas_greeting": "76702400:6e181839",
+    "common.new_year_greeting": "631a78f4:ef83da36"
   },
   "sv": {
     "nav.transcribe": "5a635355:4d1376a8",
@@ -22342,7 +22424,9 @@
     "nav.credits": "bfac50d6:a9be1900",
     "nav.credits_balance": "c0e411d1:e555b239",
     "nav.credits_refresh": "932e2e52:9c75d23d",
-    "search.on_demand_note": "08373d59:90086b80"
+    "search.on_demand_note": "08373d59:90086b80",
+    "common.christmas_greeting": "76702400:9f761d41",
+    "common.new_year_greeting": "631a78f4:eaef12ad"
   },
   "th": {
     "nav.transcribe": "5a635355:af3162a8",
@@ -22874,7 +22958,9 @@
     "nav.credits": "bfac50d6:28e73b9b",
     "nav.credits_balance": "c0e411d1:9f54ca9e",
     "nav.credits_refresh": "932e2e52:427306f4",
-    "search.on_demand_note": "08373d59:dd08a875"
+    "search.on_demand_note": "08373d59:dd08a875",
+    "common.christmas_greeting": "76702400:68e794f7",
+    "common.new_year_greeting": "631a78f4:b94207ad"
   },
   "tl": {
     "nav.transcribe": "5a635355:ad768aa2",
@@ -23406,7 +23492,9 @@
     "nav.credits": "bfac50d6:8a45d339",
     "nav.credits_balance": "c0e411d1:1b10df35",
     "nav.credits_refresh": "932e2e52:55ec34d9",
-    "search.on_demand_note": "08373d59:142ca98a"
+    "search.on_demand_note": "08373d59:142ca98a",
+    "common.christmas_greeting": "76702400:5d2d05b2",
+    "common.new_year_greeting": "631a78f4:d3e2c5c7"
   },
   "tr": {
     "nav.transcribe": "5a635355:641d4475",
@@ -23938,7 +24026,9 @@
     "nav.credits": "bfac50d6:2200539f",
     "nav.credits_balance": "c0e411d1:3e8555d1",
     "nav.credits_refresh": "932e2e52:9aa63764",
-    "search.on_demand_note": "08373d59:41713cb6"
+    "search.on_demand_note": "08373d59:41713cb6",
+    "common.christmas_greeting": "76702400:ff03b636",
+    "common.new_year_greeting": "631a78f4:19d23398"
   },
   "uk": {
     "nav.transcribe": "5a635355:fe0bb86a",
@@ -24470,7 +24560,9 @@
     "nav.credits": "bfac50d6:a46813b6",
     "nav.credits_balance": "c0e411d1:a08f686e",
     "nav.credits_refresh": "932e2e52:c692a120",
-    "search.on_demand_note": "08373d59:a1311ae1"
+    "search.on_demand_note": "08373d59:a1311ae1",
+    "common.christmas_greeting": "76702400:3ad18aa5",
+    "common.new_year_greeting": "631a78f4:3b047975"
   },
   "ur": {
     "nav.transcribe": "5a635355:c2cc23eb",
@@ -25002,7 +25094,9 @@
     "nav.credits": "bfac50d6:45758ac9",
     "nav.credits_balance": "c0e411d1:e413d3a1",
     "nav.credits_refresh": "932e2e52:7ba99be9",
-    "search.on_demand_note": "08373d59:41947331"
+    "search.on_demand_note": "08373d59:41947331",
+    "common.christmas_greeting": "76702400:f973bbbd",
+    "common.new_year_greeting": "631a78f4:5ab6c84e"
   },
   "uz": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -25534,7 +25628,9 @@
     "nav.credits": "bfac50d6:b6c17ed6",
     "nav.credits_balance": "c0e411d1:7f94cab0",
     "nav.credits_refresh": "932e2e52:e8537d91",
-    "search.on_demand_note": "08373d59:be40ccec"
+    "search.on_demand_note": "08373d59:be40ccec",
+    "common.christmas_greeting": "76702400:88ef160f",
+    "common.new_year_greeting": "631a78f4:e4fd0150"
   },
   "vi": {
     "nav.transcribe": "5a635355:fae02892",
@@ -26066,7 +26162,9 @@
     "nav.credits": "bfac50d6:0e0c3c81",
     "nav.credits_balance": "c0e411d1:4ff59f61",
     "nav.credits_refresh": "932e2e52:68fcf721",
-    "search.on_demand_note": "08373d59:7ce9ff42"
+    "search.on_demand_note": "08373d59:7ce9ff42",
+    "common.christmas_greeting": "76702400:099f218b",
+    "common.new_year_greeting": "631a78f4:40f5cdc9"
   },
   "zh-cn": {
     "nav.transcribe": "5a635355:bb7cf68e",
@@ -26598,7 +26696,9 @@
     "nav.credits": "bfac50d6:f0c3dbfa",
     "nav.credits_balance": "c0e411d1:e198526b",
     "nav.credits_refresh": "932e2e52:50ec677d",
-    "search.on_demand_note": "08373d59:19a336ef"
+    "search.on_demand_note": "08373d59:19a336ef",
+    "common.christmas_greeting": "76702400:ce17029f",
+    "common.new_year_greeting": "631a78f4:28fcbb2f"
   },
   "zh-tw": {
     "nav.transcribe": "5a635355:ff7799bf",
@@ -27130,6 +27230,8 @@
     "nav.credits": "bfac50d6:48c2f37f",
     "nav.credits_balance": "c0e411d1:ba2ea29d",
     "nav.credits_refresh": "932e2e52:bdd5247a",
-    "search.on_demand_note": "08373d59:17b25528"
+    "search.on_demand_note": "08373d59:17b25528",
+    "common.christmas_greeting": "76702400:17c25436",
+    "common.new_year_greeting": "631a78f4:56b6e950"
   }
 }

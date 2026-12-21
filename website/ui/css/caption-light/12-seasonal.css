@@ -1,0 +1,139 @@
+/* Seasonal ornaments — config-driven, rendered only by public/js/seasonal.js
+   when an event is active and fits its slot rules (docs/SEASONAL.md).
+   Without JS or without an active event none of these elements exist. */
+
+.seasonal-nav {
+	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.seasonal-nav-icon {
+	width: 2.75rem;
+	height: 2.75rem;
+	background: center / contain no-repeat;
+}
+
+.seasonal-nav-text {
+	font-size: 0.9rem;
+	font-weight: 600;
+	color: var(--accent);
+	white-space: nowrap;
+}
+
+#seasonal-bg {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+}
+
+#seasonal-bg.seasonal-fit-contain { background: center / contain no-repeat; }
+#seasonal-bg.seasonal-fit-cover { background: center / cover no-repeat; }
+#seasonal-bg.seasonal-fit-repeat { background: top left / 18rem auto repeat; }
+
+#seasonal-bg.seasonal-snowfall {
+	overflow: hidden;
+}
+
+.seasonal-flake {
+	position: absolute;
+	top: 0;
+	width: var(--s, 18px);
+	height: var(--s, 18px);
+	animation: seasonal-fall var(--d, 11s) linear var(--delay, 0s) infinite;
+	will-change: transform;
+}
+
+/* wind: sprites inside a gust group share duration+delay, so they change
+   direction together; per-flake --wind-a scales how much the gust moves them */
+.seasonal-flake-inner {
+	width: 100%;
+	height: 100%;
+	background: center / contain no-repeat;
+	opacity: var(--o, 0.55);
+	transform: translateX(calc(var(--wind-a, 2vw) * -1));
+	animation: seasonal-wind var(--wd, 9s) ease-in-out var(--wdelay, 0s) infinite alternate;
+	will-change: transform;
+}
+
+.seasonal-flake-inner.seasonal-wind-b {
+	--wd: 7.3s;
+	--wdelay: -2.1s;
+}
+
+/* falls the full viewport height; horizontal drift comes from the wind layer */
+@keyframes seasonal-fall {
+	0% { transform: translateY(-8vh); }
+	100% { transform: translateY(110vh); }
+}
+
+@keyframes seasonal-wind {
+	from { transform: translateX(calc(var(--wind-a, 2vw) * -1)); }
+	to { transform: translateX(var(--wind-a, 2vw)); }
+}
+
+html.seasonal-corner .service-card {
+	position: relative;
+}
+
+html.seasonal-corner .service-card::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 4.5rem;
+	height: 4.5rem;
+	background: var(--seasonal-corner-img) top right / contain no-repeat;
+	pointer-events: none;
+	border-top-right-radius: var(--radius);
+}
+
+.seasonal-float { animation: seasonal-float 3s ease-in-out infinite; }
+.seasonal-twinkle { animation: seasonal-twinkle 2.4s ease-in-out infinite; }
+#seasonal-bg.seasonal-drift { animation: seasonal-drift 9s linear infinite; }
+
+/* pulsing warm glow hugging the artwork's silhouette */
+.seasonal-glow {
+	filter: drop-shadow(0 0 4px rgba(255, 196, 60, 0.55));
+	animation: seasonal-glow 2.6s ease-in-out infinite;
+}
+
+@keyframes seasonal-glow {
+	0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 196, 60, 0.35)); }
+	50% { filter: drop-shadow(0 0 9px rgba(255, 196, 60, 0.9)); }
+}
+
+@keyframes seasonal-float {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(-12%); }
+}
+
+@keyframes seasonal-twinkle {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.55; }
+}
+
+@keyframes seasonal-drift {
+	from { background-position: 0 0; }
+	to { background-position: -18rem 0; }
+}
+
+html.seasonal-paused .seasonal-nav-icon,
+html.seasonal-paused #seasonal-bg,
+html.seasonal-paused .seasonal-flake,
+html.seasonal-paused .seasonal-flake-inner,
+html.seasonal-paused .service-card::after {
+	animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.seasonal-nav-icon,
+	#seasonal-bg,
+	.seasonal-flake,
+	.seasonal-flake-inner,
+	html.seasonal-corner .service-card::after {
+		animation: none !important;
+	}
+}
