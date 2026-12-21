@@ -567,21 +567,26 @@
 		const list = box.querySelector('.popular-list');
 		const modal = el('popular-modal');
 		const moreBtn = el('popular-more');
-		const CACHE_KEY = 'ai_popular_terms_v2';
+		const CACHE_KEY = 'ai_popular_terms_v4';
 		const CACHE_TTL = 3600000;
 		let terms = [];
+		let recent = [];
 		let lastFocus = null;
 		let cached = null;
 		try {
 			const raw = sessionStorage.getItem(CACHE_KEY);
 			if (raw) {
 				const saved = JSON.parse(raw);
-				if (Array.isArray(saved.terms) && saved.terms.length && Date.now() - saved.ts < CACHE_TTL) cached = saved.terms;
+				if (Array.isArray(saved.terms) && saved.terms.length && Date.now() - saved.ts < CACHE_TTL) {
+					cached = saved.terms;
+					if (Array.isArray(saved.recent)) recent = saved.recent;
+				}
 			}
 		} catch (e) {}
 		const norm = (entry) => (typeof entry === 'string' ? { term: entry, count: 0 } : entry);
 		const render = () => {
-			terms.slice(0, 10).forEach((entry) => {
+			const top = recent.length ? recent : terms.slice(0, 10);
+			top.forEach((entry) => {
 				const li = document.createElement('li');
 				const link = document.createElement('a');
 				link.href = localePrefix() + '/search?q=' + encodeURIComponent(entry.term);
@@ -677,11 +682,14 @@
 				return;
 			}
 			terms = data.terms.map(norm).filter((entry) => entry && typeof entry.term === 'string' && entry.term);
+			recent = Array.isArray(data.recent)
+				? data.recent.map(norm).filter((entry) => entry && typeof entry.term === 'string' && entry.term)
+				: [];
 			if (!terms.length) {
 				box.dataset.state = 'error';
 				return;
 			}
-			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: terms })); } catch (e) {}
+			try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), terms: terms, recent: recent })); } catch (e) {}
 			render();
 		}).catch(() => { box.dataset.state = 'error'; });
 	}
