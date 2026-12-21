@@ -56,10 +56,17 @@
 		return start <= end ? (md >= start && md <= end) : (md >= start || md <= end);
 	}
 
+	// explicit windows keyed by Gregorian year; a year may hold a single
+	// [start, end] range OR a list of ranges (e.g. 2030's double Ramadan)
 	function inExplicitRange(md, rec) {
 		var occ = rec && rec.occurrences;
-		var range = occ && occ[String(new Date().getFullYear())];
-		return !!(range && inFixedRange(md, range[0], range[1]));
+		var ranges = occ && occ[String(new Date().getFullYear())];
+		if (!ranges) return false;
+		if (ranges.length === 2 && typeof ranges[0] === 'string') ranges = [ranges];
+		for (var i = 0; i < ranges.length; i++) {
+			if (inFixedRange(md, ranges[i][0], ranges[i][1])) return true;
+		}
+		return false;
 	}
 
 	function inRegion(cc, cfg, ev) {
@@ -71,7 +78,15 @@
 		return false;
 	}
 
+	// chosen site language (lang-nav data-current), e.g. 'he' — lets an event
+	// target readers of a locale anywhere, independent of their country
+	function siteLocale() {
+		var nav = document.getElementById('lang-nav');
+		return nav && nav.dataset && nav.dataset.current ? nav.dataset.current : '';
+	}
+
 	function activeEvents(cfg, cc) {
+		var sl = siteLocale();
 		var md = monthDay();
 		return (cfg.events || []).filter(function (ev) {
 			if (ev.enabled === false) return false;
@@ -83,7 +98,9 @@
 			} else {
 				return false;
 			}
-			return inRegion(cc, cfg, ev);
+			var countryHit = inRegion(cc, cfg, ev);
+			var localeHit = Array.isArray(ev.locales) && ev.locales.indexOf(sl) !== -1;
+			return countryHit || localeHit;
 		});
 	}
 

@@ -257,8 +257,11 @@
 	});
 
 	function liveLocalePath() {
+		// strip the CURRENT locale prefix from the URL whenever it is actually
+		// present — including the default locale, which DOES exist as an
+		// explicit prefix (/en, /en/faq). Without this, switching from any
+		// /en… page built '/hi/en' → 404 (incident 2026-12-22).
 		var path = location.pathname;
-		if (current === defaultLocale) return path;
 		var prefix = '/' + current;
 		if (path === prefix || path.indexOf(prefix + '/') === 0) {
 			return path.slice(prefix.length) || '/';
