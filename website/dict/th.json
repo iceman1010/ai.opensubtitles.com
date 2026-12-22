@@ -24,6 +24,8 @@
   "common.hanukkah_greeting": "สุขสันต์วันฮานุกกาห์!",
   "common.ramadan_greeting": "รอมฎอนมุบารัก!",
   "common.diwali_greeting": "สุขสันต์วันดิวาลี!",
+  "common.thanksgiving_greeting": "สุขสันต์วันขอบคุณพระเจ้า!",
+  "common.july4_greeting": "สุขสันต์วันที่ 4 กรกฎาคม!",
   "common.eid_greeting": "อีดมุบารัก!",
   "common.new_year_greeting": "สวัสดีปีใหม่!",
   "common.easter_greeting": "สุขสันต์วันอีสเตอร์!",

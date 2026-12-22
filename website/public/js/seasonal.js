@@ -85,6 +85,36 @@
 		return nav && nav.dataset && nav.dataset.current ? nav.dataset.current : '';
 	}
 
+	var MONTHS = { january: 0, february: 1, march: 2, april: 3, may: 4, june: 5, july: 6, august: 7, september: 8, october: 9, november: 10, december: 11 };
+	var WEEKDAYS = { sunday: 0, monday: 1, tuesday: 2, wednesday: 3, thursday: 4, friday: 5, saturday: 6 };
+
+	// 'nth-weekday': e.g. "4th Thursday of November" (Thanksgiving), computed —
+	// no per-year tables. week: -1 = last occurrence. window: days active from
+	// the computed day (inclusive).
+	function inNthWeekdayWindow(rec, md) {
+		var m = MONTHS[rec.month];
+		var wd = WEEKDAYS[rec.weekday];
+		if (m === undefined || wd === undefined || !rec.week) return false;
+		var y = new Date().getFullYear();
+		var daysInMonth = new Date(y, m + 1, 0).getDate();
+		var day = 1 + ((wd - new Date(y, m, 1).getDay()) + 7) % 7;
+		if (rec.week === -1) {
+			day = daysInMonth - ((new Date(y, m, daysInMonth).getDay() - wd + 7) % 7);
+		} else {
+			day += (rec.week - 1) * 7;
+			if (day > daysInMonth) return false; // no nth occurrence this year
+		}
+		var win = rec.window || 1;
+		for (var d = 0; d < win; d++) {
+			var dd = day + d;
+			if (dd > daysInMonth) break;
+			var mmpart = (m + 1 < 10 ? '0' : '') + (m + 1);
+			var ddpart = (dd < 10 ? '0' : '') + dd;
+			if (md === mmpart + '-' + ddpart) return true;
+		}
+		return false;
+	}
+
 	function activeEvents(cfg, cc) {
 		var sl = siteLocale();
 		var md = monthDay();
@@ -95,6 +125,8 @@
 				if (!inFixedRange(md, rec.start, rec.end)) return false;
 			} else if (rec.type === 'explicit') {
 				if (!inExplicitRange(md, rec)) return false;
+			} else if (rec.type === 'nth-weekday') {
+				if (!inNthWeekdayWindow(rec, md)) return false;
 			} else {
 				return false;
 			}

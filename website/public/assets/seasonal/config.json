@@ -1,51 +1,462 @@
 {
-  "version": 11,
+  "version": 15,
   "enabled": true,
   "regions": {
-    "christmas-wide": ["AD", "AR", "AT", "AU", "BE", "BA", "BR", "CA", "CL", "CO", "CR", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LT", "LU", "MT", "MX", "NL", "NZ", "NO", "PA", "PE", "PL", "PT", "RO", "SK", "SI", "ZA", "ES", "SE", "CH", "GB", "US", "UY", "VE"],
-    "easter-western": ["AD", "AR", "AT", "AU", "BE", "BA", "BR", "CA", "CL", "CO", "CR", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LT", "LU", "MT", "MX", "NL", "NZ", "NO", "PA", "PE", "PL", "PT", "RO", "SK", "SI", "ZA", "ES", "SE", "CH", "GB", "US", "UY", "VE"],
-    "orthodox": ["RU", "BY", "RS", "ME", "MK", "GE", "AM"],
-    "halloween-wide": ["US", "CA", "GB", "IE", "DE", "AT", "CH", "FR", "NL", "BE", "ES", "PT", "IT", "PL", "CZ", "SK", "HU", "RO", "HR", "SI", "EE", "LV", "LT", "SE", "NO", "DK", "FI", "IS", "MX", "BR", "AR", "CL", "CO", "AU", "NZ", "JP"],
-    "lny": ["CN", "TW", "HK", "MO", "SG", "MY", "VN", "KR"],
-    "hanukkah": ["IL"],
-    "muslim-majority": ["SA", "AE", "QA", "KW", "BH", "OM", "YE", "IQ", "IR", "PK", "AF", "ID", "MY", "BN", "EG", "JO", "PS", "LB", "DZ", "MA", "TN", "LY", "TD", "SD", "NE", "SO", "DJ", "KM", "SN", "GM", "SL", "ML", "GN", "BF", "MR", "AZ", "XK", "AL", "BA", "TR", "UZ", "KG", "KZ"],
-    "diwali": ["IN", "NP", "LK", "FJ", "SG", "MY", "MU"]
+    "christmas-wide": [
+      "AD",
+      "AE",
+      "AL",
+      "AR",
+      "AT",
+      "AU",
+      "BA",
+      "BB",
+      "BD",
+      "BE",
+      "BF",
+      "BJ",
+      "BO",
+      "BR",
+      "BS",
+      "BW",
+      "BY",
+      "CA",
+      "CD",
+      "CG",
+      "CH",
+      "CI",
+      "CL",
+      "CM",
+      "CN",
+      "CO",
+      "CR",
+      "CW",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "DO",
+      "EC",
+      "EE",
+      "ES",
+      "FI",
+      "FJ",
+      "FR",
+      "GB",
+      "GH",
+      "GM",
+      "GQ",
+      "GR",
+      "GT",
+      "GY",
+      "HK",
+      "HN",
+      "HR",
+      "HU",
+      "ID",
+      "IE",
+      "IN",
+      "IQ",
+      "IS",
+      "IT",
+      "JM",
+      "JO",
+      "JP",
+      "KE",
+      "KR",
+      "LB",
+      "LK",
+      "LR",
+      "LS",
+      "LT",
+      "LU",
+      "LV",
+      "MD",
+      "MG",
+      "ML",
+      "MM",
+      "MO",
+      "MT",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NE",
+      "NG",
+      "NI",
+      "NL",
+      "NO",
+      "NP",
+      "NZ",
+      "PA",
+      "PE",
+      "PG",
+      "PK",
+      "PL",
+      "PR",
+      "PS",
+      "PT",
+      "PY",
+      "RO",
+      "RW",
+      "SC",
+      "SD",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "SL",
+      "SN",
+      "SR",
+      "SV",
+      "SY",
+      "SZ",
+      "TG",
+      "TH",
+      "TT",
+      "TW",
+      "TZ",
+      "UA",
+      "UG",
+      "US",
+      "UY",
+      "VE",
+      "VN",
+      "XK",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "easter-western": [
+      "AD",
+      "AE",
+      "AL",
+      "AR",
+      "AT",
+      "AU",
+      "BA",
+      "BB",
+      "BD",
+      "BE",
+      "BF",
+      "BJ",
+      "BO",
+      "BR",
+      "BS",
+      "BW",
+      "BY",
+      "CA",
+      "CD",
+      "CG",
+      "CH",
+      "CI",
+      "CL",
+      "CM",
+      "CO",
+      "CR",
+      "CW",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "DO",
+      "EC",
+      "EE",
+      "ES",
+      "FI",
+      "FJ",
+      "FR",
+      "GB",
+      "GH",
+      "GM",
+      "GQ",
+      "GR",
+      "GT",
+      "GY",
+      "HN",
+      "HR",
+      "HU",
+      "ID",
+      "IE",
+      "IN",
+      "IQ",
+      "IS",
+      "IT",
+      "JM",
+      "JO",
+      "KE",
+      "KR",
+      "LB",
+      "LK",
+      "LR",
+      "LS",
+      "LT",
+      "LU",
+      "LV",
+      "MD",
+      "MG",
+      "ML",
+      "MM",
+      "MT",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NE",
+      "NG",
+      "NI",
+      "NL",
+      "NO",
+      "NP",
+      "NZ",
+      "PA",
+      "PE",
+      "PG",
+      "PK",
+      "PL",
+      "PR",
+      "PS",
+      "PT",
+      "PY",
+      "RO",
+      "RW",
+      "SC",
+      "SD",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "SL",
+      "SN",
+      "SR",
+      "SV",
+      "SY",
+      "SZ",
+      "TG",
+      "TT",
+      "TZ",
+      "UA",
+      "UG",
+      "US",
+      "UY",
+      "VE",
+      "XK",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "orthodox": [
+      "AM",
+      "BA",
+      "BY",
+      "EG",
+      "ET",
+      "GE",
+      "KG",
+      "KZ",
+      "MD",
+      "ME",
+      "MK",
+      "RS",
+      "RU",
+      "UA",
+      "XK"
+    ],
+    "halloween-wide": [
+      "US",
+      "CA",
+      "GB",
+      "IE",
+      "DE",
+      "AT",
+      "CH",
+      "FR",
+      "NL",
+      "BE",
+      "ES",
+      "PT",
+      "IT",
+      "PL",
+      "CZ",
+      "SK",
+      "HU",
+      "RO",
+      "HR",
+      "SI",
+      "EE",
+      "LV",
+      "LT",
+      "SE",
+      "NO",
+      "DK",
+      "FI",
+      "IS",
+      "MX",
+      "BR",
+      "AR",
+      "CL",
+      "CO",
+      "AU",
+      "NZ",
+      "JP"
+    ],
+    "lny": [
+      "CN",
+      "TW",
+      "HK",
+      "MO",
+      "SG",
+      "MY",
+      "VN",
+      "KR"
+    ],
+    "hanukkah": [
+      "IL"
+    ],
+    "muslim-majority": [
+      "SA",
+      "AE",
+      "QA",
+      "KW",
+      "BH",
+      "OM",
+      "YE",
+      "IQ",
+      "IR",
+      "PK",
+      "AF",
+      "ID",
+      "MY",
+      "BN",
+      "EG",
+      "JO",
+      "PS",
+      "LB",
+      "DZ",
+      "MA",
+      "TN",
+      "LY",
+      "TD",
+      "SD",
+      "NE",
+      "SO",
+      "DJ",
+      "KM",
+      "SN",
+      "GM",
+      "SL",
+      "ML",
+      "GN",
+      "BF",
+      "MR",
+      "AZ",
+      "XK",
+      "AL",
+      "BA",
+      "TR",
+      "UZ",
+      "KG",
+      "KZ"
+    ],
+    "diwali": [
+      "IN",
+      "NP",
+      "LK",
+      "FJ",
+      "SG",
+      "MY",
+      "MU"
+    ],
+    "us": [
+      "US"
+    ],
+    "canada": [
+      "CA"
+    ]
   },
   "slots": {
-    "nav-ornament": { "min-viewport": 0 },
-    "background": { "min-viewport": 0, "static-under": 700, "save-data": "skip" },
-    "card-corner": { "min-viewport": 0 }
+    "nav-ornament": {
+      "min-viewport": 0
+    },
+    "background": {
+      "min-viewport": 0,
+      "static-under": 700,
+      "save-data": "skip"
+    },
+    "card-corner": {
+      "min-viewport": 0
+    }
   },
   "events": [
     {
       "id": "christmas",
       "enabled": true,
       "priority": 10,
-      "recurrence": { "type": "fixed", "start": "12-13", "end": "12-26" },
-      "regions": ["christmas-wide"],
+      "recurrence": {
+        "type": "fixed",
+        "start": "12-13",
+        "end": "12-26"
+      },
+      "regions": [
+        "christmas-wide"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "christmas/nav", "motion": "glow", "greeting": "christmas_greeting" },
-        "background": { "asset": "christmas/flake", "effect": "snowfall", "count": 20 }
+        "nav-ornament": {
+          "asset": "christmas/nav",
+          "motion": "glow",
+          "greeting": "christmas_greeting"
+        },
+        "background": {
+          "asset": "christmas/flake",
+          "effect": "snowfall",
+          "count": 20
+        }
       }
     },
     {
       "id": "new-year",
       "enabled": true,
       "priority": 20,
-      "recurrence": { "type": "fixed", "start": "12-29", "end": "01-02" },
+      "recurrence": {
+        "type": "fixed",
+        "start": "12-29",
+        "end": "01-02"
+      },
       "slots": {
-        "nav-ornament": { "asset": "new-year/nav", "motion": "float", "greeting": "new_year_greeting" },
-        "background": { "effect": "fireworks", "hue-min": 0, "hue-max": 360, "intensity": 30, "opacity": 0.5 }
+        "nav-ornament": {
+          "asset": "new-year/nav",
+          "motion": "float",
+          "greeting": "new_year_greeting"
+        },
+        "background": {
+          "effect": "fireworks",
+          "hue-min": 0,
+          "hue-max": 360,
+          "intensity": 30,
+          "opacity": 0.5
+        }
       }
     },
     {
       "id": "orthodox-christmas",
       "enabled": true,
       "priority": 33,
-      "recurrence": { "type": "fixed", "start": "01-06", "end": "01-08" },
-      "regions": ["orthodox"],
+      "recurrence": {
+        "type": "fixed",
+        "start": "01-06",
+        "end": "01-08"
+      },
+      "regions": [
+        "orthodox"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "christmas/nav", "motion": "glow", "greeting": "christmas_greeting" }
+        "nav-ornament": {
+          "asset": "christmas/nav",
+          "motion": "glow",
+          "greeting": "christmas_greeting"
+        }
       }
     },
     {
@@ -55,16 +466,37 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": ["03-21", "03-29"],
-          "2028": ["04-09", "04-17"],
-          "2029": ["03-25", "04-02"],
-          "2030": ["04-14", "04-22"],
-          "2031": ["04-06", "04-14"]
+          "2027": [
+            "03-21",
+            "03-29"
+          ],
+          "2028": [
+            "04-09",
+            "04-17"
+          ],
+          "2029": [
+            "03-25",
+            "04-02"
+          ],
+          "2030": [
+            "04-14",
+            "04-22"
+          ],
+          "2031": [
+            "04-06",
+            "04-14"
+          ]
         }
       },
-      "regions": ["easter-western"],
+      "regions": [
+        "easter-western"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "easter/egg", "motion": "float", "greeting": "easter_greeting" }
+        "nav-ornament": {
+          "asset": "easter/egg",
+          "motion": "float",
+          "greeting": "easter_greeting"
+        }
       }
     },
     {
@@ -74,26 +506,57 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": ["04-25", "05-03"],
-          "2028": ["04-09", "04-17"],
-          "2029": ["04-01", "04-09"],
-          "2030": ["04-21", "04-29"],
-          "2031": ["04-27", "05-06"]
+          "2027": [
+            "04-25",
+            "05-03"
+          ],
+          "2028": [
+            "04-09",
+            "04-17"
+          ],
+          "2029": [
+            "04-01",
+            "04-09"
+          ],
+          "2030": [
+            "04-21",
+            "04-29"
+          ],
+          "2031": [
+            "04-27",
+            "05-06"
+          ]
         }
       },
-      "regions": ["orthodox"],
+      "regions": [
+        "orthodox"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "easter/egg", "motion": "float", "greeting": "easter_greeting" }
+        "nav-ornament": {
+          "asset": "easter/egg",
+          "motion": "float",
+          "greeting": "easter_greeting"
+        }
       }
     },
     {
       "id": "halloween",
       "enabled": true,
       "priority": 32,
-      "recurrence": { "type": "fixed", "start": "10-24", "end": "10-31" },
-      "regions": ["halloween-wide"],
+      "recurrence": {
+        "type": "fixed",
+        "start": "10-24",
+        "end": "10-31"
+      },
+      "regions": [
+        "halloween-wide"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "halloween/pumpkin", "motion": "float", "greeting": "halloween_greeting" }
+        "nav-ornament": {
+          "asset": "halloween/pumpkin",
+          "motion": "float",
+          "greeting": "halloween_greeting"
+        }
       }
     },
     {
@@ -103,15 +566,33 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": ["02-03", "02-13"],
-          "2028": ["01-23", "02-02"],
-          "2029": ["02-10", "02-20"],
-          "2030": ["01-31", "02-10"]
+          "2027": [
+            "02-03",
+            "02-13"
+          ],
+          "2028": [
+            "01-23",
+            "02-02"
+          ],
+          "2029": [
+            "02-10",
+            "02-20"
+          ],
+          "2030": [
+            "01-31",
+            "02-10"
+          ]
         }
       },
-      "regions": ["lny"],
+      "regions": [
+        "lny"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "lny/lantern", "motion": "float", "greeting": "lunar_new_year_greeting" }
+        "nav-ornament": {
+          "asset": "lny/lantern",
+          "motion": "float",
+          "greeting": "lunar_new_year_greeting"
+        }
       }
     },
     {
@@ -121,17 +602,40 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": ["12-24", "01-01"],
-          "2028": ["12-12", "12-20"],
-          "2029": ["12-01", "12-09"],
-          "2030": ["12-20", "12-28"],
-          "2031": ["12-09", "12-17"]
+          "2027": [
+            "12-24",
+            "01-01"
+          ],
+          "2028": [
+            "12-12",
+            "12-20"
+          ],
+          "2029": [
+            "12-01",
+            "12-09"
+          ],
+          "2030": [
+            "12-20",
+            "12-28"
+          ],
+          "2031": [
+            "12-09",
+            "12-17"
+          ]
         }
       },
-      "regions": ["hanukkah"],
-      "locales": ["he"],
+      "regions": [
+        "hanukkah"
+      ],
+      "locales": [
+        "he"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "hanukkah/menorah", "motion": "glow", "greeting": "hanukkah_greeting" }
+        "nav-ornament": {
+          "asset": "hanukkah/menorah",
+          "motion": "glow",
+          "greeting": "hanukkah_greeting"
+        }
       }
     },
     {
@@ -141,16 +645,51 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": [["02-08", "03-08"]],
-          "2028": [["01-28", "02-25"]],
-          "2029": [["01-16", "02-13"]],
-          "2030": [["01-05", "02-03"], ["12-26", "12-31"]],
-          "2031": [["01-01", "01-23"]]
+          "2027": [
+            [
+              "02-08",
+              "03-08"
+            ]
+          ],
+          "2028": [
+            [
+              "01-28",
+              "02-25"
+            ]
+          ],
+          "2029": [
+            [
+              "01-16",
+              "02-13"
+            ]
+          ],
+          "2030": [
+            [
+              "01-05",
+              "02-03"
+            ],
+            [
+              "12-26",
+              "12-31"
+            ]
+          ],
+          "2031": [
+            [
+              "01-01",
+              "01-23"
+            ]
+          ]
         }
       },
-      "regions": ["muslim-majority"],
+      "regions": [
+        "muslim-majority"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "ramadan/calendar", "motion": "glow", "greeting": "ramadan_greeting" }
+        "nav-ornament": {
+          "asset": "ramadan/calendar",
+          "motion": "glow",
+          "greeting": "ramadan_greeting"
+        }
       }
     },
     {
@@ -160,16 +699,47 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": [["03-09", "03-11"]],
-          "2028": [["02-26", "02-28"]],
-          "2029": [["02-14", "02-16"]],
-          "2030": [["02-04", "02-06"]],
-          "2031": [["01-24", "01-26"]]
+          "2027": [
+            [
+              "03-09",
+              "03-11"
+            ]
+          ],
+          "2028": [
+            [
+              "02-26",
+              "02-28"
+            ]
+          ],
+          "2029": [
+            [
+              "02-14",
+              "02-16"
+            ]
+          ],
+          "2030": [
+            [
+              "02-04",
+              "02-06"
+            ]
+          ],
+          "2031": [
+            [
+              "01-24",
+              "01-26"
+            ]
+          ]
         }
       },
-      "regions": ["muslim-majority"],
+      "regions": [
+        "muslim-majority"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "eid/crescent", "motion": "glow", "greeting": "eid_greeting" }
+        "nav-ornament": {
+          "asset": "eid/crescent",
+          "motion": "glow",
+          "greeting": "eid_greeting"
+        }
       }
     },
     {
@@ -179,16 +749,111 @@
       "recurrence": {
         "type": "explicit",
         "occurrences": {
-          "2027": [["10-27", "10-31"]],
-          "2028": [["10-15", "10-19"]],
-          "2029": [["11-03", "11-07"]],
-          "2030": [["10-24", "10-28"]],
-          "2031": [["11-12", "11-16"]]
+          "2027": [
+            [
+              "10-27",
+              "10-31"
+            ]
+          ],
+          "2028": [
+            [
+              "10-15",
+              "10-19"
+            ]
+          ],
+          "2029": [
+            [
+              "11-03",
+              "11-07"
+            ]
+          ],
+          "2030": [
+            [
+              "10-24",
+              "10-28"
+            ]
+          ],
+          "2031": [
+            [
+              "11-12",
+              "11-16"
+            ]
+          ]
         }
       },
-      "regions": ["diwali"],
+      "regions": [
+        "diwali"
+      ],
       "slots": {
-        "nav-ornament": { "asset": "diwali/diya", "motion": "glow", "greeting": "diwali_greeting" }
+        "nav-ornament": {
+          "asset": "diwali/diya",
+          "motion": "glow",
+          "greeting": "diwali_greeting"
+        }
+      }
+    },
+    {
+      "id": "july4-us",
+      "enabled": true,
+      "priority": 43,
+      "recurrence": {
+        "type": "fixed",
+        "start": "07-04",
+        "end": "07-04"
+      },
+      "regions": [
+        "us"
+      ],
+      "slots": {
+        "nav-ornament": {
+          "asset": "usa/flag",
+          "motion": "float",
+          "greeting": "july4_greeting"
+        }
+      }
+    },
+    {
+      "id": "thanksgiving-us",
+      "enabled": true,
+      "priority": 44,
+      "recurrence": {
+        "type": "nth-weekday",
+        "month": "november",
+        "week": 4,
+        "weekday": "thursday",
+        "window": 4
+      },
+      "regions": [
+        "us"
+      ],
+      "slots": {
+        "nav-ornament": {
+          "asset": "thanksgiving/turkey",
+          "motion": "float",
+          "greeting": "thanksgiving_greeting"
+        }
+      }
+    },
+    {
+      "id": "thanksgiving-ca",
+      "enabled": true,
+      "priority": 45,
+      "recurrence": {
+        "type": "nth-weekday",
+        "month": "october",
+        "week": 2,
+        "weekday": "monday",
+        "window": 3
+      },
+      "regions": [
+        "canada"
+      ],
+      "slots": {
+        "nav-ornament": {
+          "asset": "thanksgiving/turkey",
+          "motion": "float",
+          "greeting": "thanksgiving_greeting"
+        }
       }
     }
   ]

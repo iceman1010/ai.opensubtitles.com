@@ -539,7 +539,9 @@
     "common.hanukkah_greeting": "f38c64f2:46f24cc5",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:d75848a7"
+    "common.diwali_greeting": "5b621245:d75848a7",
+    "common.july4_greeting": "6476432c:1a08c0b0",
+    "common.thanksgiving_greeting": "6ed89aba:f473ead6"
   },
   "ar": {
     "nav.transcribe": "5a635355:b1b80605",
@@ -1080,7 +1082,9 @@
     "common.hanukkah_greeting": "f38c64f2:7f219205",
     "common.ramadan_greeting": "88dd161d:04985d03",
     "common.eid_greeting": "af0cfc7f:d9ffbd68",
-    "common.diwali_greeting": "5b621245:f1d8857d"
+    "common.diwali_greeting": "5b621245:f1d8857d",
+    "common.july4_greeting": "6476432c:27a80490",
+    "common.thanksgiving_greeting": "6ed89aba:061c014e"
   },
   "az": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -1621,7 +1625,9 @@
     "common.hanukkah_greeting": "f38c64f2:fe12acf4",
     "common.ramadan_greeting": "88dd161d:f817d7e7",
     "common.eid_greeting": "af0cfc7f:8b8fb18b",
-    "common.diwali_greeting": "5b621245:a649677a"
+    "common.diwali_greeting": "5b621245:a649677a",
+    "common.july4_greeting": "6476432c:b68c822b",
+    "common.thanksgiving_greeting": "6ed89aba:bf4307be"
   },
   "be": {
     "nav.transcribe": "5a635355:5aef2fc7",
@@ -2162,7 +2168,9 @@
     "common.hanukkah_greeting": "f38c64f2:bda229b5",
     "common.ramadan_greeting": "88dd161d:c6fb64ba",
     "common.eid_greeting": "af0cfc7f:22875468",
-    "common.diwali_greeting": "5b621245:61706d03"
+    "common.diwali_greeting": "5b621245:61706d03",
+    "common.july4_greeting": "6476432c:bd1768f9",
+    "common.thanksgiving_greeting": "6ed89aba:ca6d412c"
   },
   "bg": {
     "nav.transcribe": "5a635355:6ba51fb8",
@@ -2703,7 +2711,9 @@
     "common.hanukkah_greeting": "f38c64f2:71323b76",
     "common.ramadan_greeting": "88dd161d:3be32acf",
     "common.eid_greeting": "af0cfc7f:4390cf02",
-    "common.diwali_greeting": "5b621245:119475fa"
+    "common.diwali_greeting": "5b621245:119475fa",
+    "common.july4_greeting": "6476432c:d3ea6796",
+    "common.thanksgiving_greeting": "6ed89aba:ce571cad"
   },
   "bs": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -3244,7 +3254,9 @@
     "common.hanukkah_greeting": "f38c64f2:c6e481b6",
     "common.ramadan_greeting": "88dd161d:88f83307",
     "common.eid_greeting": "af0cfc7f:fd60e08e",
-    "common.diwali_greeting": "5b621245:d52d92c0"
+    "common.diwali_greeting": "5b621245:d52d92c0",
+    "common.july4_greeting": "6476432c:118c5685",
+    "common.thanksgiving_greeting": "6ed89aba:3cb6d455"
   },
   "ca": {
     "nav.transcribe": "5a635355:b80bf14b",
@@ -3785,7 +3797,9 @@
     "common.hanukkah_greeting": "f38c64f2:b99705a0",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:ec835d61"
+    "common.diwali_greeting": "5b621245:ec835d61",
+    "common.july4_greeting": "6476432c:7ca01874",
+    "common.thanksgiving_greeting": "6ed89aba:adc7e650"
   },
   "cs": {
     "nav.transcribe": "5a635355:a01b4fee",
@@ -4326,7 +4340,9 @@
     "common.hanukkah_greeting": "f38c64f2:1d671169",
     "common.ramadan_greeting": "88dd161d:c8aa2fda",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:c68396f5"
+    "common.diwali_greeting": "5b621245:c68396f5",
+    "common.july4_greeting": "6476432c:a416a33d",
+    "common.thanksgiving_greeting": "6ed89aba:19b85b20"
   },
   "da": {
     "nav.transcribe": "5a635355:cacdf1b6",
@@ -4867,7 +4883,9 @@
     "common.hanukkah_greeting": "f38c64f2:6394c56e",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:8d87003b"
+    "common.diwali_greeting": "5b621245:8d87003b",
+    "common.july4_greeting": "6476432c:942df140",
+    "common.thanksgiving_greeting": "6ed89aba:a46347b1"
   },
   "de": {
     "nav.transcribe": "5a635355:961b9778",
@@ -5408,7 +5426,9 @@
     "common.hanukkah_greeting": "f38c64f2:3a01b8f0",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:69e6cabc"
+    "common.diwali_greeting": "5b621245:69e6cabc",
+    "common.july4_greeting": "6476432c:9bc89406",
+    "common.thanksgiving_greeting": "6ed89aba:5d62568c"
   },
   "el": {
     "nav.transcribe": "5a635355:550b05b7",
@@ -5949,7 +5969,9 @@
     "common.hanukkah_greeting": "f38c64f2:dd7749e9",
     "common.ramadan_greeting": "88dd161d:9507bdad",
     "common.eid_greeting": "af0cfc7f:baea01f0",
-    "common.diwali_greeting": "5b621245:ca9f8af4"
+    "common.diwali_greeting": "5b621245:ca9f8af4",
+    "common.july4_greeting": "6476432c:7bacadfd",
+    "common.thanksgiving_greeting": "6ed89aba:f996d4b9"
   },
   "es": {
     "nav.transcribe": "5a635355:f5870407",
@@ -6490,7 +6512,9 @@
     "common.hanukkah_greeting": "f38c64f2:126f2f8c",
     "common.ramadan_greeting": "88dd161d:40839759",
     "common.eid_greeting": "af0cfc7f:46db8ddd",
-    "common.diwali_greeting": "5b621245:dd51222e"
+    "common.diwali_greeting": "5b621245:dd51222e",
+    "common.july4_greeting": "6476432c:2943dd5e",
+    "common.thanksgiving_greeting": "6ed89aba:e5f383f2"
   },
   "et": {
     "nav.transcribe": "5a635355:2eff5b69",
@@ -7031,7 +7055,9 @@
     "common.hanukkah_greeting": "f38c64f2:55bec13d",
     "common.ramadan_greeting": "88dd161d:e208c4b8",
     "common.eid_greeting": "af0cfc7f:3210ae93",
-    "common.diwali_greeting": "5b621245:9f64d77c"
+    "common.diwali_greeting": "5b621245:9f64d77c",
+    "common.july4_greeting": "6476432c:f51fd303",
+    "common.thanksgiving_greeting": "6ed89aba:63e2a586"
   },
   "fa": {
     "nav.transcribe": "5a635355:055b66e5",
@@ -7572,7 +7598,9 @@
     "common.hanukkah_greeting": "f38c64f2:383329c4",
     "common.ramadan_greeting": "88dd161d:12e339d5",
     "common.eid_greeting": "af0cfc7f:8bda4fd0",
-    "common.diwali_greeting": "5b621245:dae2ad19"
+    "common.diwali_greeting": "5b621245:dae2ad19",
+    "common.july4_greeting": "6476432c:0e32bceb",
+    "common.thanksgiving_greeting": "6ed89aba:d3826868"
   },
   "fi": {
     "nav.transcribe": "5a635355:5dc1bcf8",
@@ -8113,7 +8141,9 @@
     "common.hanukkah_greeting": "f38c64f2:3cd505eb",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:b2859f5d"
+    "common.diwali_greeting": "5b621245:b2859f5d",
+    "common.july4_greeting": "6476432c:75bbd735",
+    "common.thanksgiving_greeting": "6ed89aba:a0cf28e2"
   },
   "fr": {
     "nav.transcribe": "5a635355:e54fb391",
@@ -8654,7 +8684,9 @@
     "common.hanukkah_greeting": "f38c64f2:cce2ad2f",
     "common.ramadan_greeting": "88dd161d:c1542f94",
     "common.eid_greeting": "af0cfc7f:785ef4b5",
-    "common.diwali_greeting": "5b621245:08c62059"
+    "common.diwali_greeting": "5b621245:08c62059",
+    "common.july4_greeting": "6476432c:be945608",
+    "common.thanksgiving_greeting": "6ed89aba:70f9be06"
   },
   "gl": {
     "nav.transcribe": "5a635355:d28d6a1b",
@@ -9195,7 +9227,9 @@
     "common.hanukkah_greeting": "f38c64f2:82efcb83",
     "common.ramadan_greeting": "88dd161d:c8aa2fda",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:3a749fcb"
+    "common.diwali_greeting": "5b621245:3a749fcb",
+    "common.july4_greeting": "6476432c:b333c577",
+    "common.thanksgiving_greeting": "6ed89aba:38533ad2"
   },
   "he": {
     "nav.transcribe": "5a635355:147380b7",
@@ -9736,7 +9770,9 @@
     "common.hanukkah_greeting": "f38c64f2:689cd6a5",
     "common.ramadan_greeting": "88dd161d:4a8cdf89",
     "common.eid_greeting": "af0cfc7f:0e054afe",
-    "common.diwali_greeting": "5b621245:19af2798"
+    "common.diwali_greeting": "5b621245:19af2798",
+    "common.july4_greeting": "6476432c:2965b68d",
+    "common.thanksgiving_greeting": "6ed89aba:2b414635"
   },
   "hi": {
     "nav.transcribe": "5a635355:fab2facb",
@@ -10277,7 +10313,9 @@
     "common.hanukkah_greeting": "f38c64f2:9845d1fd",
     "common.ramadan_greeting": "88dd161d:274b31b8",
     "common.eid_greeting": "af0cfc7f:8a59e9d7",
-    "common.diwali_greeting": "5b621245:64a68af2"
+    "common.diwali_greeting": "5b621245:64a68af2",
+    "common.july4_greeting": "6476432c:c4528c32",
+    "common.thanksgiving_greeting": "6ed89aba:40a7b1ad"
   },
   "hr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -10818,7 +10856,9 @@
     "common.hanukkah_greeting": "f38c64f2:08566820",
     "common.ramadan_greeting": "88dd161d:88f83307",
     "common.eid_greeting": "af0cfc7f:7871e369",
-    "common.diwali_greeting": "5b621245:d52d92c0"
+    "common.diwali_greeting": "5b621245:d52d92c0",
+    "common.july4_greeting": "6476432c:f5f6d1bc",
+    "common.thanksgiving_greeting": "6ed89aba:3cb6d455"
   },
   "hu": {
     "nav.transcribe": "5a635355:cffc65f2",
@@ -11359,7 +11399,9 @@
     "common.hanukkah_greeting": "f38c64f2:0a4a2d68",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:4084f1e7"
+    "common.diwali_greeting": "5b621245:4084f1e7",
+    "common.july4_greeting": "6476432c:0788aaf8",
+    "common.thanksgiving_greeting": "6ed89aba:6328f132"
   },
   "id": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -11900,7 +11942,9 @@
     "common.hanukkah_greeting": "f38c64f2:ab94a16b",
     "common.ramadan_greeting": "88dd161d:c38b7fcd",
     "common.eid_greeting": "af0cfc7f:3fa15a3f",
-    "common.diwali_greeting": "5b621245:dc7e4e8b"
+    "common.diwali_greeting": "5b621245:dc7e4e8b",
+    "common.july4_greeting": "6476432c:30820f74",
+    "common.thanksgiving_greeting": "6ed89aba:24ebfc27"
   },
   "is": {
     "nav.transcribe": "5a635355:35945ea1",
@@ -12441,7 +12485,9 @@
     "common.hanukkah_greeting": "f38c64f2:f5ac493a",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:ea88a63c"
+    "common.diwali_greeting": "5b621245:ea88a63c",
+    "common.july4_greeting": "6476432c:1df816c6",
+    "common.thanksgiving_greeting": "6ed89aba:18fe2fe2"
   },
   "it": {
     "nav.transcribe": "5a635355:b2df9b47",
@@ -12982,7 +13028,9 @@
     "common.hanukkah_greeting": "f38c64f2:ed0cc261",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:cc88a1d7"
+    "common.diwali_greeting": "5b621245:cc88a1d7",
+    "common.july4_greeting": "6476432c:c556adf2",
+    "common.thanksgiving_greeting": "6ed89aba:2bfd28ae"
   },
   "ja": {
     "nav.transcribe": "5a635355:6b12500f",
@@ -13523,7 +13571,9 @@
     "common.hanukkah_greeting": "f38c64f2:22a99058",
     "common.ramadan_greeting": "88dd161d:004d503f",
     "common.eid_greeting": "af0cfc7f:97cde051",
-    "common.diwali_greeting": "5b621245:0abc3512"
+    "common.diwali_greeting": "5b621245:0abc3512",
+    "common.july4_greeting": "6476432c:5c54673e",
+    "common.thanksgiving_greeting": "6ed89aba:5e4bc29d"
   },
   "ko": {
     "nav.transcribe": "5a635355:a92a51de",
@@ -14064,7 +14114,9 @@
     "common.hanukkah_greeting": "f38c64f2:186dcb6b",
     "common.ramadan_greeting": "88dd161d:1610748e",
     "common.eid_greeting": "af0cfc7f:6f51c533",
-    "common.diwali_greeting": "5b621245:17242573"
+    "common.diwali_greeting": "5b621245:17242573",
+    "common.july4_greeting": "6476432c:ae3e6d09",
+    "common.thanksgiving_greeting": "6ed89aba:c0250f77"
   },
   "lt": {
     "nav.transcribe": "5a635355:4c705747",
@@ -14605,7 +14657,9 @@
     "common.hanukkah_greeting": "f38c64f2:f800a050",
     "common.ramadan_greeting": "88dd161d:b27a7fa0",
     "common.eid_greeting": "af0cfc7f:5937711d",
-    "common.diwali_greeting": "5b621245:99582063"
+    "common.diwali_greeting": "5b621245:99582063",
+    "common.july4_greeting": "6476432c:93c4178b",
+    "common.thanksgiving_greeting": "6ed89aba:0bb99617"
   },
   "lv": {
     "nav.transcribe": "5a635355:edf0886c",
@@ -15146,7 +15200,9 @@
     "common.hanukkah_greeting": "f38c64f2:5c72a6d6",
     "common.ramadan_greeting": "88dd161d:41d62c06",
     "common.eid_greeting": "af0cfc7f:3b076ddd",
-    "common.diwali_greeting": "5b621245:da3a224e"
+    "common.diwali_greeting": "5b621245:da3a224e",
+    "common.july4_greeting": "6476432c:68e43924",
+    "common.thanksgiving_greeting": "6ed89aba:cc061012"
   },
   "mk": {
     "nav.transcribe": "5a635355:564e8198",
@@ -15687,7 +15743,9 @@
     "common.hanukkah_greeting": "f38c64f2:9f985d1b",
     "common.ramadan_greeting": "88dd161d:a406bad5",
     "common.eid_greeting": "af0cfc7f:d72d830e",
-    "common.diwali_greeting": "5b621245:0932302c"
+    "common.diwali_greeting": "5b621245:0932302c",
+    "common.july4_greeting": "6476432c:329cb08b",
+    "common.thanksgiving_greeting": "6ed89aba:6aefd72b"
   },
   "ms": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -16228,7 +16286,9 @@
     "common.hanukkah_greeting": "f38c64f2:ab94a16b",
     "common.ramadan_greeting": "88dd161d:3c927e3e",
     "common.eid_greeting": "af0cfc7f:813ae7d6",
-    "common.diwali_greeting": "5b621245:72848bdc"
+    "common.diwali_greeting": "5b621245:72848bdc",
+    "common.july4_greeting": "6476432c:3160710d",
+    "common.thanksgiving_greeting": "6ed89aba:24ebfc27"
   },
   "nl": {
     "nav.transcribe": "5a635355:93a4aac0",
@@ -16769,7 +16829,9 @@
     "common.hanukkah_greeting": "f38c64f2:1c710b98",
     "common.ramadan_greeting": "88dd161d:17b84232",
     "common.eid_greeting": "af0cfc7f:4aecb574",
-    "common.diwali_greeting": "5b621245:e3619fc3"
+    "common.diwali_greeting": "5b621245:e3619fc3",
+    "common.july4_greeting": "6476432c:aa647aba",
+    "common.thanksgiving_greeting": "6ed89aba:04955828"
   },
   "no": {
     "nav.transcribe": "5a635355:09eff679",
@@ -17310,7 +17372,9 @@
     "common.hanukkah_greeting": "f38c64f2:02f1f2e6",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:8d87003b"
+    "common.diwali_greeting": "5b621245:8d87003b",
+    "common.july4_greeting": "6476432c:942df140",
+    "common.thanksgiving_greeting": "6ed89aba:a46347b1"
   },
   "pl": {
     "nav.transcribe": "5a635355:01cb3b08",
@@ -17851,7 +17915,9 @@
     "common.hanukkah_greeting": "f38c64f2:bde5ce17",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:032954c3"
+    "common.diwali_greeting": "5b621245:032954c3",
+    "common.july4_greeting": "6476432c:8f269c2a",
+    "common.thanksgiving_greeting": "6ed89aba:eea371c7"
   },
   "pt-br": {
     "nav.transcribe": "5a635355:21d62062",
@@ -18392,7 +18458,9 @@
     "common.hanukkah_greeting": "f38c64f2:82efcb83",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:3a749fcb"
+    "common.diwali_greeting": "5b621245:3a749fcb",
+    "common.july4_greeting": "6476432c:4d59d447",
+    "common.thanksgiving_greeting": "6ed89aba:5301f134"
   },
   "pt": {
     "nav.transcribe": "5a635355:21d62062",
@@ -18933,7 +19001,9 @@
     "common.hanukkah_greeting": "f38c64f2:82efcb83",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:3a749fcb"
+    "common.diwali_greeting": "5b621245:3a749fcb",
+    "common.july4_greeting": "6476432c:4d59d447",
+    "common.thanksgiving_greeting": "6ed89aba:5301f134"
   },
   "ro": {
     "nav.transcribe": "5a635355:11c9880e",
@@ -19474,7 +19544,9 @@
     "common.hanukkah_greeting": "f38c64f2:244eed40",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:6ee94010"
+    "common.diwali_greeting": "5b621245:6ee94010",
+    "common.july4_greeting": "6476432c:c3037341",
+    "common.thanksgiving_greeting": "6ed89aba:366301ed"
   },
   "ru": {
     "nav.transcribe": "5a635355:5c6bed70",
@@ -20015,7 +20087,9 @@
     "common.hanukkah_greeting": "f38c64f2:acdb001e",
     "common.ramadan_greeting": "88dd161d:3be32acf",
     "common.eid_greeting": "af0cfc7f:4390cf02",
-    "common.diwali_greeting": "5b621245:44410c57"
+    "common.diwali_greeting": "5b621245:44410c57",
+    "common.july4_greeting": "6476432c:267f03aa",
+    "common.thanksgiving_greeting": "6ed89aba:9a7626a7"
   },
   "sk": {
     "nav.transcribe": "5a635355:2aca54f9",
@@ -20556,7 +20630,9 @@
     "common.hanukkah_greeting": "f38c64f2:c71a6d56",
     "common.ramadan_greeting": "88dd161d:c8aa2fda",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:c68396f5"
+    "common.diwali_greeting": "5b621245:c68396f5",
+    "common.july4_greeting": "6476432c:c75bbd81",
+    "common.thanksgiving_greeting": "6ed89aba:64ef26ce"
   },
   "sl": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -21097,7 +21173,9 @@
     "common.hanukkah_greeting": "f38c64f2:affb8b71",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:d8520abb"
+    "common.diwali_greeting": "5b621245:d8520abb",
+    "common.july4_greeting": "6476432c:887f4cf0",
+    "common.thanksgiving_greeting": "6ed89aba:666a05f1"
   },
   "sq": {
     "nav.transcribe": "5a635355:d9d47a64",
@@ -21638,7 +21716,9 @@
     "common.hanukkah_greeting": "f38c64f2:e6c79294",
     "common.ramadan_greeting": "88dd161d:dfc6e2c5",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:6e6f5b7f"
+    "common.diwali_greeting": "5b621245:6e6f5b7f",
+    "common.july4_greeting": "6476432c:97076783",
+    "common.thanksgiving_greeting": "6ed89aba:c7aede02"
   },
   "sr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -22179,7 +22259,9 @@
     "common.hanukkah_greeting": "f38c64f2:7cb2347b",
     "common.ramadan_greeting": "88dd161d:a406bad5",
     "common.eid_greeting": "af0cfc7f:d72d830e",
-    "common.diwali_greeting": "5b621245:40a57b8d"
+    "common.diwali_greeting": "5b621245:40a57b8d",
+    "common.july4_greeting": "6476432c:bd41d2d9",
+    "common.thanksgiving_greeting": "6ed89aba:d7322dcc"
   },
   "sv": {
     "nav.transcribe": "5a635355:4d1376a8",
@@ -22720,7 +22802,9 @@
     "common.hanukkah_greeting": "f38c64f2:64355537",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:68dd72f7"
+    "common.diwali_greeting": "5b621245:68dd72f7",
+    "common.july4_greeting": "6476432c:a422f41c",
+    "common.thanksgiving_greeting": "6ed89aba:9c34fe50"
   },
   "th": {
     "nav.transcribe": "5a635355:af3162a8",
@@ -23261,7 +23345,9 @@
     "common.hanukkah_greeting": "f38c64f2:371dfe57",
     "common.ramadan_greeting": "88dd161d:60fba5c1",
     "common.eid_greeting": "af0cfc7f:8d116042",
-    "common.diwali_greeting": "5b621245:e8efb075"
+    "common.diwali_greeting": "5b621245:e8efb075",
+    "common.july4_greeting": "6476432c:7406763a",
+    "common.thanksgiving_greeting": "6ed89aba:3736072b"
   },
   "tl": {
     "nav.transcribe": "5a635355:ad768aa2",
@@ -23802,7 +23888,9 @@
     "common.hanukkah_greeting": "f38c64f2:b1551b3e",
     "common.ramadan_greeting": "88dd161d:081df061",
     "common.eid_greeting": "af0cfc7f:64918a5a",
-    "common.diwali_greeting": "5b621245:35f15431"
+    "common.diwali_greeting": "5b621245:35f15431",
+    "common.july4_greeting": "6476432c:5b509b5a",
+    "common.thanksgiving_greeting": "6ed89aba:05f10b24"
   },
   "tr": {
     "nav.transcribe": "5a635355:641d4475",
@@ -24343,7 +24431,9 @@
     "common.hanukkah_greeting": "f38c64f2:70b4d94e",
     "common.ramadan_greeting": "88dd161d:bdf84ecf",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:179dcc1d"
+    "common.diwali_greeting": "5b621245:179dcc1d",
+    "common.july4_greeting": "6476432c:a28fa1dd",
+    "common.thanksgiving_greeting": "6ed89aba:dce7f255"
   },
   "uk": {
     "nav.transcribe": "5a635355:fe0bb86a",
@@ -24884,7 +24974,9 @@
     "common.hanukkah_greeting": "f38c64f2:ee98b222",
     "common.ramadan_greeting": "88dd161d:3be32acf",
     "common.eid_greeting": "af0cfc7f:eeaa997a",
-    "common.diwali_greeting": "5b621245:3ef48f53"
+    "common.diwali_greeting": "5b621245:3ef48f53",
+    "common.july4_greeting": "6476432c:4d3bee22",
+    "common.thanksgiving_greeting": "6ed89aba:0cf21f51"
   },
   "ur": {
     "nav.transcribe": "5a635355:c2cc23eb",
@@ -25425,7 +25517,9 @@
     "common.hanukkah_greeting": "f38c64f2:c0ae6b3b",
     "common.ramadan_greeting": "88dd161d:12e339d5",
     "common.eid_greeting": "af0cfc7f:8bda4fd0",
-    "common.diwali_greeting": "5b621245:dae2ad19"
+    "common.diwali_greeting": "5b621245:dae2ad19",
+    "common.july4_greeting": "6476432c:772f11c7",
+    "common.thanksgiving_greeting": "6ed89aba:fa4b1a0d"
   },
   "uz": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -25966,7 +26060,9 @@
     "common.hanukkah_greeting": "f38c64f2:dd19a80e",
     "common.ramadan_greeting": "88dd161d:e812df29",
     "common.eid_greeting": "af0cfc7f:cba9e049",
-    "common.diwali_greeting": "5b621245:7304af9a"
+    "common.diwali_greeting": "5b621245:7304af9a",
+    "common.july4_greeting": "6476432c:fb23611d",
+    "common.thanksgiving_greeting": "6ed89aba:d6bd5b76"
   },
   "vi": {
     "nav.transcribe": "5a635355:fae02892",
@@ -26507,7 +26603,9 @@
     "common.hanukkah_greeting": "f38c64f2:f90a65a4",
     "common.ramadan_greeting": "~88dd161d:88dd161d",
     "common.eid_greeting": "~af0cfc7f:af0cfc7f",
-    "common.diwali_greeting": "5b621245:2ea928b0"
+    "common.diwali_greeting": "5b621245:2ea928b0",
+    "common.july4_greeting": "6476432c:1f8f6151",
+    "common.thanksgiving_greeting": "6ed89aba:1257e80e"
   },
   "zh-cn": {
     "nav.transcribe": "5a635355:bb7cf68e",
@@ -27048,7 +27146,9 @@
     "common.hanukkah_greeting": "f38c64f2:f4dc8ae0",
     "common.ramadan_greeting": "88dd161d:e568984c",
     "common.eid_greeting": "af0cfc7f:6e9c1225",
-    "common.diwali_greeting": "5b621245:091e7e26"
+    "common.diwali_greeting": "5b621245:091e7e26",
+    "common.july4_greeting": "6476432c:0b4eae97",
+    "common.thanksgiving_greeting": "6ed89aba:e8d8a583"
   },
   "zh-tw": {
     "nav.transcribe": "5a635355:ff7799bf",
@@ -27589,6 +27689,8 @@
     "common.hanukkah_greeting": "f38c64f2:f75fa3d5",
     "common.ramadan_greeting": "88dd161d:818259f5",
     "common.eid_greeting": "af0cfc7f:c54b6014",
-    "common.diwali_greeting": "5b621245:aeb52227"
+    "common.diwali_greeting": "5b621245:aeb52227",
+    "common.july4_greeting": "6476432c:99f11248",
+    "common.thanksgiving_greeting": "6ed89aba:92d6942e"
   }
 }
