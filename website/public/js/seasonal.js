@@ -161,6 +161,9 @@
 		var header = document.querySelector('.site-header');
 		var brand = header && header.querySelector('.brand');
 		if (!header || !brand) return;
+		// baseline = header height WITHOUT the ornament; if inserting it grows
+		// the header (nav wraps into more rows) the ornament does not fit
+		var baseH = header.getBoundingClientRect().height;
 		var wrap = document.createElement('div');
 		wrap.id = 'seasonal-nav';
 		wrap.className = 'seasonal-nav';
@@ -175,13 +178,13 @@
 			text.textContent = greeting;
 			wrap.appendChild(text);
 		}
-		wrap.hidden = true;
 		header.insertBefore(wrap, brand.nextSibling);
-		// keep the ornament only if the header row still fits with it in place
-		if (header.scrollWidth > header.clientWidth + 1) {
+		// keep it only when everything still sits on ONE line: no horizontal
+		// overflow and no height growth (ornamental first to go — owner rule)
+		var fits = header.scrollWidth <= header.clientWidth + 1
+			&& header.getBoundingClientRect().height <= baseH + 1;
+		if (!fits) {
 			wrap.remove();
-		} else {
-			wrap.hidden = false;
 		}
 	}
 
