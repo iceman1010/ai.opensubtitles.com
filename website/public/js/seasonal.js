@@ -235,12 +235,22 @@
 			flake.style.setProperty('--s', (10 + Math.random() * 16).toFixed(1) + 'px');
 			flake.style.setProperty('--d', (7 + Math.random() * 8).toFixed(2) + 's');
 			flake.style.setProperty('--delay', (-Math.random() * 15).toFixed(2) + 's');
+			var wind = document.createElement('div');
+			wind.className = 'seasonal-flake-wind' + (Math.random() < 0.7 ? '' : ' seasonal-wind-b');
+			wind.style.setProperty('--wind-a', ((0.3 + Math.random() * 0.7) * 4).toFixed(2) + 'vw');
+			// slow random tumble around the flake's own center: the spin layer
+			// carries NO translation, so the pivot is always the flake itself;
+			// delta is a multiple of 60deg (6-fold symmetry) → seamless loop
 			var sprite = document.createElement('div');
-			sprite.className = 'seasonal-flake-inner' + (Math.random() < 0.7 ? '' : ' seasonal-wind-b');
+			sprite.className = 'seasonal-flake-inner';
 			sprite.style.backgroundImage = 'url("' + asset + '")';
-			sprite.style.setProperty('--wind-a', ((0.3 + Math.random() * 0.7) * 4).toFixed(2) + 'vw');
+			var r0 = Math.round((Math.random() * 360 - 180) / 60) * 60;
+			var spin = (2 + Math.round(Math.random() * 4)) * 60 * (Math.random() < 0.5 ? -1 : 1);
+			sprite.style.setProperty('--r0', r0 + 'deg');
+			sprite.style.setProperty('--r1', (r0 + spin) + 'deg');
 			sprite.style.setProperty('--o', (0.4 + Math.random() * 0.3).toFixed(2));
-			flake.appendChild(sprite);
+			wind.appendChild(sprite);
+			flake.appendChild(wind);
 			el.appendChild(flake);
 		}
 		document.body.appendChild(el);
