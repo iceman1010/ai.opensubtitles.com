@@ -1,27 +1,38 @@
-<section class="page-head">
+<section class="page-head" id="new-page-head">
 	<h1>{{ @job.new_h1 }}</h1>
 	<p class="lead">{{ @job.new_lead }}</p>
 </section>
 <section class="upload-zone">
-	<div id="dropzone" class="dropzone" role="button" tabindex="0" aria-labelledby="drop-hint">
-		<p id="drop-hint">{{ @job.drop_hint }}</p>
-		<input type="file" id="file-input" hidden>
-	</div>
-	<div id="detect-result" class="detect-result" hidden></div>
-	<div id="file-details" class="file-details" hidden>
-		<button id="file-details-toggle" class="file-details-toggle" type="button" aria-expanded="false" aria-controls="file-details-body">
-			<svg class="btn-icon" aria-hidden="true"><use href="#icon-chevron-down"/></svg>
-			<span class="btn-label">{{ @job.file_details }}</span>
-		</button>
-		<div id="file-details-body" class="file-details-body" hidden></div>
-	</div>
-	<div id="lang-detect" class="lang-detect" hidden></div>
-
-	<div id="options-panel" hidden>
+	<input type="file" id="file-input" hidden>
+	<div class="new-grid">
+		<div class="new-col new-col-file">
+			<div id="file-slot" class="file-slot">
+				<div id="dropzone" class="dropzone" role="button" tabindex="0" aria-labelledby="drop-hint">
+					<p id="drop-hint">{{ @job.drop_hint }}</p>
+				</div>
+				<div id="file-card" class="file-card" hidden>
+					<div class="file-card-head">
+						<p id="file-card-name" class="file-card-name"></p>
+					</div>
+					<div id="file-details" class="file-details" hidden>
+						<button id="file-details-toggle" class="file-details-toggle" type="button" aria-expanded="false" aria-controls="file-details-body">
+							<svg class="btn-icon" aria-hidden="true"><use href="#icon-chevron-down"/></svg>
+							<span class="btn-label">{{ @job.file_details }}</span>
+						</button>
+						<div id="file-details-body" class="file-details-body" hidden></div>
+					</div>
+					<button id="file-replace" class="file-card-replace" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-refresh"/></svg><span class="btn-label">{{ @job.drop_hint }}</span></button>
+				</div>
+			</div>
+			<div id="detect-result" class="detect-result" role="status" hidden></div>
+		</div>
+		<div class="new-col new-col-options">
+		<div id="options-panel" hidden>
 		<div id="transcribe-options" hidden>
 			<h2>{{ @job.transcription_options }}</h2>
 			<label>{{ @job.model }}<select name="model"></select></label>
 			<label>{{ @job.language }}<select data-role="language"></select></label>
+			<div id="lang-detect" class="lang-detect" hidden></div>
 		</div>
 		<div id="translate-options" hidden>
 			<h2>{{ @job.translation_options }}</h2>
@@ -29,24 +40,28 @@
 			<label>{{ @job.from }}<select data-role="language"></select></label>
 			<label>{{ @job.to }}<select data-role="language"></select></label>
 		</div>
-		<div id="cost-estimate" class="cost-estimate" aria-live="polite" hidden>
-			<p id="cost-estimate-value"></p>
-			<p id="cost-estimate-balance" hidden></p>
-			<p id="cost-estimate-note" class="muted" hidden>{{ @job.cost_note }}</p>
+		<div class="submit-row">
+			<div id="cost-estimate" class="cost-estimate" aria-live="polite" hidden>
+				<p id="cost-estimate-value"></p>
+				<p id="cost-estimate-balance" hidden></p>
+				<p id="cost-estimate-note" class="muted" hidden>{{ @job.cost_note }}</p>
+			</div>
+			<button id="job-submit" class="btn btn-primary" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-upload"/></svg><span class="btn-label">{{ @job.submit }}</span></button>
 		</div>
-		<button id="job-submit" class="btn btn-primary" type="button"><svg class="btn-icon" aria-hidden="true"><use href="#icon-upload"/></svg><span class="btn-label">{{ @job.submit }}</span></button>
-	</div>
+		</div>
 
-	<div id="convert-progress" hidden>
-		<p><span class="spinner" aria-hidden="true"></span>{{ @job.converting }} <span id="convert-timer"></span></p>
-		<progress id="convert-bar" max="100" value="0"></progress>
-		<p class="muted" id="convert-hint">{{ @job.convert_hint }}</p>
+		<div id="convert-progress" hidden>
+			<p><span class="spinner" aria-hidden="true"></span>{{ @job.converting }} <span id="convert-timer"></span></p>
+			<progress id="convert-bar" max="100" value="0"></progress>
+			<p class="muted" id="convert-hint">{{ @job.convert_hint }}</p>
+		</div>
+		<div id="upload-progress" hidden>
+			<p>{{ @job.uploading }}</p>
+			<progress id="upload-bar" max="100" value="0"></progress>
+		</div>
+		<p id="job-error" class="form-error" role="alert" hidden></p>
+		</div>
 	</div>
-	<div id="upload-progress" hidden>
-		<p>{{ @job.uploading }}</p>
-		<progress id="upload-bar" max="100" value="0"></progress>
-	</div>
-	<p id="job-error" class="form-error" role="alert" hidden></p>
 
 	<div id="detect-modal" class="modal-overlay" hidden>
 		<div class="modal-login-card" role="dialog" aria-modal="true" aria-labelledby="detect-modal-title">

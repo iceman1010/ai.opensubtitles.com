@@ -20,6 +20,7 @@
 
 	const DETECT_SECONDS = 240;
 	const HANDOFF_TTL = 120000;
+	const FADE_MS = 440;
 
 	const dropzone = document.getElementById('dropzone');
 	const fileInput = document.getElementById('file-input');
@@ -39,6 +40,12 @@
 	const fileDetailsToggle = document.getElementById('file-details-toggle');
 	const fileDetailsBody = document.getElementById('file-details-body');
 	const detectModal = document.getElementById('detect-modal');
+	const fileSlot = document.getElementById('file-slot');
+	const fileCard = document.getElementById('file-card');
+	const fileCardName = document.getElementById('file-card-name');
+	const fileCardHead = fileCard.querySelector('.file-card-head');
+	const fileReplace = document.getElementById('file-replace');
+	const pageHead = document.getElementById('new-page-head');
 	const costBox = document.getElementById('cost-estimate');
 	const costValue = document.getElementById('cost-estimate-value');
 	const costBalance = document.getElementById('cost-estimate-balance');
@@ -82,7 +89,16 @@
 		convertTimerEl.textContent = '';
 	}
 
+	let dropzoneTimerId = null;
+
 	function reset() {
+		clearTimeout(dropzoneTimerId);
+		dropzone.hidden = false;
+		dropzone.classList.remove('fade-out');
+		dropzone.removeAttribute('aria-hidden');
+		fileCard.hidden = true;
+		fileSlot.after(detectResult);
+		pageHead.classList.remove('has-file');
 		errorBox.hidden = true;
 		optionsPanel.hidden = true;
 		stopConvertTimer();
@@ -102,10 +118,25 @@
 		submitLabel.textContent = baseSubmitText;
 	}
 
+	function wireDropTarget(target) {
+		target.addEventListener('dragover', (e) => {
+			e.preventDefault();
+			target.classList.add('dragover');
+		});
+		target.addEventListener('dragleave', () => target.classList.remove('dragover'));
+		target.addEventListener('drop', (e) => {
+			e.preventDefault();
+			target.classList.remove('dragover');
+			if (e.dataTransfer.files.length) onFile(e.dataTransfer.files[0]);
+		});
+	}
+
 	function wireDropzone() {
 		document.addEventListener('dragover', (e) => e.preventDefault());
 		document.addEventListener('drop', (e) => e.preventDefault());
 		if (!dropzone) return;
+		wireDropTarget(dropzone);
+		wireDropTarget(fileCard);
 		dropzone.addEventListener('click', () => fileInput.click());
 		dropzone.addEventListener('keydown', (e) => {
 			if (e.key === 'Enter' || e.key === ' ') {
@@ -113,19 +144,23 @@
 				fileInput.click();
 			}
 		});
-		dropzone.addEventListener('dragover', (e) => {
-			e.preventDefault();
-			dropzone.classList.add('dragover');
-		});
-		dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
-		dropzone.addEventListener('drop', (e) => {
-			e.preventDefault();
-			dropzone.classList.remove('dragover');
-			if (e.dataTransfer.files.length) onFile(e.dataTransfer.files[0]);
-		});
+		fileReplace.addEventListener('click', () => fileInput.click());
 		fileInput.addEventListener('change', () => {
 			if (fileInput.files.length) onFile(fileInput.files[0]);
 		});
+	}
+
+	function showFileCard(name) {
+		fileCardName.textContent = name;
+		fileCard.style.minHeight = dropzone.offsetHeight + 'px';
+		fileCard.hidden = false;
+		fileCardHead.appendChild(detectResult);
+		pageHead.classList.add('has-file');
+		dropzone.classList.add('fade-out');
+		dropzone.setAttribute('aria-hidden', 'true');
+		dropzoneTimerId = setTimeout(() => {
+			dropzone.hidden = true;
+		}, FADE_MS);
 	}
 
 	async function onFile(file) {
@@ -165,6 +200,7 @@
 				: message('detected_media') + (size.warningKey ? ' ' + message(size.warningKey, size.warningArg) : '');
 
 			renderFileDetails(detection.details);
+			showFileCard(file.name);
 			await showOptions(detection.kind);
 			if (detection.kind === 'media') showDetectConsent();
 			else {
@@ -193,6 +229,7 @@
 		if (kind === 'subtitle') {
 			transcribeOptions.hidden = true;
 			translateOptions.hidden = false;
+			translateOptions.appendChild(langDetect);
 			const handoffApi = pendingHandoffModel && apis.includes(pendingHandoffModel) ? pendingHandoffModel : null;
 			pendingHandoffModel = null;
 			const preApi = handoffApi || (apis.includes(lastApi) ? lastApi : apis[0]);
@@ -208,6 +245,7 @@
 		} else {
 			translateOptions.hidden = true;
 			transcribeOptions.hidden = false;
+			transcribeOptions.appendChild(langDetect);
 			const modelSelect = transcribeOptions.querySelector('select[name="model"]');
 			fillSelect(modelSelect, apis.map((id) => ({ id: id, label: id })), 'id', 'label', apis.includes(lastApi) ? lastApi : apis[0]);
 			await loadLanguages(modelSelect.value, lastLanguage);
@@ -493,11 +531,12 @@
 		}
 		if (!html) return;
 		fileDetailsBody.innerHTML = html;
+		fileDetailsBody.hidden = false;
 		fileDetails.hidden = false;
 	}
 
 	fileDetailsToggle.addEventListener('click', () => {
-		const open = fileDetailsBody.hidden;
+		const open = fileDetailsToggle.getAttribute('aria-expanded') !== 'true';
 		fileDetailsBody.hidden = !open;
 		fileDetailsToggle.classList.toggle('open', open);
 		fileDetailsToggle.setAttribute('aria-expanded', String(open));
