@@ -200,6 +200,11 @@
 	max-width: 46rem;
 }
 
+.stats-note a {
+	font-weight: 600;
+	color: var(--accent);
+}
+
 .stats-explain {
 	max-width: 46rem;
 }
