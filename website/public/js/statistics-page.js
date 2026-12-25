@@ -2,7 +2,37 @@
 	const el = Common.el;
 	const langBadge = Common.langBadge;
 	const box = el('statistics-data');
-	if (!box || !box.dataset.modelUrl || box.dataset.ssr === '1') return;
+	if (!box || !box.dataset.modelUrl) return;
+
+	// Same name source as the nav language selector (lang-select.js):
+	// SSR bar labels fall back to endonyms when PHP intl is missing, so
+	// relabel them client-side in the selected UI language.
+	function localizeSsrLangNames() {
+		const loc = document.documentElement.lang || 'en';
+		let dn = null;
+		if (window.Intl && Intl.DisplayNames) {
+			try { dn = new Intl.DisplayNames([loc, 'en'], { type: 'language' }); } catch (e) {}
+		}
+		if (!dn) return;
+		const imgs = box.querySelectorAll('.stats-bars .lang-badge img[data-lang]');
+		Array.prototype.forEach.call(imgs, (img) => {
+			const code = img.dataset.lang;
+			if (!code) return;
+			let name = null;
+			try { name = dn.of(code); } catch (e) {}
+			if (!name || name.toLowerCase() === code.toLowerCase()) return;
+			const text = name.charAt(0).toUpperCase() + name.slice(1);
+			img.alt = text;
+			Array.prototype.forEach.call(img.parentNode.childNodes, (node) => {
+				if (node.nodeType === Node.TEXT_NODE && node.textContent.trim()) node.textContent = text;
+			});
+		});
+	}
+
+	if (box.dataset.ssr === '1') {
+		localizeSsrLangNames();
+		return;
+	}
 
 	const CACHE_KEY = 'ai_model_stats_v3';
 	const CACHE_TTL = 3600000;
@@ -44,7 +74,20 @@
 	}
 
 	function label(value, isLang) {
-		if (isLang && value === 'auto') return document.createTextNode(box.dataset.autoLabel || value);
+		if (isLang && value === 'auto') {
+			const text = box.dataset.autoLabel || value;
+			const badge = document.createElement('span');
+			badge.className = 'lang-badge';
+			const img = document.createElement('img');
+			img.className = 'lang-flag';
+			img.src = '/lib/circle-flags/xx.svg';
+			img.width = 15;
+			img.height = 15;
+			img.alt = text;
+			badge.appendChild(img);
+			badge.appendChild(document.createTextNode(text));
+			return badge;
+		}
 		if (value === 'website' && box.dataset.websiteLabel) return document.createTextNode(box.dataset.websiteLabel);
 		if (!isLang) return document.createTextNode(value);
 		return langBadge(value);
@@ -173,7 +216,20 @@
 		});
 	}
 
+	function clearCharts() {
+		// idempotent render: wipe SSR leftovers (if any) so the client render
+		// can never append a second copy of the charts
+		for (const kind of Object.keys(DONUTS)) {
+			if (DONUTS[kind].legend) DONUTS[kind].legend.textContent = '';
+			if (DONUTS[kind].svg) DONUTS[kind].svg.querySelectorAll('circle').forEach((c) => c.remove());
+		}
+		for (const kind of Object.keys(BARS)) {
+			if (BARS[kind]) BARS[kind].textContent = '';
+		}
+	}
+
 	function render(data) {
+		clearCharts();
 		for (const kind of Object.keys(DONUTS)) {
 			const rows = Array.isArray(data[kind]) ? data[kind] : [];
 			renderDonut(DONUTS[kind], rows);
