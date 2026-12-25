@@ -708,7 +708,7 @@
 
 			if (response && response.correlation_id) {
 				Common.track('job_submitted', currentKind === 'media'
-					? { job_type: 'transcribe', model: api, language: language }
+					? { job_type: 'transcribe', model: api, source_lang: language }
 					: { job_type: 'translate', model: api, source_lang: from, target_lang: to });
 				location.href = '/jobs/' + kind + '/' + encodeURIComponent(response.correlation_id);
 			} else {

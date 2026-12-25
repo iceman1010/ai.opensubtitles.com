@@ -27,7 +27,7 @@ file deployed next to `config.php` (not via git).
       config.php     theme, locales, api proxy base, cache TTL (no secrets)
       routes.php     route table (plain PHP array)
       Controllers/   one class per page group (render-only)
-      Services/      Locale, PricingCache
+      Services/      Locale, PricingCache, StatsCache
     ui/
       base/          shared base templates (fallback layer)
       themes/        theme packs; templates here override base
@@ -100,6 +100,12 @@ file deployed next to `config.php` (not via git).
   fetch it deletes the stale file so the next page hit retries instead of
   waiting out another full TTL. A failed fetch alone would keep stale data
   for another 6 h (`markFailedAttempt` re-stamps `fetched_at`).
+- Statistics cache: `Services\StatsCache` fetches the public GA4 model-stats
+  Apps Script JSON (`APP.stats_url`) into `cache/statistics.json` (1 h TTL,
+  `stats_cache_ttl`), feeding server-side rendered charts on `/statistics`
+  (joined with `PricingCache` for display names and credit rates). On a cold
+  or empty server cache, `public/js/statistics-page.js` falls back to
+  client-side fetching.
 
 ### API reference page (`/api-docs`)
 - Generated from the OpenAPI spec `assets/opensubtitles_openapi.json` (single

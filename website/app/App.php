@@ -94,6 +94,7 @@ class App
                 'page-dashboard' => ['subtitle-viewer.js', 'preview-modal.js', 'dashboard.js'],
                 'page-job' => ['subtitle-viewer.js', 'preview-modal.js', 'job.js'],
                 'page-new' => ['detect.js', 'ffmpeg-service.js', 'media-info-service.js', 'new-job.js'],
+                'page-statistics' => ['statistics-page.js'],
             ];
             $files = $bundles[$args['bundle']] ?? null;
             if ($files === null) {

@@ -115,7 +115,7 @@ section {
 
 
 /* Card watermark: the nav icon of each service as a card background —
-   centered, 60% of the card width, 20% opacity (user tweak 2026-12-07,
+   centered, contained in 60% of the card width and height, 20% opacity (user tweak 2026-12-07,
    originally full card / 50% — "too much"). Implemented as a mask on
    ::before painted with currentColor, so light/dark mode adapt automatically.
    Icon paths mirror the sprite symbols in layout.html (#icon-mic,
@@ -139,7 +139,7 @@ section {
 	pointer-events: none;
 	mask-image: none;
 	mask-position: center;
-	mask-size: 60%;
+	mask-size: 60% 60%;
 	mask-repeat: no-repeat;
 }
 

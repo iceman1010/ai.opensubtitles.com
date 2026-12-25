@@ -75,6 +75,8 @@ $config = [
     'user_agent' => 'aios v1',
     'debug' => false,
     'pricing_cache_ttl' => 21600,
+    'stats_url' => 'https://script.google.com/macros/s/AKfycbxRXoyFpLFV9SBz0lXItGLscChNgmgWuBM84GaOMFOb81GEfxAmgYDsBbjfo1UluZwaLw/exec',
+    'stats_cache_ttl' => 3600,
     'credit_usd_rate' => 0.01,
     'cache_dir' => dirname(__DIR__) . '/cache',
 ];

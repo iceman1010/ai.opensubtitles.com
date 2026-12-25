@@ -1,0 +1,194 @@
+/* /statistics — model + language usage shares (donut charts, bar charts).
+   Public and indexable; linked from the nav More menu (under API Docs).
+   Colors: Tableau-10-derived palette, chosen to read well on both light and
+   dark surfaces. */
+
+.stats-page {
+	display: block;
+	padding-top: var(--gap-sm);
+}
+
+.stats-group + .stats-group {
+	margin-top: var(--gap);
+}
+
+.stats-group {
+	border: var(--border);
+	border-radius: var(--radius);
+	background: color-mix(in srgb, var(--surface) 55%, transparent);
+	padding: var(--gap);
+}
+
+.stats-group-title {
+	margin: 0 0 var(--gap-sm);
+	font-size: var(--fs-lg);
+}
+
+.stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+	gap: var(--gap);
+}
+
+.stats-card {
+	padding: var(--gap);
+}
+
+.stats-card h3 {
+	margin-top: 0;
+}
+
+/* Translation Models spans the whole row; its legend flows into columns so
+   the wide card stays balanced (7 items ≈ 2 columns beside the donut) */
+.stats-card-wide {
+	grid-column: 1 / -1;
+}
+
+.stats-card-wide .stats-legend {
+	grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+	column-gap: var(--gap);
+	align-content: start;
+}
+
+.stats-bars:empty::after {
+	content: "–";
+	color: var(--ink-soft);
+}
+
+/* Donut + legend (r 15.9155 in a 42 viewBox ≈ circumference 100, so a slice
+   of share X% is stroke-dasharray "X 100-X" — no px math in JS) */
+.donut-box {
+	display: flex;
+	align-items: center;
+	gap: var(--gap);
+	flex-wrap: wrap;
+}
+
+.donut {
+	width: 10rem;
+	height: 10rem;
+	flex: 0 0 auto;
+}
+
+.donut circle {
+	fill: none;
+	stroke-width: 6;
+}
+
+.stats-legend {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: var(--gap-xs);
+	font-size: var(--fs-sm);
+	min-width: 10rem;
+	flex: 1 1 auto;
+	align-content: center;
+}
+
+.stats-legend li {
+	display: flex;
+	align-items: center;
+	gap: var(--gap-xs);
+}
+
+.legend-dot {
+	width: 0.7rem;
+	height: 0.7rem;
+	border-radius: 50%;
+	flex: 0 0 auto;
+}
+
+.legend-share {
+	margin-left: auto;
+	font-variant-numeric: tabular-nums;
+	color: var(--ink-soft);
+}
+
+.legend-cost {
+	color: var(--ink-soft);
+	font-size: var(--fs-2xs);
+}
+
+.stats-unit {
+	margin: 0 0 var(--gap-xs);
+	color: var(--ink-soft);
+	font-size: var(--fs-sm);
+}
+
+/* Language bars */
+.stats-bars {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: var(--gap-xs);
+	align-content: start;
+}
+
+.stats-bars li {
+	display: grid;
+	grid-template-columns: minmax(8.5rem, 11rem) 1fr 3.5rem;
+	align-items: center;
+	gap: var(--gap-xs);
+	font-size: var(--fs-sm);
+}
+
+.bar-label {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.bar-track {
+	display: block;
+	height: 0.8rem;
+	background: color-mix(in srgb, var(--ink) 8%, transparent);
+	border-radius: var(--radius-pill);
+	overflow: hidden;
+}
+
+.bar-fill {
+	display: block;
+	height: 100%;
+	background: var(--accent);
+	border-radius: var(--radius-pill);
+}
+
+.bar-value {
+	text-align: end;
+	font-variant-numeric: tabular-nums;
+	color: var(--ink-soft);
+}
+
+@media (max-width: $bp-mobile) {
+	.stats-bars li {
+		grid-template-columns: minmax(7rem, 9rem) 1fr 3rem;
+		gap: var(--gap-xs);
+	}
+}
+
+.stats-note {
+	color: var(--ink-soft);
+	font-size: var(--fs-sm);
+	max-width: 46rem;
+}
+
+.stats-explain {
+	max-width: 46rem;
+}
+
+/* Slice palette */
+:root {
+	--sc-1: #4e79a7;
+	--sc-2: #f28e2b;
+	--sc-3: #59a14f;
+	--sc-4: #e15759;
+	--sc-5: #76b7b2;
+	--sc-6: #edc949;
+	--sc-7: #b07aa1;
+	--sc-8: #ff9da7;
+	--sc-9: #9c755f;
+	--sc-10: #86bcb6;
+}

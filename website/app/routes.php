@@ -13,6 +13,7 @@ return [
     'GET /privacy' => 'Controllers\Legal->privacy',
     'GET /terms' => 'Controllers\Legal->terms',
     'GET /api-docs' => 'Controllers\ApiDocs->index',
+    'GET /statistics' => 'Controllers\Statistics->index',
     'GET /login' => 'Controllers\Auth->login',
     'GET /dashboard' => 'Controllers\Dashboard->index',
     'GET /buy' => 'Controllers\Credits->index',
