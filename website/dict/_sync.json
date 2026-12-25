@@ -565,12 +565,12 @@
     "nav.statistics": "~2086b21f:5d73b7fd",
     "statistics.unit_minute": "~217f88b4:af58ea4e",
     "statistics.unit_chars": "~4f692430:9169ce26",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:ec747f3f",
+    "pricing.stats_link": "~d29ba7e4:475a1932",
+    "statistics.transcribe_link": "~85d37b91:3451d3c3",
+    "statistics.translate_link": "~bf8bd612:31c6697b",
+    "statistics.pricing_note": "~f5b9dcc3:e2f87ef7",
+    "statistics.pricing_link": "~6269d63e:e8f3cc11"
   },
   "ar": {
     "nav.transcribe": "5a635355:b1b80605",
@@ -1137,12 +1137,12 @@
     "nav.statistics": "~2086b21f:c5eb7bfd",
     "statistics.unit_minute": "~217f88b4:531fa7df",
     "statistics.unit_chars": "~4f692430:05c44b32",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:499ac322",
+    "pricing.stats_link": "~d29ba7e4:c887f287",
+    "statistics.transcribe_link": "~85d37b91:f1ad006a",
+    "statistics.translate_link": "~bf8bd612:631ce13a",
+    "statistics.pricing_note": "~f5b9dcc3:65a611cf",
+    "statistics.pricing_link": "~6269d63e:eb13d5cc"
   },
   "az": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -1709,12 +1709,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:230eae81",
     "statistics.unit_chars": "~4f692430:b7776f1b",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:63013cf2",
+    "pricing.stats_link": "~d29ba7e4:f7f90e66",
+    "statistics.transcribe_link": "~85d37b91:396f4fb4",
+    "statistics.translate_link": "~bf8bd612:85997ec3",
+    "statistics.pricing_note": "~f5b9dcc3:77d80281",
+    "statistics.pricing_link": "~6269d63e:775f5b0a"
   },
   "be": {
     "nav.transcribe": "5a635355:5aef2fc7",
@@ -2281,12 +2281,12 @@
     "nav.statistics": "~2086b21f:bf05dd7e",
     "statistics.unit_minute": "~217f88b4:3d914d9d",
     "statistics.unit_chars": "~4f692430:fcbefa79",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:343f0ac0",
+    "pricing.stats_link": "~d29ba7e4:d9e7b48d",
+    "statistics.transcribe_link": "~85d37b91:ead872a3",
+    "statistics.translate_link": "~bf8bd612:e486c6d7",
+    "statistics.pricing_note": "~f5b9dcc3:5e214c5c",
+    "statistics.pricing_link": "~6269d63e:fd22103c"
   },
   "bg": {
     "nav.transcribe": "5a635355:6ba51fb8",
@@ -2853,12 +2853,12 @@
     "nav.statistics": "~2086b21f:a77d7f6c",
     "statistics.unit_minute": "~217f88b4:13a4eac5",
     "statistics.unit_chars": "~4f692430:bcdb74f3",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:e25b7c00",
+    "pricing.stats_link": "~d29ba7e4:9968a2c9",
+    "statistics.transcribe_link": "~85d37b91:cf58feb0",
+    "statistics.translate_link": "~bf8bd612:6df9860c",
+    "statistics.pricing_note": "~f5b9dcc3:d594fd4b",
+    "statistics.pricing_link": "~6269d63e:6fb374cb"
   },
   "bs": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -3425,12 +3425,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:c5cf5c3d",
     "statistics.unit_chars": "~4f692430:858c45f5",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:ff3cfffc",
+    "pricing.stats_link": "~d29ba7e4:ce32e63f",
+    "statistics.transcribe_link": "~85d37b91:8757a188",
+    "statistics.translate_link": "~bf8bd612:a8b88a38",
+    "statistics.pricing_note": "~f5b9dcc3:00d82008",
+    "statistics.pricing_link": "~6269d63e:2330efe3"
   },
   "ca": {
     "nav.transcribe": "5a635355:b80bf14b",
@@ -3997,12 +3997,12 @@
     "nav.statistics": "~2086b21f:3ba796fc",
     "statistics.unit_minute": "~217f88b4:1e9e0628",
     "statistics.unit_chars": "~4f692430:f4c605fe",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:114eb70a",
+    "pricing.stats_link": "~d29ba7e4:716817d6",
+    "statistics.transcribe_link": "~85d37b91:7782e247",
+    "statistics.translate_link": "~bf8bd612:a430d58b",
+    "statistics.pricing_note": "~f5b9dcc3:285cceb3",
+    "statistics.pricing_link": "~6269d63e:c0b42743"
   },
   "cs": {
     "nav.transcribe": "5a635355:a01b4fee",
@@ -4569,12 +4569,12 @@
     "nav.statistics": "~2086b21f:2218c4a0",
     "statistics.unit_minute": "~217f88b4:c277df12",
     "statistics.unit_chars": "~4f692430:5f47c578",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:2a434221",
+    "pricing.stats_link": "~d29ba7e4:5684e752",
+    "statistics.transcribe_link": "~85d37b91:6c99b174",
+    "statistics.translate_link": "~bf8bd612:588add76",
+    "statistics.pricing_note": "~f5b9dcc3:1a1ccec0",
+    "statistics.pricing_link": "~6269d63e:5c026fbc"
   },
   "da": {
     "nav.transcribe": "5a635355:cacdf1b6",
@@ -5141,12 +5141,12 @@
     "nav.statistics": "~2086b21f:05fbbfe9",
     "statistics.unit_minute": "~217f88b4:b0dab570",
     "statistics.unit_chars": "~4f692430:95552dce",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:4b6b207b",
+    "pricing.stats_link": "~d29ba7e4:8cba9e0a",
+    "statistics.transcribe_link": "~85d37b91:33bde4f3",
+    "statistics.translate_link": "~bf8bd612:a581f7be",
+    "statistics.pricing_note": "~f5b9dcc3:84b751aa",
+    "statistics.pricing_link": "~6269d63e:77e9d2a1"
   },
   "de": {
     "nav.transcribe": "5a635355:961b9778",
@@ -6283,14 +6283,14 @@
     "statistics.target_langs_heading": "~06898c65:c13bbf68",
     "statistics.auto_lang": "~7dbcac72:920caeb2",
     "nav.statistics": "~2086b21f:fd1ed537",
-    "statistics.unit_minute": "~217f88b4:94eb416b",
-    "statistics.unit_chars": "~4f692430:44d4a804",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "statistics.unit_minute": "~217f88b4:bb535d66",
+    "statistics.unit_chars": "~4f692430:acc4683b",
+    "pricing.stats_note": "~9df33395:20d228eb",
+    "pricing.stats_link": "~d29ba7e4:2e6ce69a",
+    "statistics.transcribe_link": "~85d37b91:9b1de642",
+    "statistics.translate_link": "~bf8bd612:2a5ff833",
+    "statistics.pricing_note": "~f5b9dcc3:0efecebb",
+    "statistics.pricing_link": "~6269d63e:ad59e460"
   },
   "es": {
     "nav.transcribe": "5a635355:f5870407",
@@ -6857,12 +6857,12 @@
     "nav.statistics": "~2086b21f:a580d598",
     "statistics.unit_minute": "~217f88b4:68337836",
     "statistics.unit_chars": "~4f692430:b26fd671",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:54873340",
+    "pricing.stats_link": "~d29ba7e4:b871e85d",
+    "statistics.transcribe_link": "~85d37b91:9d8b6d40",
+    "statistics.translate_link": "~bf8bd612:31af3464",
+    "statistics.pricing_note": "~f5b9dcc3:9949920a",
+    "statistics.pricing_link": "~6269d63e:c926415e"
   },
   "et": {
     "nav.transcribe": "5a635355:2eff5b69",
@@ -7429,12 +7429,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:f5edeeb1",
     "statistics.unit_chars": "~4f692430:068d052c",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:628861a8",
+    "pricing.stats_link": "~d29ba7e4:3154f27d",
+    "statistics.transcribe_link": "~85d37b91:1d0ca407",
+    "statistics.translate_link": "~bf8bd612:17fe026d",
+    "statistics.pricing_note": "~f5b9dcc3:89a3e717",
+    "statistics.pricing_link": "~6269d63e:f4b2e031"
   },
   "fa": {
     "nav.transcribe": "5a635355:055b66e5",
@@ -7999,14 +7999,14 @@
     "statistics.target_langs_heading": "~06898c65:bcefb017",
     "statistics.auto_lang": "~7dbcac72:019bfb3e",
     "nav.statistics": "~2086b21f:2932ad57",
-    "statistics.unit_minute": "~217f88b4:49cb6391",
-    "statistics.unit_chars": "~4f692430:caec4700",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "statistics.unit_minute": "~217f88b4:fda787ed",
+    "statistics.unit_chars": "~4f692430:da5443a5",
+    "pricing.stats_note": "~9df33395:b84ec659",
+    "pricing.stats_link": "~d29ba7e4:b46e76a6",
+    "statistics.transcribe_link": "~85d37b91:66052698",
+    "statistics.translate_link": "~bf8bd612:67353631",
+    "statistics.pricing_note": "~f5b9dcc3:db7a93fc",
+    "statistics.pricing_link": "~6269d63e:4340dcf4"
   },
   "fi": {
     "nav.transcribe": "5a635355:5dc1bcf8",
@@ -8573,12 +8573,12 @@
     "nav.statistics": "~2086b21f:bd334566",
     "statistics.unit_minute": "~217f88b4:baf7842c",
     "statistics.unit_chars": "~4f692430:7b246d2b",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:ee1e4a8a",
+    "pricing.stats_link": "~d29ba7e4:dd22fc05",
+    "statistics.transcribe_link": "~85d37b91:27da721d",
+    "statistics.translate_link": "~bf8bd612:dc3e070c",
+    "statistics.pricing_note": "~f5b9dcc3:adc03681",
+    "statistics.pricing_link": "~6269d63e:97346fe2"
   },
   "fr": {
     "nav.transcribe": "5a635355:e54fb391",
@@ -9145,12 +9145,12 @@
     "nav.statistics": "~2086b21f:fdce305a",
     "statistics.unit_minute": "~217f88b4:0a4733fa",
     "statistics.unit_chars": "~4f692430:9e61eaa9",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:f2d9990a",
+    "pricing.stats_link": "~d29ba7e4:21ead724",
+    "statistics.transcribe_link": "~85d37b91:348a917e",
+    "statistics.translate_link": "~bf8bd612:75f975dd",
+    "statistics.pricing_note": "~f5b9dcc3:10623fa4",
+    "statistics.pricing_link": "~6269d63e:a7fccdb3"
   },
   "gl": {
     "nav.transcribe": "5a635355:d28d6a1b",
@@ -9717,12 +9717,12 @@
     "nav.statistics": "~2086b21f:bd290229",
     "statistics.unit_minute": "~217f88b4:68337836",
     "statistics.unit_chars": "~4f692430:b26fd671",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:a482a72c",
+    "pricing.stats_link": "~d29ba7e4:2d4d206f",
+    "statistics.transcribe_link": "~85d37b91:3631f2a5",
+    "statistics.translate_link": "~bf8bd612:0e02b7d7",
+    "statistics.pricing_note": "~f5b9dcc3:bdae6cb8",
+    "statistics.pricing_link": "~6269d63e:f3902639"
   },
   "he": {
     "nav.transcribe": "5a635355:147380b7",
@@ -10289,12 +10289,12 @@
     "nav.statistics": "~2086b21f:413e523a",
     "statistics.unit_minute": "~217f88b4:0b423dfd",
     "statistics.unit_chars": "~4f692430:86bff3d1",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:5ad7ab13",
+    "pricing.stats_link": "~d29ba7e4:c5a2baf5",
+    "statistics.transcribe_link": "~85d37b91:d5fddc18",
+    "statistics.translate_link": "~bf8bd612:57bdbff7",
+    "statistics.pricing_note": "~f5b9dcc3:2a2f42f8",
+    "statistics.pricing_link": "~6269d63e:d8b20b1f"
   },
   "hi": {
     "nav.transcribe": "5a635355:fab2facb",
@@ -10861,12 +10861,12 @@
     "nav.statistics": "~2086b21f:7c11fc2e",
     "statistics.unit_minute": "~217f88b4:172585ea",
     "statistics.unit_chars": "~4f692430:ad069df3",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:ce746fac",
+    "pricing.stats_link": "~d29ba7e4:ff76b6a8",
+    "statistics.transcribe_link": "~85d37b91:525183df",
+    "statistics.translate_link": "~bf8bd612:0236e666",
+    "statistics.pricing_note": "~f5b9dcc3:2953525b",
+    "statistics.pricing_link": "~6269d63e:6379b515"
   },
   "hr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -11433,12 +11433,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:c5cf5c3d",
     "statistics.unit_chars": "~4f692430:858c45f5",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:35878a81",
+    "pricing.stats_link": "~d29ba7e4:074795cd",
+    "statistics.transcribe_link": "~85d37b91:8757a188",
+    "statistics.translate_link": "~bf8bd612:a8b88a38",
+    "statistics.pricing_note": "~f5b9dcc3:d894b592",
+    "statistics.pricing_link": "~6269d63e:2330efe3"
   },
   "hu": {
     "nav.transcribe": "5a635355:cffc65f2",
@@ -12005,12 +12005,12 @@
     "nav.statistics": "~2086b21f:eb2fcca8",
     "statistics.unit_minute": "~217f88b4:4a5400eb",
     "statistics.unit_chars": "~4f692430:aef73dc8",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:72638282",
+    "pricing.stats_link": "~d29ba7e4:49bbbb24",
+    "statistics.transcribe_link": "~85d37b91:f08d3bb6",
+    "statistics.translate_link": "~bf8bd612:3b3b762c",
+    "statistics.pricing_note": "~f5b9dcc3:89c24914",
+    "statistics.pricing_link": "~6269d63e:b5d6c092"
   },
   "id": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -12577,12 +12577,12 @@
     "nav.statistics": "~2086b21f:05fbbfe9",
     "statistics.unit_minute": "~217f88b4:697cf340",
     "statistics.unit_chars": "~4f692430:6607e6b4",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:fdc5974a",
+    "pricing.stats_link": "~d29ba7e4:d7721334",
+    "statistics.transcribe_link": "~85d37b91:c20c9c91",
+    "statistics.translate_link": "~bf8bd612:ea1a0ffa",
+    "statistics.pricing_note": "~f5b9dcc3:3b415160",
+    "statistics.pricing_link": "~6269d63e:b8e03057"
   },
   "is": {
     "nav.transcribe": "5a635355:35945ea1",
@@ -13147,14 +13147,14 @@
     "statistics.target_langs_heading": "~06898c65:43f22912",
     "statistics.auto_lang": "~7dbcac72:b73d275a",
     "nav.statistics": "~2086b21f:566aa6b2",
-    "statistics.unit_minute": "~217f88b4:ffd7166f",
-    "statistics.unit_chars": "~4f692430:9c31a1e3",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "statistics.unit_minute": "~217f88b4:a98988ad",
+    "statistics.unit_chars": "~4f692430:8d48ff53",
+    "pricing.stats_note": "~9df33395:1994f48a",
+    "pricing.stats_link": "~d29ba7e4:3c617644",
+    "statistics.transcribe_link": "~85d37b91:f99b1b3b",
+    "statistics.translate_link": "~bf8bd612:410537d8",
+    "statistics.pricing_note": "~f5b9dcc3:d21dfa2c",
+    "statistics.pricing_link": "~6269d63e:4a8432b9"
   },
   "it": {
     "nav.transcribe": "5a635355:b2df9b47",
@@ -13721,12 +13721,12 @@
     "nav.statistics": "~2086b21f:bb130ec6",
     "statistics.unit_minute": "~217f88b4:0ad9d794",
     "statistics.unit_chars": "~4f692430:81b410b8",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:9dd82c5a",
+    "pricing.stats_link": "~d29ba7e4:7ba78ebf",
+    "statistics.transcribe_link": "~85d37b91:88f49f03",
+    "statistics.translate_link": "~bf8bd612:c376908a",
+    "statistics.pricing_note": "~f5b9dcc3:d646f691",
+    "statistics.pricing_link": "~6269d63e:1f17a233"
   },
   "ja": {
     "nav.transcribe": "5a635355:6b12500f",
@@ -14293,12 +14293,12 @@
     "nav.statistics": "~2086b21f:baa4b36d",
     "statistics.unit_minute": "~217f88b4:d807830f",
     "statistics.unit_chars": "~4f692430:cfc9bc41",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:c85415a2",
+    "pricing.stats_link": "~d29ba7e4:6ec77e2b",
+    "statistics.transcribe_link": "~85d37b91:4a6f24d1",
+    "statistics.translate_link": "~bf8bd612:83619ac6",
+    "statistics.pricing_note": "~f5b9dcc3:5fc27bbc",
+    "statistics.pricing_link": "~6269d63e:9fb02841"
   },
   "ko": {
     "nav.transcribe": "5a635355:a92a51de",
@@ -14865,12 +14865,12 @@
     "nav.statistics": "~2086b21f:4938fae0",
     "statistics.unit_minute": "~217f88b4:bb80daed",
     "statistics.unit_chars": "~4f692430:46433d83",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:c9f4ace4",
+    "pricing.stats_link": "~d29ba7e4:e09f7a40",
+    "statistics.transcribe_link": "~85d37b91:ed5ea7d6",
+    "statistics.translate_link": "~bf8bd612:f19ec94f",
+    "statistics.pricing_note": "~f5b9dcc3:32cf0275",
+    "statistics.pricing_link": "~6269d63e:195b41b7"
   },
   "lt": {
     "nav.transcribe": "5a635355:4c705747",
@@ -15437,12 +15437,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:673642ba",
     "statistics.unit_chars": "~4f692430:eab5ac86",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:7c965322",
+    "pricing.stats_link": "~d29ba7e4:c431dce4",
+    "statistics.transcribe_link": "~85d37b91:fb8bfa5f",
+    "statistics.translate_link": "~bf8bd612:c03a9d6c",
+    "statistics.pricing_note": "~f5b9dcc3:b054345d",
+    "statistics.pricing_link": "~6269d63e:012fe9fb"
   },
   "lv": {
     "nav.transcribe": "5a635355:edf0886c",
@@ -16009,12 +16009,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:4d1bc8af",
     "statistics.unit_chars": "~4f692430:7a677cde",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:a2483c5a",
+    "pricing.stats_link": "~d29ba7e4:987b9646",
+    "statistics.transcribe_link": "~85d37b91:dbc5b088",
+    "statistics.translate_link": "~bf8bd612:68a922b2",
+    "statistics.pricing_note": "~f5b9dcc3:89b7409f",
+    "statistics.pricing_link": "~6269d63e:ffdf0639"
   },
   "mk": {
     "nav.transcribe": "5a635355:564e8198",
@@ -16581,12 +16581,12 @@
     "nav.statistics": "~2086b21f:a77d7f6c",
     "statistics.unit_minute": "~217f88b4:57b05656",
     "statistics.unit_chars": "~4f692430:823672ff",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:9183651a",
+    "pricing.stats_link": "~d29ba7e4:c631ddb4",
+    "statistics.transcribe_link": "~85d37b91:42cbd52c",
+    "statistics.translate_link": "~bf8bd612:1c1047cd",
+    "statistics.pricing_note": "~f5b9dcc3:4eff6d6b",
+    "statistics.pricing_link": "~6269d63e:819e433a"
   },
   "ms": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -17153,12 +17153,12 @@
     "nav.statistics": "~2086b21f:05fbbfe9",
     "statistics.unit_minute": "~217f88b4:7063384e",
     "statistics.unit_chars": "~4f692430:23b0b355",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:2ec23a72",
+    "pricing.stats_link": "~d29ba7e4:6e3d195d",
+    "statistics.transcribe_link": "~85d37b91:350f0fb9",
+    "statistics.translate_link": "~bf8bd612:8f9a1cc6",
+    "statistics.pricing_note": "~f5b9dcc3:12fa91b0",
+    "statistics.pricing_link": "~6269d63e:b8e03057"
   },
   "nl": {
     "nav.transcribe": "5a635355:93a4aac0",
@@ -17725,12 +17725,12 @@
     "nav.statistics": "~2086b21f:45a7c782",
     "statistics.unit_minute": "~217f88b4:ce4fb9c6",
     "statistics.unit_chars": "~4f692430:0f84d461",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:8718eecd",
+    "pricing.stats_link": "~d29ba7e4:1064a7f7",
+    "statistics.transcribe_link": "~85d37b91:13d2b5b6",
+    "statistics.translate_link": "~bf8bd612:31c6697b",
+    "statistics.pricing_note": "~f5b9dcc3:0acc05e3",
+    "statistics.pricing_link": "~6269d63e:1e255f93"
   },
   "no": {
     "nav.transcribe": "5a635355:09eff679",
@@ -18297,12 +18297,12 @@
     "nav.statistics": "~2086b21f:46cd4af5",
     "statistics.unit_minute": "~217f88b4:2861d44e",
     "statistics.unit_chars": "~4f692430:326282d1",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:1e93f848",
+    "pricing.stats_link": "~d29ba7e4:d08fd5a1",
+    "statistics.transcribe_link": "~85d37b91:657facfb",
+    "statistics.translate_link": "~bf8bd612:0ce39a36",
+    "statistics.pricing_note": "~f5b9dcc3:fa459f02",
+    "statistics.pricing_link": "~6269d63e:77e9d2a1"
   },
   "pl": {
     "nav.transcribe": "5a635355:01cb3b08",
@@ -18869,12 +18869,12 @@
     "nav.statistics": "~2086b21f:a748407e",
     "statistics.unit_minute": "~217f88b4:4e4df469",
     "statistics.unit_chars": "~4f692430:721ebc7b",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:c2c2f1f5",
+    "pricing.stats_link": "~d29ba7e4:5b69c9ee",
+    "statistics.transcribe_link": "~85d37b91:d480473f",
+    "statistics.translate_link": "~bf8bd612:6103790d",
+    "statistics.pricing_note": "~f5b9dcc3:21ce9f79",
+    "statistics.pricing_link": "~6269d63e:e8fbcd3e"
   },
   "pt-br": {
     "nav.transcribe": "5a635355:21d62062",
@@ -19441,12 +19441,12 @@
     "nav.statistics": "~2086b21f:bd290229",
     "statistics.unit_minute": "~217f88b4:68337836",
     "statistics.unit_chars": "~4f692430:b26fd671",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:735a3678",
+    "pricing.stats_link": "~d29ba7e4:d8b903f3",
+    "statistics.transcribe_link": "~85d37b91:adb300a9",
+    "statistics.translate_link": "~bf8bd612:824d1d57",
+    "statistics.pricing_note": "~f5b9dcc3:9ea8976a",
+    "statistics.pricing_link": "~6269d63e:0dd16e88"
   },
   "pt": {
     "nav.transcribe": "5a635355:21d62062",
@@ -20013,12 +20013,12 @@
     "nav.statistics": "~2086b21f:bd290229",
     "statistics.unit_minute": "~217f88b4:68337836",
     "statistics.unit_chars": "~4f692430:b26fd671",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:fb06852d",
+    "pricing.stats_link": "~d29ba7e4:156388f8",
+    "statistics.transcribe_link": "~85d37b91:adb300a9",
+    "statistics.translate_link": "~bf8bd612:824d1d57",
+    "statistics.pricing_note": "~f5b9dcc3:bdae6cb8",
+    "statistics.pricing_link": "~6269d63e:0dd16e88"
   },
   "ro": {
     "nav.transcribe": "5a635355:11c9880e",
@@ -20585,12 +20585,12 @@
     "nav.statistics": "~2086b21f:fa792e3d",
     "statistics.unit_minute": "~217f88b4:f8e923f5",
     "statistics.unit_chars": "~4f692430:601fbf9a",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:0922f08b",
+    "pricing.stats_link": "~d29ba7e4:d3e1a853",
+    "statistics.transcribe_link": "~85d37b91:89f1f87e",
+    "statistics.translate_link": "~bf8bd612:6ac2ea31",
+    "statistics.pricing_note": "~f5b9dcc3:448e1510",
+    "statistics.pricing_link": "~6269d63e:51f59e10"
   },
   "ru": {
     "nav.transcribe": "5a635355:5c6bed70",
@@ -21157,12 +21157,12 @@
     "nav.statistics": "~2086b21f:a77d7f6c",
     "statistics.unit_minute": "~217f88b4:d96b92a2",
     "statistics.unit_chars": "~4f692430:302b50a8",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:777a0d81",
+    "pricing.stats_link": "~d29ba7e4:b73343fc",
+    "statistics.transcribe_link": "~85d37b91:c1bc76de",
+    "statistics.translate_link": "~bf8bd612:1e4a587e",
+    "statistics.pricing_note": "~f5b9dcc3:7730f5a6",
+    "statistics.pricing_link": "~6269d63e:6a4f50f4"
   },
   "sk": {
     "nav.transcribe": "5a635355:2aca54f9",
@@ -21729,12 +21729,12 @@
     "nav.statistics": "~2086b21f:05839c69",
     "statistics.unit_minute": "~217f88b4:3a02cf8e",
     "statistics.unit_chars": "~4f692430:6729e767",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:5f6a167a",
+    "pricing.stats_link": "~d29ba7e4:4c598ba2",
+    "statistics.transcribe_link": "~85d37b91:353f29ed",
+    "statistics.translate_link": "~bf8bd612:f9be1821",
+    "statistics.pricing_note": "~f5b9dcc3:73a52522",
+    "statistics.pricing_link": "~6269d63e:bf3bd29f"
   },
   "sl": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -22301,12 +22301,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:be5f6732",
     "statistics.unit_chars": "~4f692430:2bfab8af",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:0ca9f5f6",
+    "pricing.stats_link": "~d29ba7e4:39db46b7",
+    "statistics.transcribe_link": "~85d37b91:2c5caced",
+    "statistics.translate_link": "~bf8bd612:8a55b58e",
+    "statistics.pricing_note": "~f5b9dcc3:ac4e2d4f",
+    "statistics.pricing_link": "~6269d63e:96faaa94"
   },
   "sq": {
     "nav.transcribe": "5a635355:d9d47a64",
@@ -22873,12 +22873,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:e87ca722",
     "statistics.unit_chars": "~4f692430:c9151bb5",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:e492a6a6",
+    "pricing.stats_link": "~d29ba7e4:106399f3",
+    "statistics.transcribe_link": "~85d37b91:a7536f15",
+    "statistics.translate_link": "~bf8bd612:d7c033bd",
+    "statistics.pricing_note": "~f5b9dcc3:b6c22b54",
+    "statistics.pricing_link": "~6269d63e:cad8e41f"
   },
   "sr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -23445,12 +23445,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:7b6ec032",
     "statistics.unit_chars": "~4f692430:858c45f5",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:fb92d6c6",
+    "pricing.stats_link": "~d29ba7e4:10889771",
+    "statistics.transcribe_link": "~85d37b91:8757a188",
+    "statistics.translate_link": "~bf8bd612:291f40ac",
+    "statistics.pricing_note": "~f5b9dcc3:ada417c0",
+    "statistics.pricing_link": "~6269d63e:39d8c27e"
   },
   "sv": {
     "nav.transcribe": "5a635355:4d1376a8",
@@ -24017,12 +24017,12 @@
     "nav.statistics": "~2086b21f:05fbbfe9",
     "statistics.unit_minute": "~217f88b4:d4808bb7",
     "statistics.unit_chars": "~4f692430:7c0fdef3",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:0086dab0",
+    "pricing.stats_link": "~d29ba7e4:86fbd5d5",
+    "statistics.transcribe_link": "~85d37b91:c94b6fa3",
+    "statistics.translate_link": "~bf8bd612:9e0aede6",
+    "statistics.pricing_note": "~f5b9dcc3:b5002a3d",
+    "statistics.pricing_link": "~6269d63e:94eb2692"
   },
   "th": {
     "nav.transcribe": "5a635355:af3162a8",
@@ -24589,12 +24589,12 @@
     "nav.statistics": "~2086b21f:b1a5ef23",
     "statistics.unit_minute": "~217f88b4:b389254c",
     "statistics.unit_chars": "~4f692430:f5f1715e",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:12462432",
+    "pricing.stats_link": "~d29ba7e4:5e1e3f1d",
+    "statistics.transcribe_link": "~85d37b91:2b23d950",
+    "statistics.translate_link": "~bf8bd612:3f0133bf",
+    "statistics.pricing_note": "~f5b9dcc3:319a7256",
+    "statistics.pricing_link": "~6269d63e:e0c2596a"
   },
   "tl": {
     "nav.transcribe": "5a635355:ad768aa2",
@@ -25159,14 +25159,14 @@
     "statistics.target_langs_heading": "~06898c65:94b1d079",
     "statistics.auto_lang": "~7dbcac72:8f9f595a",
     "nav.statistics": "~2086b21f:54665f9d",
-    "statistics.unit_minute": "~217f88b4:b7b7baba",
-    "statistics.unit_chars": "~4f692430:ddc0a7b1",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "statistics.unit_minute": "~217f88b4:1904476f",
+    "statistics.unit_chars": "~4f692430:d8926014",
+    "pricing.stats_note": "~9df33395:eaf0f114",
+    "pricing.stats_link": "~d29ba7e4:eeeaebcc",
+    "statistics.transcribe_link": "~85d37b91:74ef383b",
+    "statistics.translate_link": "~bf8bd612:0f178e4d",
+    "statistics.pricing_note": "~f5b9dcc3:dec3c4ae",
+    "statistics.pricing_link": "~6269d63e:2fa0bd9c"
   },
   "tr": {
     "nav.transcribe": "5a635355:641d4475",
@@ -25733,12 +25733,12 @@
     "nav.statistics": "~2086b21f:00df100f",
     "statistics.unit_minute": "~217f88b4:f5aa7193",
     "statistics.unit_chars": "~4f692430:9977ef73",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:62d5af7b",
+    "pricing.stats_link": "~d29ba7e4:9b75100d",
+    "statistics.transcribe_link": "~85d37b91:3095f6ff",
+    "statistics.translate_link": "~bf8bd612:518b6d14",
+    "statistics.pricing_note": "~f5b9dcc3:de14263e",
+    "statistics.pricing_link": "~6269d63e:3f0d5187"
   },
   "uk": {
     "nav.transcribe": "5a635355:fe0bb86a",
@@ -26305,12 +26305,12 @@
     "nav.statistics": "~2086b21f:a77d7f6c",
     "statistics.unit_minute": "~217f88b4:5bb4351b",
     "statistics.unit_chars": "~4f692430:801c5033",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:0c91b353",
+    "pricing.stats_link": "~d29ba7e4:d5cf00a2",
+    "statistics.transcribe_link": "~85d37b91:5c3d4968",
+    "statistics.translate_link": "~bf8bd612:33fdd5c2",
+    "statistics.pricing_note": "~f5b9dcc3:f50f362b",
+    "statistics.pricing_link": "~6269d63e:e332f737"
   },
   "ur": {
     "nav.transcribe": "5a635355:c2cc23eb",
@@ -26877,12 +26877,12 @@
     "nav.statistics": "~2086b21f:b646b697",
     "statistics.unit_minute": "~217f88b4:8d1069e4",
     "statistics.unit_chars": "~4f692430:589a0459",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:2a3f3903",
+    "pricing.stats_link": "~d29ba7e4:8aad5599",
+    "statistics.transcribe_link": "~85d37b91:5f069a29",
+    "statistics.translate_link": "~bf8bd612:45b44c71",
+    "statistics.pricing_note": "~f5b9dcc3:8f10868c",
+    "statistics.pricing_link": "~6269d63e:6d3d3ef7"
   },
   "uz": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -27449,12 +27449,12 @@
     "nav.statistics": "~2086b21f:d6baaa2a",
     "statistics.unit_minute": "~217f88b4:3000ee10",
     "statistics.unit_chars": "~4f692430:964e9a3b",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:48c9d94f",
+    "pricing.stats_link": "~d29ba7e4:84a604a2",
+    "statistics.transcribe_link": "~85d37b91:1dc49316",
+    "statistics.translate_link": "~bf8bd612:5f4225e5",
+    "statistics.pricing_note": "~f5b9dcc3:14ab665b",
+    "statistics.pricing_link": "~6269d63e:82a16de7"
   },
   "vi": {
     "nav.transcribe": "5a635355:fae02892",
@@ -28021,12 +28021,12 @@
     "nav.statistics": "~2086b21f:adf1a773",
     "statistics.unit_minute": "~217f88b4:f759fc96",
     "statistics.unit_chars": "~4f692430:d456ef28",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:e08a1229",
+    "pricing.stats_link": "~d29ba7e4:74ccef71",
+    "statistics.transcribe_link": "~85d37b91:3447eaed",
+    "statistics.translate_link": "~bf8bd612:3b783a70",
+    "statistics.pricing_note": "~f5b9dcc3:9771c0c8",
+    "statistics.pricing_link": "~6269d63e:8ac6114b"
   },
   "zh-cn": {
     "nav.transcribe": "5a635355:bb7cf68e",
@@ -28593,12 +28593,12 @@
     "nav.statistics": "~2086b21f:ca8ffc39",
     "statistics.unit_minute": "~217f88b4:9ab62118",
     "statistics.unit_chars": "~4f692430:9cd0843c",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:90eb67db",
+    "pricing.stats_link": "~d29ba7e4:13c56071",
+    "statistics.transcribe_link": "~85d37b91:53089ef9",
+    "statistics.translate_link": "~bf8bd612:f713460a",
+    "statistics.pricing_note": "~f5b9dcc3:b0d9400f",
+    "statistics.pricing_link": "~6269d63e:a6a4b0f2"
   },
   "zh-tw": {
     "nav.transcribe": "5a635355:ff7799bf",
@@ -29165,11 +29165,11 @@
     "nav.statistics": "~2086b21f:baa4b36d",
     "statistics.unit_minute": "~217f88b4:9023db90",
     "statistics.unit_chars": "~4f692430:214e1f1c",
-    "pricing.stats_note": "9df33395:9df33395",
-    "pricing.stats_link": "d29ba7e4:d29ba7e4",
-    "statistics.transcribe_link": "85d37b91:85d37b91",
-    "statistics.translate_link": "bf8bd612:bf8bd612",
-    "statistics.pricing_note": "f5b9dcc3:f5b9dcc3",
-    "statistics.pricing_link": "6269d63e:6269d63e"
+    "pricing.stats_note": "~9df33395:9dfa1338",
+    "pricing.stats_link": "~d29ba7e4:5694a77e",
+    "statistics.transcribe_link": "~85d37b91:b593d76d",
+    "statistics.translate_link": "~bf8bd612:9aee675b",
+    "statistics.pricing_note": "~f5b9dcc3:deee4a41",
+    "statistics.pricing_link": "~6269d63e:638af800"
   }
 }

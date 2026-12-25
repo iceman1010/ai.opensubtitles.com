@@ -128,12 +128,10 @@
 			name.title = id;
 			li.appendChild(name);
 			const cost = costSuffix(list.kind, row[list.valueKey]);
-			if (cost) {
-				const costSpan = document.createElement('span');
-				costSpan.className = 'legend-cost';
-				costSpan.textContent = cost;
-				li.appendChild(costSpan);
-			}
+			const costSpan = document.createElement('span');
+			costSpan.className = 'legend-cost';
+			costSpan.textContent = cost || '';
+			li.appendChild(costSpan);
 			const share = document.createElement('span');
 			share.className = 'legend-share';
 			share.textContent = fmt(row.share);
@@ -141,6 +139,8 @@
 			list.legend.appendChild(li);
 		});
 		svg.removeAttribute('hidden');
+		const wrap = svg.closest('.donut-wrap');
+		if (wrap) wrap.removeAttribute('hidden');
 	}
 
 	function renderBars(ul, rows) {

@@ -11,7 +11,7 @@
 				<p class="stats-unit">{{ @statistics.unit_minute }}</p>
 				<div class="donut-box">
 					<svg id="donut-transcribe" class="donut" viewBox="0 0 42 42" aria-hidden="true"{{ @donut_transcription ? '' : ' hidden' }}><repeat group="{{ @donut_transcription }}" value="{{ @row }}"><circle cx="21" cy="21" r="15.9155" style="stroke:{{ @row.color }}" stroke-dasharray="{{ @row.dasharray }}" stroke-dashoffset="{{ @row.dashoffset }}"/></repeat></svg>
-					<ul id="legend-transcribe" class="stats-legend"><repeat group="{{ @donut_transcription }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><check if="{{ @row.cost }}"><span class="legend-cost">{{ @row.cost | esc }}</span></check><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
+					<ul id="legend-transcribe" class="stats-legend"><repeat group="{{ @donut_transcription }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><span class="legend-cost">{{ @row.cost | esc }}</span><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
 				</div>
 			</div>
 			<div class="card stats-card"{{ @bars_transcription_langs ? '' : ' hidden' }}>
@@ -25,12 +25,12 @@
 	<section class="stats-group">
 		<h2 class="stats-group-title">{{ @statistics.group_translation }}</h2>
 		<div class="stats-grid">
-			<div class="card stats-card stats-card-wide"{{ @donut_translation ? '' : ' hidden' }}>
+			<div class="card stats-card stats-card-wide stats-card-translate"{{ @donut_translation ? '' : ' hidden' }}>
 				<h3>{{ @statistics.models_heading }}</h3>
 				<p class="stats-unit">{{ @statistics.unit_chars }}</p>
 				<div class="donut-box">
-					<svg id="donut-translate" class="donut" viewBox="0 0 42 42" aria-hidden="true"{{ @donut_translation ? '' : ' hidden' }}><repeat group="{{ @donut_translation }}" value="{{ @row }}"><circle cx="21" cy="21" r="15.9155" style="stroke:{{ @row.color }}" stroke-dasharray="{{ @row.dasharray }}" stroke-dashoffset="{{ @row.dashoffset }}"/></repeat></svg>
-					<ul id="legend-translate" class="stats-legend"><repeat group="{{ @donut_translation }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><check if="{{ @row.cost }}"><span class="legend-cost">{{ @row.cost | esc }}</span></check><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
+					<div class="donut-wrap"{{ @donut_translation ? '' : ' hidden' }}><svg id="donut-translate" class="donut" viewBox="0 0 42 42" aria-hidden="true"><repeat group="{{ @donut_translation }}" value="{{ @row }}"><circle cx="21" cy="21" r="15.9155" style="stroke:{{ @row.color }}" stroke-dasharray="{{ @row.dasharray }}" stroke-dashoffset="{{ @row.dashoffset }}"/></repeat></svg></div>
+					<ul id="legend-translate" class="stats-legend"><repeat group="{{ @donut_translation }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><span class="legend-cost">{{ @row.cost | esc }}</span><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
 				</div>
 			</div>
 			<div class="card stats-card"{{ @bars_source_langs ? '' : ' hidden' }}>
@@ -51,7 +51,7 @@
 			<div class="card stats-card stats-card-wide"{{ @donut_clients ? '' : ' hidden' }}>
 				<div class="donut-box">
 					<svg id="donut-clients" class="donut" viewBox="0 0 42 42" aria-hidden="true"{{ @donut_clients ? '' : ' hidden' }}><repeat group="{{ @donut_clients }}" value="{{ @row }}"><circle cx="21" cy="21" r="15.9155" style="stroke:{{ @row.color }}" stroke-dasharray="{{ @row.dasharray }}" stroke-dashoffset="{{ @row.dashoffset }}"/></repeat></svg>
-					<ul id="legend-clients" class="stats-legend"><repeat group="{{ @donut_clients }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
+					<ul id="legend-clients" class="stats-legend"><repeat group="{{ @donut_clients }}" value="{{ @row }}"><li><span class="legend-dot" style="background:{{ @row.color }}"></span><span title="{{ @row.id | esc }}">{{ @row.name | esc }}</span><span class="legend-cost"></span><span class="legend-share">{{ @row.share_fmt | esc }}</span></li></repeat></ul>
 				</div>
 			</div>
 		</div>
