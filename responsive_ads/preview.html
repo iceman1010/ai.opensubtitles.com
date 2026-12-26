@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>responsive_ads preview</title>
+<style>
+	:root { color-scheme: light dark; }
+	body {
+		margin: 0; padding: 32px;
+		font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+		background: #fafaf7; color: #111418;
+	}
+	html[data-theme="dark"] body { background: #101216; color: #eceae4; }
+	h1 { font-size: 20px; margin: 0 0 4px; }
+	p.lead { margin: 0 0 24px; color: inherit; opacity: .7; font-size: 14px; }
+	button {
+		margin-bottom: 32px; padding: 8px 14px; border-radius: 999px;
+		border: 1px solid currentColor; background: none; color: inherit;
+		font: 600 13px/1 system-ui, sans-serif; cursor: pointer;
+	}
+	.slot { margin: 0 0 28px; }
+	.slot-label { font-size: 12px; opacity: .65; margin: 0 0 6px; }
+	.target { box-sizing: border-box; border: 1px dashed currentColor; opacity: 1; }
+</style>
+</head>
+<body>
+<h1>responsive_ads preview</h1>
+<p class="lead">Dashed boxes are the publisher's target divs. The theme button mimics the site's html data-theme toggle.</p>
+<button id="theme-toggle" type="button">Toggle page theme</button>
+
+<div class="slot">
+	<p class="slot-label">728 &times; 90 &mdash; the approved size, fixed height &rarr; full tier</p>
+	<div class="target" id="s1" style="width:728px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s1"></script>
+
+<div class="slot">
+	<p class="slot-label">728 wide, auto height &rarr; full tier, height from content</p>
+	<div class="target" id="s2" style="width:728px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s2"></script>
+
+<div class="slot">
+	<p class="slot-label">560 &times; 90 &rarr; full tier still fits</p>
+	<div class="target" id="s3" style="width:560px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s3"></script>
+
+<div class="slot">
+	<p class="slot-label">460 &times; 64 &rarr; mid tier (brand dropped)</p>
+	<div class="target" id="s4" style="width:460px;height:64px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s4"></script>
+
+<div class="slot">
+	<p class="slot-label">360 &times; 90 &rarr; mid tier (text wraps)</p>
+	<div class="target" id="s5" style="width:360px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s5"></script>
+
+<div class="slot">
+	<p class="slot-label">300 &times; 50 &rarr; compact tier (tight padding)</p>
+	<div class="target" id="s6" style="width:300px;height:50px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s6"></script>
+
+<div class="slot">
+	<p class="slot-label">220 &times; 90 &rarr; minimal tier, at the current floor</p>
+	<div class="target" id="s7" style="width:220px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s7"></script>
+
+<div class="slot">
+	<p class="slot-label">160 &times; 90 &rarr; below the floor &rarr; stays empty</p>
+	<div class="target" id="s8" style="width:160px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s8"></script>
+
+<div class="slot">
+	<p class="slot-label">728 &times; 48 &rarr; height-driven step-down to compact</p>
+	<div class="target" id="s9" style="width:728px;height:48px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s9"></script>
+
+<div class="slot">
+	<p class="slot-label">728 &times; 90, data-aios-ad-theme="dark" &rarr; dark regardless of page</p>
+	<div class="target" id="s10" style="width:728px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s10" data-aios-ad-theme="dark"></script>
+
+<div class="slot">
+	<p class="slot-label">728 &times; 90, data-aios-ad-lang="de" &rarr; German regardless of browser</p>
+	<div class="target" id="s11" style="width:728px;height:90px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s11" data-aios-ad-lang="de"></script>
+
+<div class="slot">
+	<p class="slot-label">160 &times; 600 skyscraper &rarr; portrait layout</p>
+	<div class="target" id="s12" style="width:160px;height:600px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s12"></script>
+
+<div class="slot">
+	<p class="slot-label">300 &times; 250 rectangle &rarr; horizontal, brand stacked when tight</p>
+	<div class="target" id="s13" style="width:300px;height:250px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s13"></script>
+
+<div class="slot">
+	<p class="slot-label">300 &times; 600 half-page &rarr; portrait layout</p>
+	<div class="target" id="s14" style="width:300px;height:600px"></div>
+</div>
+<script async src="embed.js" data-aios-ad-target="s14"></script>
+
+<script>
+	document.getElementById('theme-toggle').addEventListener('click', function () {
+		var html = document.documentElement;
+		html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+	});
+</script>
+</body>
+</html>

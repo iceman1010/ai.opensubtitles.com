@@ -1,0 +1,17 @@
+{
+	"brand": "ai.opensubtitles.com",
+	"logo": "https://ai.opensubtitles.com/assets/img/logo-64.png",
+	"url": "https://ai.opensubtitles.com/",
+	"languages": {
+		"en": {
+			"title": "AI subtitles in seconds",
+			"text": "Translate, transcribe and sync subtitles with AI.",
+			"cta": "Try it now"
+		},
+		"de": {
+			"title": "KI-Untertitel in Sekunden",
+			"text": "Untertitel per KI übersetzen, transkribieren und synchronisieren.",
+			"cta": "Jetzt ausprobieren"
+		}
+	}
+}
