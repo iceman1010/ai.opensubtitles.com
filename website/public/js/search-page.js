@@ -1,6 +1,6 @@
 (function () {
 	const state = {
-		mode: 'subtitles',
+		mode: 'features',
 		page: 1,
 		totalPages: 1,
 		totalCount: 0,
@@ -91,7 +91,6 @@
 			const fd = a.feature_details || {};
 			const file = (a.files && a.files[0]) || {};
 			const imdbId = fd.imdb_id;
-			const typeIcon = fd.feature_type === 'Movie' ? '#icon-tag' : '#icon-languages';
 			const onDemand = a.uploader && a.uploader.name === i18n.on_demand_uploader;
 			const size = formatSize(file.file_name);
 			const uploaded = formatDate(a.upload_date);
@@ -105,7 +104,6 @@
 			card.querySelector('[data-slot="poster"]').replaceWith(poster);
 
 			const h3 = card.querySelector('h3');
-			h3.querySelector('use').setAttribute('href', typeIcon);
 			h3.appendChild(document.createTextNode(fd.title || a.release || '?'));
 			if (fd.year) {
 				h3.appendChild(document.createTextNode(' '));
@@ -283,6 +281,13 @@
 		if (location.search !== qs) history.replaceState(null, '', target);
 	}
 
+	function syncModeUrl() {
+		const p = new URLSearchParams(location.search);
+		p.set('mode', state.mode);
+		const qs = p.toString();
+		if (location.search !== '?' + qs) history.replaceState(null, '', location.pathname + '?' + qs);
+	}
+
 	async function runSearch() {
 		const params = buildParams();
 		if (!params.query && !params.imdb_id && !params.parent_imdb_id) return;
@@ -379,6 +384,7 @@
 		el('search-language').closest('label').hidden = mode === 'features';
 		el('search-results').hidden = true;
 		qsa('.pagination').forEach((pag) => { pag.hidden = true; });
+		syncModeUrl();
 	}
 
 	function prefersReducedMotion() {

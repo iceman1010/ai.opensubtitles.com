@@ -103,7 +103,6 @@
 		const fd = a.feature_details || {};
 		const file = (a.files && a.files[0]) || {};
 		const imdbId = fd.imdb_id;
-		const typeIcon = fd.feature_type === 'Movie' ? '#icon-tag' : '#icon-languages';
 		const onDemand = a.uploader && a.uploader.name === i18n.on_demand_uploader;
 		const size = formatSize(file.file_name);
 		const uploaded = formatDate(a.upload_date);
@@ -114,7 +113,6 @@
 		frag.querySelector('[data-slot="poster"]').replaceWith(poster);
 
 		const h2 = frag.querySelector('h2');
-		h2.querySelector('use').setAttribute('href', typeIcon);
 		h2.appendChild(document.createTextNode(fd.title || a.release || '?'));
 		if (fd.year) {
 			h2.appendChild(document.createTextNode(' '));

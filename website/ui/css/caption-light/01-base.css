@@ -182,9 +182,9 @@ progress {
 }
 
 
-.seg-btn[aria-selected="true"] {
-	background: var(--accent);
-	color: var(--accent-ink);
+.seg-btn[aria-pressed="true"] {
+	color: var(--accent);
+	font-weight: 600;
 }
 
 

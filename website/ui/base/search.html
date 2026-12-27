@@ -5,16 +5,16 @@
 <section class="search-page">
 	<div class="card search-card">
 		<div class="seg" role="group" aria-label="{{ @search.mode_label }}">
-			<button id="tab-subtitles" class="seg-btn" type="button" aria-pressed="true">{{ @search.tab_subtitles }}</button>
-			<button id="tab-features" class="seg-btn" type="button" aria-pressed="false">{{ @search.tab_features }}</button>
+			<button id="tab-subtitles" class="seg-btn" type="button" aria-pressed="false">{{ @search.tab_subtitles }}</button>
+			<button id="tab-features" class="seg-btn" type="button" aria-pressed="true">{{ @search.tab_features }}</button>
 		</div>
 		<form id="search-form" data-imdb-prefill="{{ @search_imdb_prefill }}" data-imdb-kind="{{ @search_imdb_kind }}">
 			<div class="search-row">
-				<input type="search" id="search-query" placeholder="{{ @search.placeholder_subtitles }}" aria-label="{{ @search.placeholder_subtitles }}" autocomplete="off" dir="auto">
+				<input type="search" id="search-query" placeholder="{{ @search.placeholder_features }}" aria-label="{{ @search.placeholder_features }}" autocomplete="off" dir="auto">
 				<button id="search-submit" class="btn btn-primary" type="submit"><svg class="btn-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="btn-label">{{ @search.submit }}</span></button>
 			</div>
 			<div class="search-filters">
-				<label>{{ @search.language }}<select id="search-language"></select></label>
+				<label hidden>{{ @search.language }}<select id="search-language"></select></label>
 				<label>{{ @search.type }}<select id="search-type">
 					<option value="">{{ @search.type_all }}</option>
 					<option value="movie">{{ @search.type_movie }}</option>
@@ -93,7 +93,7 @@
 		<div data-slot="poster"></div>
 		<div class="feature-body">
 			<div class="sub-card-head">
-				<h3 dir="auto"><svg class="btn-icon" aria-hidden="true"><use href=""></use></svg> </h3>
+				<h3 dir="auto"></h3>
 				<span data-slot="lang-badge"></span>
 			</div>
 			<p class="sub-release" dir="auto" data-slot="release"></p>
