@@ -73,8 +73,8 @@
 		}
 		return {
 			h: h,
-			sMin: Math.max(10, Math.min(80, baseS - 45)),
-			sRange: 30,
+			sMin: Math.max(10, Math.min(80, baseS - 30)),
+			sRange: 35,
 			lMin: 80,
 			lRange: 13,
 			a: 1
