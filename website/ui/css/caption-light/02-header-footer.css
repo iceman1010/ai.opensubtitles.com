@@ -629,6 +629,7 @@
 
 .credits-amount {
 	font-variant-numeric: tabular-nums;
+	color: var(--accent);
 }
 
 .credits-refresh {
