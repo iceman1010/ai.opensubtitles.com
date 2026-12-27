@@ -66,6 +66,7 @@
   "home.faq_q3": "クレジットとは何ですか？",
   "home.faq_a3": "クレジットは、AIによる文字起こしと翻訳のための従量課金制の通貨です。 ",
   "home.faq_a3_link": "料金ページをご覧ください。",
+  "home.faq_more": "すべてのFAQを読む",
   "transcribe.title": "AI字幕文字起こし — AI OpenSubtitles",
   "transcribe.meta_description": "AI文字起こし：動画や音声をブラウザー上でそのままSRT・VTT字幕に変換。ファイルはローカルで変換され — アップロードされるのは音声トラックのみです。",
   "transcribe.h1": "動画と音声のAI文字起こし",

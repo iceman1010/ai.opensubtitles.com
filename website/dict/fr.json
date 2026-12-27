@@ -66,6 +66,7 @@
   "home.faq_q3": "Que sont les crédits ?",
   "home.faq_a3": "Les crédits sont la monnaie du paiement à l’usage pour la transcription et la traduction par IA. ",
   "home.faq_a3_link": "Consultez la page des tarifs.",
+  "home.faq_more": "Lire la FAQ complète",
   "transcribe.title": "Transcription IA — vidéo et audio en sous-titres",
   "transcribe.meta_description": "Transcription par IA : transformez vidéo et audio en sous-titres SRT ou VTT directement dans votre navigateur. Les fichiers sont convertis localement — seule la piste son est envoyée.",
   "transcribe.h1": "Transcription audio et vidéo par IA",

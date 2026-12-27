@@ -66,6 +66,7 @@
   "home.faq_q3": "Mis on krediidid?",
   "home.faq_a3": "Krediidid on kasutuspõhine maksevahend AI transkribeerimiseks ja tõlkimiseks. ",
   "home.faq_a3_link": "Vaadake hinnalehte.",
+  "home.faq_more": "Loe kogu FAQ-i",
   "transcribe.title": "AI transkribeerimine — video ja heli subtiitriteks",
   "transcribe.meta_description": "AI transkriptsioon: muutke video ja heli brauseris otse SRT- või VTT-subtiitriteks. Failid teisendatakse kohalikult — üles laaditakse ainult helirada.",
   "transcribe.h1": "Video ja heli AI-transkriptsioon",

@@ -117,6 +117,7 @@
   "home.faq_q3": "Home FAQ question 3: what are credits?",
   "home.faq_a3": "Home FAQ answer 3: pay-as-you-go currency, links to pricing. Ends with a TRAILING SPACE - the template appends <a href=\"{{ @lp }}/pricing\">home.faq_a3_link</a> right after (spacing lives here, not in the template). FACTS: (1) [credits] are the pay-as-you-go currency; (2) they pay for [ai] transcription and translation",
   "home.faq_a3_link": "Link text closing the home FAQ answer 3 - full sentence incl. its final punctuation (locale-correct, e.g. full-width 。 for zh/ja), NO trailing space.",
+  "home.faq_more": "Ghost-button link (icon-help) directly under the home page short FAQ, pointing to the full FAQ page (/faq via {{ @lp }}). Label must convey \"read the full/complete FAQ\" as a call to action and must not be a bare \"FAQ\" (nav.faq and home.faq_title are already \"FAQ\"). The EN source is a verb phrase; a locale-idiomatic button phrasing is equally correct even when it is prepositional (owner-approved example: de \"Zur vollständigen FAQ\" = \"To the full FAQ\") — judge meaning, not part-of-speech. Home-page-only key (SEO unique-content rule): never reference it from any other page.",
   "transcribe.title": "<title> of /transcribe (SEO).",
   "transcribe.meta_description": "<meta description> of /transcribe (SEO ~150-160 chars). FACTS: (1) [ai] transcription turns video and audio into SRT or VTT subtitles; (2) right in the browser; (3) files are converted locally — only the audio track is uploaded",
   "transcribe.h1": "H1 of /transcribe.",

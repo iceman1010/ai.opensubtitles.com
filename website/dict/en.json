@@ -66,6 +66,7 @@
   "home.faq_q3": "What are credits?",
   "home.faq_a3": "Credits are the pay-as-you-go currency for AI transcription and translation. ",
   "home.faq_a3_link": "See the pricing page.",
+  "home.faq_more": "Read the full FAQ",
   "transcribe.title": "AI Transcription — Video & Audio to Subtitles",
   "transcribe.meta_description": "AI transcription: turn video and audio into SRT or VTT subtitles right in your browser. Files are converted locally — only the audio track is uploaded.",
   "transcribe.h1": "AI Transcription of Video and Audio",

@@ -66,6 +66,7 @@
   "home.faq_q3": "Kas yra kreditai?",
   "home.faq_a3": "Kreditai yra mokėjimo pagal naudojimą valiuta, skirta AI transkripcijai ir vertimui. ",
   "home.faq_a3_link": "Žr. kainų puslapį.",
+  "home.faq_more": "Skaitykite visą FAQ",
   "transcribe.title": "AI transkripcija — vaizdas ir garsas į subtitrus",
   "transcribe.meta_description": "AI transkripcija: paverskite vaizdo ir garso įrašus SRT arba VTT subtitrais tiesiai naršyklėje. Failai konvertuojami vietoje — įkeliamas tik garso takelis.",
   "transcribe.h1": "Vaizdo ir garso AI transkripcija",

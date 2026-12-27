@@ -66,6 +66,7 @@
   "home.faq_q3": "크레딧이란 무엇인가요?",
   "home.faq_a3": "크레딧은 AI 전사와 번역을 위한 종량제 결제 수단입니다. ",
   "home.faq_a3_link": "가격 페이지를 확인하세요.",
+  "home.faq_more": "전체 FAQ 읽기",
   "transcribe.title": "AI 자막 음성인식 — AI OpenSubtitles",
   "transcribe.meta_description": "AI 전사: 동영상과 오디오를 브라우저에서 바로 SRT 또는 VTT 자막으로 변환하세요. 파일은 로컬에서 변환되며 — 오디오 트랙만 업로드됩니다.",
   "transcribe.h1": "동영상 및 오디오 AI 전사",

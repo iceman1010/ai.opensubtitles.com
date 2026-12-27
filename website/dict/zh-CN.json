@@ -66,6 +66,7 @@
   "home.faq_q3": "什么是点数？",
   "home.faq_a3": "点数是 AI 转录和翻译的按量付费货币。 ",
   "home.faq_a3_link": "请查看价格页面。",
+  "home.faq_more": "阅读完整 FAQ",
   "transcribe.title": "AI 转录 —— 视频和音频转字幕",
   "transcribe.meta_description": "AI 转录：直接在浏览器中将视频和音频转为 SRT 或 VTT 字幕。文件在本地转换 — 仅上传音轨。",
   "transcribe.h1": "视频与音频的AI转录",
