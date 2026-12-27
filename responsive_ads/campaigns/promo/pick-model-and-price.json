@@ -1,0 +1,14 @@
+{
+	"languages": {
+		"en": {
+			"title": "You pick model and price",
+			"text": "AI subtitles with a wide choice of models, from budget to premium.",
+			"cta": "Try it now"
+		},
+		"de": {
+			"title": "Modell und Preis wählen",
+			"text": "KI-Untertitel mit großer Modellauswahl – von günstig bis premium.",
+			"cta": "Jetzt ausprobieren"
+		}
+	}
+}

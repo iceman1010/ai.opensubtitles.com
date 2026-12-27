@@ -28,12 +28,30 @@ Copy-paste version: `snippet.html`. Working demo with every edge case:
 
 Multiple embeds per page are supported (one script tag per target div).
 
-## Campaign JSON (`campaigns/<id>.json`)
+## Campaign files
+
+Campaigns use multiple files: one shared manifest plus one file per
+variation (so brand/logo/url stay in one place and only
+texts/translations vary).
+
+`campaigns/<campaign>.json` — manifest:
 
 ```json
 {
 	"brand": "ai.opensubtitles.com",
+	"logo": "https://ai.opensubtitles.com/assets/img/logo-64.png",
 	"url": "https://ai.opensubtitles.com/",
+	"variants": [
+		"ai-subtitles-in-seconds"
+	]
+}
+```
+
+`campaigns/<campaign>/<variant-id>.json` — one variation (filename = the
+descriptive variant id):
+
+```json
+{
 	"languages": {
 		"en": { "title": "...", "text": "...", "cta": "..." },
 		"de": { "title": "...", "text": "...", "cta": "..." }
@@ -51,10 +69,15 @@ Multiple embeds per page are supported (one script tag per target div).
   visible instead (see Sizing).
 - `url` — CTA target; the loader appends the locale prefix for non-`en`
   languages (`/de/`, ...) unless a language object carries its own `url`.
-- `languages` — one object per language; optional per-language `dir: "rtl"`
-  and `url` overrides. Languages not present fall back to `en`.
-- Campaigns are updated by editing this JSON — no publisher changes needed.
-  Cache lifetime of the JSON is a serving decision (see Serving).
+- `variants` — ordered list of descriptive variant ids. Each id maps to
+  `campaigns/<campaign>/<id>.json`. Adding a variation = add one JSON file
+  and list its id here; no embed code or publisher changes needed.
+- `languages` (in a variant file) — one object per language; optional
+  per-language `dir: "rtl"` and `url` overrides. Languages not present fall
+  back to `en`.
+- Backwards compatible: a campaign JSON with no `variants` list is treated
+  as a single creative (the old one-file format) and works as before.
+- Cache lifetime of these JSON files is a serving decision (see Serving).
 
 ## Sizing
 
@@ -90,6 +113,17 @@ Resolution order: `data-aios-ad-lang` → browser languages
 (`navigator.languages`, exact code first, then base language, e.g.
 `de-AT` → `de`, matched against the languages the campaign JSON offers) →
 `en`. Geo/IP is not used. `dir` comes from the language entry.
+
+## Variation rotation
+
+- One ad is shown per page impression (no timed on-page carousel).
+- Per campaign, a shuffle-bag in `sessionStorage` (key
+  `aios-embed:v1:<campaign>`) remembers which variants were already shown
+  in the current browser-tab session. Each impression shows the next unseen
+  variant; when all have been shown, the bag reshuffles and the cycle loops.
+- If storage is unavailable or blocked, the embed falls back to a random
+  variant so the ad still renders (no cross-load memory in that case).
+- A campaign with a single variant behaves exactly like before.
 
 ## Theme
 
@@ -132,7 +166,8 @@ animation) and pause when the tab is hidden.
 
 The CTA link (`target="_blank"`, `rel="noopener"`) gets
 `utm_source` = hostname of the page showing the ad, `utm_medium=embed`,
-`utm_campaign` = campaign id.
+`utm_campaign` = campaign id, `utm_content` = variant id (when the campaign
+uses variants). Clicking anywhere on the banner also triggers the CTA link.
 
 ## Serving
 
@@ -141,10 +176,11 @@ The CTA link (`target="_blank"`, `rel="noopener"`) gets
 symlinked this folder into `website/public/embed/` was reverted on owner
 order (2026-12-26).
 
-The loader fetches the campaign JSON relative to its own URL
-(`campaigns/<id>.json` next to the script), so whatever serving layout is
-decided later must keep that relationship — e.g. a folder in the public
-tree, a symlink, or a dedicated subdomain. The URL in `snippet.html`
+The loader fetches campaign files relative to its own URL
+(`campaigns/<id>.json` manifest and `campaigns/<id>/<variant>.json`
+variants, next to the script), so whatever serving layout is decided later
+must keep that folder structure — e.g. a folder in the public tree, a
+symlink, or a dedicated subdomain. The URL in `snippet.html`
 (`https://ai.opensubtitles.com/embed/promo.js`) is a placeholder until the
 owner fixes the final path. The name deliberately avoids "ad"/"ads"/
 "banner": ad blockers filter URLs on those patterns.
@@ -175,10 +211,11 @@ below-floor empty slot. Page theme button mimics the site's toggle.
 
 `tests/embed-check.js` is a playwright MCP snippet (same style as
 `website/tests/browser/*.js`): serve this folder on `127.0.0.1:8123`, then
-run the snippet against `http://127.0.0.1:8123/preview.html`. 24 checks:
-tier selection and orientation per slot, watermark state, headline scale
-factor, empty below the floor, theme resolution and override, language
-resolution and override, UTM parameters, locale prefix, re-fit on resize
-without clipping, and `prefers-color-scheme` fallback. `preview-light.png`
-/ `preview-dark.png` in the same folder are generated screenshots
-(regenerate after visual changes).
+run the snippet against `http://127.0.0.1:8123/preview.html`. 32 checks:
+tier selection and orientation per slot, headline scale factor, empty
+below the floor, theme resolution and override, language resolution and
+override, UTM parameters (including variant id), locale prefix, re-fit on
+resize without clipping, `prefers-color-scheme` fallback, per-session
+variant rotation (all variants shown once before looping) and the
+storage-blocked fallback. `preview-light.png` / `preview-dark.png` in the
+same folder are generated screenshots (regenerate after visual changes).

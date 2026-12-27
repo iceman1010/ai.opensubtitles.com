@@ -1,0 +1,14 @@
+{
+	"languages": {
+		"en": {
+			"title": "Choose your AI model",
+			"text": "Translate or transcribe subtitles with the model you prefer.",
+			"cta": "Try it now"
+		},
+		"de": {
+			"title": "Wähl dein KI-Modell",
+			"text": "Untertitel übersetzen oder transkribieren – mit dem Modell deiner Wahl.",
+			"cta": "Jetzt ausprobieren"
+		}
+	}
+}

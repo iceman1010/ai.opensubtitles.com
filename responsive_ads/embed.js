@@ -160,7 +160,7 @@
 		return Object.keys(languages)[0] || null;
 	}
 
-	function ctaHref(cfg, lang, campaign) {
+	function ctaHref(cfg, lang, campaign, variantId) {
 		const own = cfg.languages[lang] || {};
 		const base = own.url || cfg.url;
 		const url = new URL(lang === 'en' ? '' : lang + '/', base);
@@ -168,8 +168,32 @@
 		query.set('utm_source', location.hostname);
 		query.set('utm_medium', 'embed');
 		query.set('utm_campaign', campaign);
+		if (variantId) query.set('utm_content', variantId);
 		url.search = query.toString();
 		return url.toString();
+	}
+
+	function pickVariant(variants, campaign) {
+		const ids = variants.filter((v) => typeof v === 'string' && v);
+		if (ids.length === 0) return null;
+		if (ids.length === 1) return ids[0];
+		const key = 'aios-embed:v1:' + campaign;
+		let queue = [];
+		try {
+			const raw = sessionStorage.getItem(key);
+			const parsed = JSON.parse(raw);
+			if (Array.isArray(parsed)) queue = parsed.filter((v) => typeof v === 'string' && ids.includes(v));
+		} catch (e) {}
+		if (queue.length === 0) {
+			queue = ids.slice();
+			for (let i = queue.length - 1; i > 0; i--) {
+				const j = Math.floor(Math.random() * (i + 1));
+				const t = queue[i]; queue[i] = queue[j]; queue[j] = t;
+			}
+		}
+		const next = queue.shift();
+		try { sessionStorage.setItem(key, JSON.stringify(queue)); } catch (e) {}
+		return next;
 	}
 
 	function rgbToHsl(r, g, b) {
@@ -378,7 +402,7 @@
 		const campaign = tag.getAttribute('data-aios-ad-campaign') || 'promo';
 		const themeOverride = tag.getAttribute('data-aios-ad-theme');
 		const langOverride = tag.getAttribute('data-aios-ad-lang');
-		const configUrl = new URL('campaigns/' + encodeURIComponent(campaign) + '.json', tag.src);
+		const manifestUrl = new URL('campaigns/' + encodeURIComponent(campaign) + '.json', tag.src);
 
 		if (getComputedStyle(target).display === 'inline') target.style.display = 'block';
 
@@ -481,7 +505,7 @@
 		};
 		mount.cfg = null;
 
-		const apply = (cfg) => {
+		const apply = (cfg, variantId) => {
 			const lang = resolveLang(cfg, langOverride);
 			if (!lang) {
 				warn('campaign has no languages');
@@ -492,7 +516,7 @@
 			rootDiv.setAttribute('aria-label', texts.title || campaign);
 			brandTextEl.textContent = cfg.brand || '';
 			if (cfg.logo) {
-				const url = new URL(cfg.logo, configUrl).href;
+				const url = new URL(cfg.logo, manifestUrl).href;
 				logoEl.onerror = () => { logoOk = false; logoEl.hidden = true; watermarkEl.hidden = true; fit(); };
 				logoEl.onload = () => { logoOk = true; sizeWatermark(); fit(); };
 				logoEl.src = url;
@@ -505,7 +529,7 @@
 			titleEl.textContent = texts.title || '';
 			textEl.textContent = texts.text || '';
 			ctaEl.textContent = texts.cta || '';
-			ctaEl.href = ctaHref(cfg, lang, campaign);
+			ctaEl.href = ctaHref(cfg, lang, campaign, variantId);
 			if (!introPlayed) {
 				introPlayed = true;
 				row.classList.add('aios-flash-intro');
@@ -517,6 +541,10 @@
 		let introPlayed = false;
 		row.addEventListener('animationend', (event) => {
 			if (event.animationName === 'aios-nav-glow-pulse') row.classList.remove('aios-flash-intro');
+		});
+		rootDiv.addEventListener('click', (event) => {
+			if (ctaEl.contains(event.target)) return;
+			ctaEl.click();
 		});
 
 		if (window.ResizeObserver) {
@@ -530,13 +558,31 @@
 			window.addEventListener('resize', fit);
 		}
 
-		fetch(configUrl, { credentials: 'omit' })
+		fetch(manifestUrl, { credentials: 'omit' })
 			.then((response) => {
 				if (!response.ok) throw new Error('HTTP ' + response.status);
 				return response.json();
 			})
-			.then(apply)
-			.catch((err) => warn('config failed (' + configUrl.href + '): ' + err.message));
+			.then((manifest) => {
+				const variants = Array.isArray(manifest.variants) ? manifest.variants : null;
+				if (!variants) {
+					apply(manifest, null);
+					return null;
+				}
+				const variantId = pickVariant(variants, campaign);
+				if (!variantId) throw new Error('campaign has no variants');
+				const variantUrl = new URL('campaigns/' + encodeURIComponent(campaign) + '/' + encodeURIComponent(variantId) + '.json', tag.src);
+				return fetch(variantUrl, { credentials: 'omit' })
+					.then((response) => {
+						if (!response.ok) throw new Error('HTTP ' + response.status);
+						return response.json();
+					})
+					.then((variantData) => {
+						const cfg = { brand: manifest.brand, logo: manifest.logo, url: manifest.url, languages: variantData.languages };
+						apply(cfg, variantId);
+					});
+			})
+			.catch((err) => warn('config failed (' + manifestUrl.href + '): ' + err.message));
 
 		return true;
 	}

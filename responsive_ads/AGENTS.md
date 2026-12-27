@@ -34,8 +34,20 @@ Owner goals, in priority order:
   `prefers-color-scheme`, followed live.
 - CTA: locale-prefixed homepage of ai.opensubtitles.com, new tab,
   `rel="noopener"`; UTM: `utm_source` = page hostname, `utm_medium=embed`,
-  `utm_campaign` = campaign id.
-- First campaign wording (EN + DE, "Variant A") is approved text.
+  `utm_campaign` = campaign id, `utm_content` = variant id (when variants
+  exist).
+- First campaign wording (EN + DE) is the `ai-subtitles-in-seconds` variant
+  (approved text).
+- Variations: multiple files, NOT one file. `campaigns/<campaign>.json` is a
+  manifest (shared `brand`/`logo`/`url` + `variants` id list);
+  each variation is `campaigns/<campaign>/<id>.json` (texts/translations
+  only, filename = descriptive id). Brand/logo/url stay shared.
+- Rotation: per impression (page load), not a timed on-page carousel. One ad
+  per page. Shuffle-bag in `sessionStorage` key `aios-embed:v1:<campaign>`
+  shows every variant once per session before looping; reshuffles on
+  exhaustion. Storage blocked/unavailable → random variant fallback (ad still
+  renders). "Session" = browser tab session (sessionStorage), decided
+  2026-12-27.
 - Headline scales down at most 30% before a tier is given up
   (`TITLE_SCALES`, floor 0.7).
 - Watermark logo: 75% transparent (opacity .25), sized to 90% of the
@@ -87,6 +99,10 @@ Owner goals, in priority order:
 - `embed.js` — one IIFE, no dependencies. Scans
   `script[data-aios-ad-target]` tags (re-runs on DOMContentLoaded if a
   target was not parsed yet), one Shadow DOM root (mode open) per target.
+  Loads campaign manifest (`campaigns/<id>.json`); if it lists `variants`,
+  picks the next unseen variant via a sessionStorage shuffle-bag and loads
+  `campaigns/<id>/<variant>.json`, then renders. Legacy single-file campaigns
+  (no `variants`) render in one fetch as before.
 - Tokens: declared on `:host` as `--aios-*: var(--site-token, fallback)`,
   dark fallbacks under `:host([data-theme="dark"])`. The site's tokens
   inherit THROUGH the shadow boundary, so on ai.opensubtitles.com the ad
@@ -124,27 +140,35 @@ Owner goals, in priority order:
   headroom: there `data-wrap="1"` releases it so the headline wraps.
 - Portrait floors differ from landscape (`MIN_WIDTH_PORTRAIT` 120 vs 220);
   don't "simplify" them back together — a 160x600 must render.
-- The campaign JSON is fetched relative to the script URL
-  (`new URL('campaigns/<id>.json', tag.src)`) — keep the folder structure
-  stable or both preview and production break.
+- Campaign files are fetched relative to the script URL
+  (`new URL('campaigns/<id>.json', tag.src)` for the manifest, then
+  `campaigns/<id>/<variant>.json` for the variant) — keep the folder
+  structure stable or both preview and production break.
+- A legacy single-file campaign JSON (no `variants` list) is treated as one
+  creative and still works (back-compat).
 
 ## Tests
 
 - `tests/embed-check.js` — playwright MCP snippet, run via
   `browser_run_code_unsafe({ filename: 'responsive_ads/tests/embed-check.js' })`
-  against `http://127.0.0.1:8123/preview.html` (server: see above). 24
-  checks: tiers/orientation/watermark/scale per slot, floor, theme,
-  language, UTM, locale prefix, resize re-fit, color-scheme fallback.
+  against `http://127.0.0.1:8123/preview.html` (server: see above). 32
+  checks: tiers/orientation/scale per slot, floor, theme, language, UTM
+  (incl. `utm_content`), locale prefix, resize re-fit, color-scheme
+  fallback, variant rotation (all-seen-before-loop) and storage-blocked
+  fallback. Rotation tests use route-intercepted fixture campaigns (no
+  extra files on disk).
 - `tests/preview-*.png` are generated screenshots, not inputs. Regenerate
   after visual changes; owner decides whether they get committed.
 - When adding a slot or feature: extend `preview.html` AND the snippet;
   ground every new assertion in a measurement first.
 
-## Open items (as of 2026-12-26)
+## Open items (as of 2026-12-27)
 
 - Serving decisions by owner: public path confirmation, CORS header for
   opensubtitles.org, cache lifetimes, possible dedicated subdomain.
-- Translations beyond EN/DE for the first campaign.
+- More variation copy (EN/DE) to be brainstormed with owner; add as new
+  `campaigns/promo/<id>.json` + id in manifest.
+- Translations beyond EN/DE for campaign variants.
 - Possibly generated token sync from `00-tokens.css` instead of the
   mirrored palette.
 - `plan.md` decisions-log entry for the milestone was offered, not yet
