@@ -5,6 +5,9 @@ async (page) => {
 
 	await page.context().newCDPSession(page).then(c => c.send('Network.setCacheDisabled', { cacheDisabled: true }));
 	await page.emulateMedia({ colorScheme: 'light' });
+	await page.addInitScript(() => {
+		try { sessionStorage.setItem('aios-embed:v1:promo', JSON.stringify(Array(30).fill('ai-subtitles-in-seconds'))); } catch (e) {}
+	});
 	await page.goto(BASE + '/preview.html', { waitUntil: 'load' });
 
 	const snap = () => page.evaluate(() => {
@@ -45,12 +48,37 @@ async (page) => {
 	await page.waitForTimeout(300);
 	let s = await snap();
 
+	const promoVariants = {
+		'ai-subtitles-in-seconds': {
+			en: { title: 'AI subtitles in seconds', text: 'Translate, transcribe subtitles with AI.', cta: 'Try it now' },
+			de: { title: 'KI-Untertitel in Sekunden', text: 'Untertitel per KI übersetzen und transkribieren', cta: 'Jetzt ausprobieren' }
+		},
+		'pick-model-and-price': {
+			en: { title: 'You pick model and price', text: 'AI subtitles with a wide choice of models, from budget to premium.', cta: 'Try it now' },
+			de: { title: 'Modell und Preis wählen', text: 'KI-Untertitel mit großer Modellauswahl – von günstig bis premium.', cta: 'Jetzt ausprobieren' }
+		},
+		'choose-your-ai-model': {
+			en: { title: 'Choose your AI model', text: 'Translate or transcribe subtitles with the model you prefer.', cta: 'Try it now' },
+			de: { title: 'Wähl dein KI-Modell', text: 'Untertitel übersetzen oder transkribieren – mit dem Modell deiner Wahl.', cta: 'Jetzt ausprobieren' }
+		},
+		'credits-never-expire': {
+			en: { title: 'Credits that never expire', text: 'Subtitle translation & transcription. Save up to 30% on bigger packs.', cta: 'Try it now' },
+			de: { title: 'Credits, die nie verfallen', text: 'Untertitel übersetzen & transkribieren. Bei größeren Paketen bis zu 30 % sparen.', cta: 'Jetzt ausprobieren' }
+		}
+	};
+	const promoVariantId = (href) => {
+		const m = href.match(/[?&]utm_content=([^&]+)/);
+		return m ? decodeURIComponent(m[1]) : '';
+	};
+
 	ok('s1-full-tier', s.s1.tier === 'full' && s.s1.visible);
-	ok('s1-english-default', s.s1.label === 'AI subtitles in seconds' && s.s1.cta === 'Try it now');
+	const s1Vid = promoVariantId(s.s1.href);
+	const s1V = promoVariants[s1Vid] && promoVariants[s1Vid].en;
+	ok('s1-english-default', !!s1V && s.s1.label === s1V.title && s.s1.title === s1V.title && s.s1.text === s1V.text && s.s1.cta === s1V.cta);
 	ok('s1-utm-source-hostname', s.s1.href.includes('utm_source=127.0.0.1'));
 	ok('s1-utm-medium-embed', s.s1.href.includes('utm_medium=embed'));
 	ok('s1-utm-campaign-promo', s.s1.href.includes('utm_campaign=promo'));
-	ok('s1-utm-content-variant', s.s1.href.includes('utm_content=ai-subtitles-in-seconds'));
+	ok('s1-utm-content-variant', !!s1V && s.s1.href.includes('utm_content=' + s1Vid));
 	ok('s1-no-locale-prefix-en', !s.s1.href.includes('127.0.0.1:8123/en') && s.s1.href.startsWith('https://ai.opensubtitles.com/'));
 
 	ok('s2-auto-height-full', s.s2.tier === 'full' && s.s2.visible);
@@ -62,9 +90,11 @@ async (page) => {
 	ok('s8-empty-below-floor', s.s8.tier === 'none' && !s.s8.visible);
 	ok('s9-full-tier-scaled-headline', s.s9.tier === 'full' && s.s9.visible && s.s9.scale === 0.8);
 	ok('s10-dark-override', s.s10.theme === 'dark');
-	ok('s11-german-override', s.s11.label === 'KI-Untertitel in Sekunden' && s.s11.cta === 'Jetzt ausprobieren' && s.s11.title.includes('KI-Untertitel'));
+	const s11Vid = promoVariantId(s.s11.href);
+	const s11V = promoVariants[s11Vid] && promoVariants[s11Vid].de;
+	ok('s11-german-override', !!s11V && s.s11.label === s11V.title && s.s11.title === s11V.title && s.s11.text === s11V.text && s.s11.cta === s11V.cta);
 	ok('s11-locale-prefix-de', s.s11.href.startsWith('https://ai.opensubtitles.com/de/') && s.s11.href.includes('utm_campaign=promo'));
-	ok('s11-utm-content-variant', s.s11.href.includes('utm_content=ai-subtitles-in-seconds'));
+	ok('s11-utm-content-variant', !!s11V && s.s11.href.includes('utm_content=' + s11Vid));
 	ok('s12-portrait-skyscraper', s.s12.visible && s.s12.orient === 'portrait' && ['full', 'mid'].includes(s.s12.tier));
 	ok('s13-rectangle-landscape', s.s13.visible && s.s13.orient === 'landscape' && ['full', 'mid'].includes(s.s13.tier));
 	ok('s14-portrait-halfpage', s.s14.visible && s.s14.orient === 'portrait' && ['full', 'mid'].includes(s.s14.tier));

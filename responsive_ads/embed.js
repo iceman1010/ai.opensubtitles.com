@@ -244,7 +244,7 @@
 			if (hostEl.dataset.theme === 'dark') {
 				return { h: accent.h, sMin: Math.max(20, Math.min(90, accent.s - 30)), sRange: 35, lMin: 18, lRange: 37, a: 0.45 };
 			}
-			return { h: accent.h, sMin: Math.max(10, Math.min(80, accent.s - 45)), sRange: 30, lMin: 80, lRange: 13, a: 1 };
+			return { h: accent.h, sMin: Math.max(10, Math.min(80, accent.s - 30)), sRange: 35, lMin: 80, lRange: 13, a: 1 };
 		}
 
 		function size() {
@@ -257,7 +257,8 @@
 			canvasEl.width = Math.floor(w * dpr);
 			canvasEl.height = Math.floor(h * dpr);
 			ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-			canvasEl.style.filter = 'blur(' + Math.round(Math.max(6, Math.min(50, h * 0.09))) + 'px)';
+			const dim = Math.min(w, h);
+			canvasEl.style.filter = 'blur(' + Math.round(Math.max(6, Math.min(50, dim * 0.09))) + 'px)';
 			return true;
 		}
 
@@ -335,7 +336,7 @@
 		}
 
 		function step(now) {
-			const sp = Math.max(0.15, Math.min(1, view.h / 1080));
+			const sp = Math.max(0.15, Math.min(1, Math.min(view.w, view.h) / 1080));
 			for (const b of blobs) {
 				b.x += Math.cos(b.ax) * sp;
 				b.y += Math.sin(b.ay) * sp;
