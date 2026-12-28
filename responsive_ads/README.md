@@ -90,7 +90,13 @@ descriptive variant id):
 - **Landscape:** single row, content cluster centered. When horizontal
   space is too tight for logo + wordmark side by side but height allows,
   the brand stacks vertically (logo above name, both larger) before the
-  ad gives up the brand and steps down a tier.
+  ad gives up the brand and steps down a tier. When a horizontal
+  arrangement would squeeze the copy into an unreadable strip (measured
+  against its own natural single-line width, e.g. Japanese in a 363x305
+  box), or when no horizontal arrangement fits at all (narrow but tall
+  slots such as 230x190), the loader tries a vertical stack — brand,
+  headline, text and CTA centered top to bottom — before ever falling
+  back to the CTA-only `minimal` tier.
 - The loader renders the richest content tier that fits and re-fits on
   resize (ResizeObserver). Text never truncates mid-word: when space runs
   out it steps down a tier.
@@ -104,14 +110,16 @@ descriptive variant id):
   of disappearing; below 70% the content is stepped down instead.
 - The opposite also applies: when a tier already fits at 100%, the brand
   (logo + wordmark, when shown) first scales up in steps (115% → 160%),
-  then the headline scales up in steps (110% → 120%, cap 130%). Each step
+  then the headline scales up in steps (110% → 160%). Each step
   is kept only while the same fit checks pass (overflow, per-element
-  clipping, overlap, height), so spare space gets filled without ever
-  breaking the fit. Headlines that had to shrink are never scaled up.
+  clipping, overlap, height, copy readability), so spare space gets
+  filled without ever breaking the fit. Headlines that had to shrink are
+  never scaled up.
 - Below the floor the div stays empty: landscape 220px wide / 36px high,
   portrait 120px wide (provisional values — tune in `embed.js` constants
   `MIN_WIDTH`, `MIN_WIDTH_PORTRAIT`, `MIN_HEIGHT`, `AUTO_HEIGHT_MIN`,
-  `TIGHT_HEIGHT_MAX`, `TITLE_SCALES`, `TITLE_SCALES_UP`, `BRAND_SCALES`;
+  `TIGHT_HEIGHT_MAX`, `TITLE_SCALES`, `TITLE_SCALES_UP`, `BRAND_SCALES`,
+  `COPY_MIN_RATIO`;
   the first campaign size is 728 x 90).
 
 ## Language
@@ -222,6 +230,13 @@ selection is kept in `sessionStorage` (`aios-embed:preview-campaign` /
 `aios-embed:preview-variant`) and restored on reload. When you add a
 campaign file, add its id to the `CAMPAIGNS` array at the top of the
 inline script in `preview.html`.
+
+A third dropdown, **Language**, overrides the browser language for every
+slot (`Auto (browser)` restores normal detection). It lists every locale
+available in the campaign's variant files (fetched dynamically on load) and
+overrides per-slot `data-aios-ad-lang` attributes too — so you can preview
+Japanese on s11 even though it normally forces German. Selection persists in
+`sessionStorage` (`aios-embed:preview-lang`).
 
 The last slot is resizable for manual fit checks: drag its corner handle
 (bottom-right) to change width and height, the label above shows the live

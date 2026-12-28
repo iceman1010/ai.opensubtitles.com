@@ -5,10 +5,260 @@
 			"text": "Search our database — missing results are created on demand.",
 			"cta": "Try it now"
 		},
+		"af": {
+			"title": "Vind onderskrifte in enige taal",
+			"text": "Deursoek ons databasis — ontbrekende resultate word op aanvraag geskep.",
+			"cta": "Probeer nou"
+		},
+		"ar": {
+			"title": "اعثر على ترجمات بأي لغة",
+			"text": "ابحث في قاعدة بياناتنا — النتائج المفقودة تُنشأ عند الطلب.",
+			"cta": "جرّب الآن"
+		},
+		"az": {
+			"title": "Hər hansı dildə altyazı tapın",
+			"text": "Verilənlər bazamızı axtarın — olmayan nəticələr tələb üzərində yaradılır.",
+			"cta": "İndi sınayın"
+		},
+		"be": {
+			"title": "Знайдзіце субтытры на любой мове",
+			"text": "Шукайце ў нашай базе даных — адсутныя вынікі ствараюцца па запыце.",
+			"cta": "Спрабаваць зараз"
+		},
+		"bg": {
+			"title": "Намерете субтитри на всеки език",
+			"text": "Търсете в нашата база данни — липсващите резултати се създават при заявка.",
+			"cta": "Опитайте сега"
+		},
+		"bs": {
+			"title": "Pronađite titlove na bilo kom jeziku",
+			"text": "Pretražite našu bazu podataka — rezultati koji nedostaju se kreiraju na zahtjev.",
+			"cta": "Isprobajte sada"
+		},
+		"ca": {
+			"title": "Trobeu subtítols en qualsevol idioma",
+			"text": "Cerqueu a la nostra base de dades — els resultats que falten es creen sota demanda.",
+			"cta": "Proveu-ho ara"
+		},
+		"cs": {
+			"title": "Najděte titulky v jakémkoli jazyce",
+			"text": "Prohledávejte naši databázi — chybějící výsledky se vytvářejí na vyžádání.",
+			"cta": "Vyzkoušet nyní"
+		},
+		"da": {
+			"title": "Find undertekster på ethvert sprog",
+			"text": "Søg i vores database — manglende resultater oprettes efter behov.",
+			"cta": "Prøv nu"
+		},
 		"de": {
 			"title": "Untertitel in jeder Sprache finden",
 			"text": "Unsere Datenbank durchsuchen – fehlende Ergebnisse entstehen bei Bedarf.",
 			"cta": "Jetzt ausprobieren"
+		},
+		"el": {
+			"title": "Βρείτε υπότιτλους σε οποιαδήποτε γλώσσα",
+			"text": "Αναζητήστε στη βάση δεδομένων μας — τα αποτελέσματα που λείπουν δημιουργούνται κατ' απαίτηση.",
+			"cta": "Δοκιμάστε τώρα"
+		},
+		"es": {
+			"title": "Encuentra subtítulos en cualquier idioma",
+			"text": "Busca en nuestra base de datos — los resultados que faltan se crean bajo demanda.",
+			"cta": "Pruébalo ahora"
+		},
+		"et": {
+			"title": "Leia subtiitreid mis tahes keeles",
+			"text": "Otsi meie andmebaasist — puuduvad tulemused luuakse nõudmisel.",
+			"cta": "Proovi nüüd"
+		},
+		"fa": {
+			"title": "زیرنویس به هر زبانی پیدا کنید",
+			"text": "در پایگاه داده ما جستجو کنید — نتایج گمشده در صورت درخواست ایجاد می‌شوند.",
+			"cta": "همین حالا امتحان کنید"
+		},
+		"fi": {
+			"title": "Etsi tekstityksiä millä tahansa kielellä",
+			"text": "Hae tietokannastamme — puuttuvat tulokset luodaan pyynnöstä.",
+			"cta": "Kokeile nyt"
+		},
+		"fr": {
+			"title": "Trouvez des sous-titres dans n'importe quelle langue",
+			"text": "Recherchez dans notre base de données — les résultats manquants sont créés à la demande.",
+			"cta": "Essayer maintenant"
+		},
+		"gl": {
+			"title": "Atope subtítulos en calquera idioma",
+			"text": "Busque na nosa base de datos — os resultados que faltan créanse baixo demanda.",
+			"cta": "Próbeo agora"
+		},
+		"he": {
+			"title": "מצאו כתוביות בכל שפה",
+			"text": "חפשו במסד הנתונים שלנו — תוצאות חסרות נוצרות לפי דרישה.",
+			"cta": "נסו עכשיו"
+		},
+		"hi": {
+			"title": "किसी भी भाषा में सबटाइटल खोजें",
+			"text": "हमारे डेटाबेस में खोजें — गायब परिणाम मांग पर बनाए जाते हैं।",
+			"cta": "अभी आज़माएं"
+		},
+		"hr": {
+			"title": "Pronađite titlove na bilo kojem jeziku",
+			"text": "Pretražite našu bazu podataka — rezultati koji nedostaju stvaraju se na zahtjev.",
+			"cta": "Isprobajte sada"
+		},
+		"hu": {
+			"title": "Találjon feliratokat bármilyen nyelven",
+			"text": "Keressen az adatbázisunkban — a hiányzó találatok igény szerint készülnek.",
+			"cta": "Próbálja ki most"
+		},
+		"id": {
+			"title": "Temukan subtitel dalam bahasa apa pun",
+			"text": "Cari di database kami — hasil yang hilang dibuat sesuai permintaan.",
+			"cta": "Coba sekarang"
+		},
+		"is": {
+			"title": "Finndu þýðingartexta á hvaða tungumáli sem er",
+			"text": "Leitaðu í gagnagrunninum okkar — niðurstöður sem vantar eru búnar til eftir spurð.",
+			"cta": "Prófaðu núna"
+		},
+		"it": {
+			"title": "Trova sottotitoli in qualsiasi lingua",
+			"text": "Cerca nel nostro database — i risultati mancanti vengono creati su richiesta.",
+			"cta": "Provalo ora"
+		},
+		"ja": {
+			"title": "あらゆる言語の字幕を見つける",
+			"text": "データベースを検索 — 見つからない結果はリクエストに応じて作成されます。",
+			"cta": "今すぐ試す"
+		},
+		"ko": {
+			"title": "어떤 언어의 자막이든 찾으세요",
+			"text": "당사의 데이터베이스를 검색하세요 — 누락된 결과는 요청 시 생성됩니다.",
+			"cta": "지금 사용해 보기"
+		},
+		"lt": {
+			"title": "Raskite subtitrus bet kuria kalba",
+			"text": "Ieškokite mūsų duomenų bazėje — trūkstami rezultatai sukuriami pagal poreikį.",
+			"cta": "Išbandykite dabar"
+		},
+		"lv": {
+			"title": "Atrodiet subtitrus jebkurā valodā",
+			"text": "Meklējiet mūsu datu bāzē — trūkstošie rezultāti tiek veidoti pēc pieprasījuma.",
+			"cta": "Izmēģiniet tagad"
+		},
+		"mk": {
+			"title": "Најдете преводи на било кој јазик",
+			"text": "Пребарувајте ја нашата база на податоци — резултатите што недостасуваат се создаваат по барање.",
+			"cta": "Испробајте сега"
+		},
+		"ms": {
+			"title": "Cari sari kata dalam mana-mana bahasa",
+			"text": "Cari dalam pangkalan data kami — hasil yang tiada dicipta atas permintaan.",
+			"cta": "Cuba sekarang"
+		},
+		"nl": {
+			"title": "Vind ondertitels in elke taal",
+			"text": "Doorzoek onze database — ontbrekende resultaten worden op aanvraag gemaakt.",
+			"cta": "Probeer nu"
+		},
+		"no": {
+			"title": "Finn undertekster på alle språk",
+			"text": "Søk i vår database — manglende resultater opprettes ved behov.",
+			"cta": "Prøv nå"
+		},
+		"pl": {
+			"title": "Znajdź napisy w dowolnym języku",
+			"text": "Przeszukaj naszą bazę danych — brakujące wyniki są tworzone na żądanie.",
+			"cta": "Wypróbuj teraz"
+		},
+		"pt": {
+			"title": "Encontre legendas em qualquer idioma",
+			"text": "Pesquise na nossa base de dados — os resultados em falta são criados a pedido.",
+			"cta": "Experimente agora"
+		},
+		"pt-br": {
+			"title": "Encontre legendas em qualquer idioma",
+			"text": "Pesquise em nosso banco de dados — os resultados que faltam são criados sob demanda.",
+			"cta": "Experimente agora"
+		},
+		"ro": {
+			"title": "Găsiți subtitrări în orice limbă",
+			"text": "Căutați în baza noastră de date — rezultatele lipsă sunt create la cerere.",
+			"cta": "Încercați acum"
+		},
+		"ru": {
+			"title": "Найдите субтитры на любом языке",
+			"text": "Ищите в нашей базе данных — отсутствующие результаты создаются по запросу.",
+			"cta": "Попробовать сейчас"
+		},
+		"sk": {
+			"title": "Nájdite titulky v akomkoľvek jazyku",
+			"text": "Hľadajte v našej databáze — chýbajúce výsledky sa vytvárajú na vyžiadanie.",
+			"cta": "Vyskúšajte teraz"
+		},
+		"sl": {
+			"title": "Najdite podnapise v katerem koli jeziku",
+			"text": "Iščite v naši bazi podatkov — manjkajoči rezultati se ustvarjajo na zahtevo.",
+			"cta": "Preizkusite zdaj"
+		},
+		"sq": {
+			"title": "Gjeni titra në çdo gjuhë",
+			"text": "Kërkoni në bazën tonë të të dhënave — rezultatet që mungojnë krijohen me kërkesë.",
+			"cta": "Provojeni tani"
+		},
+		"sr": {
+			"title": "Pronađite titlove na bilo kom jeziku",
+			"text": "Pretražite našu bazu podataka — rezultati koji nedostaju se kreiraju na zahtev.",
+			"cta": "Isprobajte sada"
+		},
+		"sv": {
+			"title": "Hitta undertexter på alla språk",
+			"text": "Sök i vår databas — saknade resultat skapas på begäran.",
+			"cta": "Prova nu"
+		},
+		"th": {
+			"title": "ค้นหาคำบรรยายในทุกภาษา",
+			"text": "ค้นหาในฐานข้อมูลของเรา — ผลลัพธ์ที่ขาดหายจะถูกสร้างตามคำขอ",
+			"cta": "ลองใช้เลย"
+		},
+		"tl": {
+			"title": "Maghanap ng subtitles sa anumang wika",
+			"text": "Maghanap sa aming database — ang mga nawawalang resulta ay ginawa on demand.",
+			"cta": "Subukan ngayon"
+		},
+		"tr": {
+			"title": "Herhangi bir dilde altyazı bulun",
+			"text": "Veritabanımızda arayın — eksik sonuçlar talep üzerine oluşturulur.",
+			"cta": "Hemen deneyin"
+		},
+		"uk": {
+			"title": "Знайдіть субтитри будь-якою мовою",
+			"text": "Шукайте в нашій базі даних — відсутні результати створюються на запит.",
+			"cta": "Спробувати зараз"
+		},
+		"ur": {
+			"title": "کسی بھی زبان میں ذیلی عنوان تلاش کریں",
+			"text": "ہماری ڈیٹا بیس میں تلاش کریں — غائب نتائج مانگ پر بنائے جاتے ہیں۔",
+			"cta": "ابھی آزمائیں"
+		},
+		"uz": {
+			"title": "Har qanday tilda subtitrlarni toping",
+			"text": "Bizning ma'lumotlar bazamizdan qidiring — yetishmayotgan natijalar talab bo'yicha yaratiladi.",
+			"cta": "Hozir sinab ko'ring"
+		},
+		"vi": {
+			"title": "Tìm phụ đề bằng mọi ngôn ngữ",
+			"text": "Tìm trong cơ sở dữ liệu của chúng tôi — kết quả thiếu được tạo theo yêu cầu.",
+			"cta": "Thử ngay"
+		},
+		"zh-cn": {
+			"title": "查找任何语言的字幕",
+			"text": "搜索我们的数据库 — 缺失的结果按需创建。",
+			"cta": "立即试用"
+		},
+		"zh-tw": {
+			"title": "尋找任何語言的字幕",
+			"text": "搜尋我們的資料庫 — 缺失的結果依需求建立。",
+			"cta": "立即試用"
 		}
 	}
 }

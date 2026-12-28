@@ -5,10 +5,260 @@
 			"text": "Translate or transcribe subtitles with the model you prefer.",
 			"cta": "Try it now"
 		},
+		"af": {
+			"title": "Kies jou AI-model",
+			"text": "Vertaal of transkribeer onderskrifte met die model wat jy verkies.",
+			"cta": "Probeer nou"
+		},
+		"ar": {
+			"title": "اختر نموذج الذكاء الاصطناعي الخاص بك",
+			"text": "ترجم أو انسخ الترجمات بالنموذج الذي تفضله.",
+			"cta": "جرّب الآن"
+		},
+		"az": {
+			"title": "AI modelinizi seçin",
+			"text": "Üstünlük verdiyiniz model ilə altyazıları tərcümə və ya transkripsiya edin.",
+			"cta": "İndi sınayın"
+		},
+		"be": {
+			"title": "Выберыце сваю AI-мадэль",
+			"text": "Перакладайце або транскрыбуйце субтытры з мадэллю, якую вы аддаеце перавагу.",
+			"cta": "Спрабаваць зараз"
+		},
+		"bg": {
+			"title": "Изберете своя AI модел",
+			"text": "Превеждайте или транскрибирайте субтитри с модела, който предпочитате.",
+			"cta": "Опитайте сега"
+		},
+		"bs": {
+			"title": "Izaberite svoj AI model",
+			"text": "Prevodite ili transkribirajte titlove s modelom koji preferirate.",
+			"cta": "Isprobajte sada"
+		},
+		"ca": {
+			"title": "Trieu el vostre model d'IA",
+			"text": "Traduïu o transcriviu subtítols amb el model que preferiu.",
+			"cta": "Proveu-ho ara"
+		},
+		"cs": {
+			"title": "Vyberte si svůj AI model",
+			"text": "Překládejte nebo transkribujte titulky s modelem, který preferujete.",
+			"cta": "Vyzkoušet nyní"
+		},
+		"da": {
+			"title": "Vælg din AI-model",
+			"text": "Oversæt eller transskribér undertekster med den model, du foretrækker.",
+			"cta": "Prøv nu"
+		},
 		"de": {
 			"title": "Wähl dein KI-Modell",
 			"text": "Untertitel übersetzen oder transkribieren – mit dem Modell deiner Wahl.",
 			"cta": "Jetzt ausprobieren"
+		},
+		"el": {
+			"title": "Επιλέξτε το μοντέλο AI σας",
+			"text": "Μεταφράστε ή μεταγράψτε υπότιτλους με το μοντέλο που προτιμάτε.",
+			"cta": "Δοκιμάστε τώρα"
+		},
+		"es": {
+			"title": "Elige tu modelo de IA",
+			"text": "Traduce o transcribe subtítulos con el modelo que prefieras.",
+			"cta": "Pruébalo ahora"
+		},
+		"et": {
+			"title": "Vali oma AI mudel",
+			"text": "Tõlgi või transkribeeri subtiitreid eelistatud mudeliga.",
+			"cta": "Proovi nüüd"
+		},
+		"fa": {
+			"title": "مدل هوش مصنوعی خود را انتخاب کنید",
+			"text": "زیرنویس‌ها را با مدلی که ترجیح می‌دهید ترجمه یا رونویسی کنید.",
+			"cta": "همین حالا امتحان کنید"
+		},
+		"fi": {
+			"title": "Valitse oma AI-mallisi",
+			"text": "Käännä tai litteroi tekstityksiä haluamallasi mallilla.",
+			"cta": "Kokeile nyt"
+		},
+		"fr": {
+			"title": "Choisissez votre modèle d'IA",
+			"text": "Traduisez ou transcrivez des sous-titres avec le modèle que vous préférez.",
+			"cta": "Essayer maintenant"
+		},
+		"gl": {
+			"title": "Elixa o seu modelo de IA",
+			"text": "Traduza ou transcriba subtítulos co modelo que prefire.",
+			"cta": "Próbeo agora"
+		},
+		"he": {
+			"title": "בחרו את מודל ה-AI שלכם",
+			"text": "תרגמו או תעתיקו כתוביות עם המודל שתעדיפו.",
+			"cta": "נסו עכשיו"
+		},
+		"hi": {
+			"title": "अपना AI मॉडल चुनें",
+			"text": "अपनी पसंद के मॉडल के साथ सबटाइटल अनुवाद या ट्रांसक्रिप्ट करें।",
+			"cta": "अभी आज़माएं"
+		},
+		"hr": {
+			"title": "Izaberite svoj AI model",
+			"text": "Prevodite ili transkribirajte titlove modelom koji preferirate.",
+			"cta": "Isprobajte sada"
+		},
+		"hu": {
+			"title": "Válassza a saját AI modelljét",
+			"text": "Fordítson vagy transzkribáljon feliratokat az általa előnyben részesített modellel.",
+			"cta": "Próbálja ki most"
+		},
+		"id": {
+			"title": "Pilih model AI Anda",
+			"text": "Terjemahkan atau transkripsi subtitel dengan model yang Anda inginkan.",
+			"cta": "Coba sekarang"
+		},
+		"is": {
+			"title": "Veldu þitt AI-líkan",
+			"text": "Þýddu eða ritaðu þýðingartexta með líkaninu sem þú vilt.",
+			"cta": "Prófaðu núna"
+		},
+		"it": {
+			"title": "Scegli il tuo modello IA",
+			"text": "Traduci o trascrivi sottotitoli con il modello che preferisci.",
+			"cta": "Provalo ora"
+		},
+		"ja": {
+			"title": "AIモデルを選択",
+			"text": "お好みのモデルで字幕を翻訳または文字起こし。",
+			"cta": "今すぐ試す"
+		},
+		"ko": {
+			"title": "나만의 AI 모델 선택",
+			"text": "원하는 모델로 자막을 번역하거나 전사하세요.",
+			"cta": "지금 사용해 보기"
+		},
+		"lt": {
+			"title": "Pasirinkite savo AI modelį",
+			"text": "Verskite arba transkribuokite subtitrus su pageidaujamu modeliu.",
+			"cta": "Išbandykite dabar"
+		},
+		"lv": {
+			"title": "Izvēlieties savu AI modeli",
+			"text": "Tulkojiet vai transkribējiet subtitrus ar modeli, kuru dodat priekšroku.",
+			"cta": "Izmēģiniet tagad"
+		},
+		"mk": {
+			"title": "Изберете го вашиот AI модел",
+			"text": "Преведувајте или транскрибирајте преводи со моделот што го претпочитате.",
+			"cta": "Испробајте сега"
+		},
+		"ms": {
+			"title": "Pilih model AI anda",
+			"text": "Terjemah atau transkripsi sari kata dengan model yang anda suka.",
+			"cta": "Cuba sekarang"
+		},
+		"nl": {
+			"title": "Kies uw AI-model",
+			"text": "Vertaal of transcribeer ondertitels met het model dat u verkiest.",
+			"cta": "Probeer nu"
+		},
+		"no": {
+			"title": "Velg din AI-modell",
+			"text": "Oversett eller transkribér undertekster med modellen du foretrekker.",
+			"cta": "Prøv nå"
+		},
+		"pl": {
+			"title": "Wybierz swój model AI",
+			"text": "Tłumacz lub transkrybuj napisy modelem, który wolisz.",
+			"cta": "Wypróbuj teraz"
+		},
+		"pt": {
+			"title": "Escolha o seu modelo de IA",
+			"text": "Traduza ou transcreva legendas com o modelo que preferir.",
+			"cta": "Experimente agora"
+		},
+		"pt-br": {
+			"title": "Escolha o seu modelo de IA",
+			"text": "Traduza ou transcreva legendas com o modelo que preferir.",
+			"cta": "Experimente agora"
+		},
+		"ro": {
+			"title": "Alegeți modelul AI",
+			"text": "Traduceți sau transcrieți subtitrări cu modelul pe care îl preferați.",
+			"cta": "Încercați acum"
+		},
+		"ru": {
+			"title": "Выберите свою модель AI",
+			"text": "Переводите или транскрибируйте субтитры с предпочитаемой моделью.",
+			"cta": "Попробовать сейчас"
+		},
+		"sk": {
+			"title": "Vyberte si svoj AI model",
+			"text": "Prekladajte alebo transkribujte titulky s modelom, ktorý uprednostňujete.",
+			"cta": "Vyskúšajte teraz"
+		},
+		"sl": {
+			"title": "Izberite svoj model AI",
+			"text": "Prevajajte ali transkribirajte podnapise s modelom, ki ga imate raje.",
+			"cta": "Preizkusite zdaj"
+		},
+		"sq": {
+			"title": "Zgjidhni modelin tuaj të AI",
+			"text": "Përktheni ose transkriboni titra me modelin që preferoni.",
+			"cta": "Provojeni tani"
+		},
+		"sr": {
+			"title": "Izaberite svoj AI model",
+			"text": "Prevodite ili transkribirajte titlove modelom koji preferirate.",
+			"cta": "Isprobajte sada"
+		},
+		"sv": {
+			"title": "Välj din AI-modell",
+			"text": "Översätt eller transkribera undertexter med den modell du föredrar.",
+			"cta": "Prova nu"
+		},
+		"th": {
+			"title": "เลือกโมเดล AI ของคุณ",
+			"text": "แปลหรือถอดคำบรรยายด้วยโมเดลที่คุณต้องการ",
+			"cta": "ลองใช้เลย"
+		},
+		"tl": {
+			"title": "Piliin ang iyong AI model",
+			"text": "Mag-translate o mag-transcribe ng subtitles gamit ang model na gusto mo.",
+			"cta": "Subukan ngayon"
+		},
+		"tr": {
+			"title": "YZ modelinizi seçin",
+			"text": "Tercih ettiğiniz modelle altyazıları çevirin veya transkribe edin.",
+			"cta": "Hemen deneyin"
+		},
+		"uk": {
+			"title": "Оберіть свою модель AI",
+			"text": "Перекладайте або транскрибуйте субтитри з моделлю, яку ви віддаєте перевагу.",
+			"cta": "Спробувати зараз"
+		},
+		"ur": {
+			"title": "اپنا AI ماڈل منتخب کریں",
+			"text": "اپنی پسند کے ماڈل کے ساتھ ذیلی عنوان کا ترجمہ یا نقل کریں۔",
+			"cta": "ابھی آزمائیں"
+		},
+		"uz": {
+			"title": "O'z AI modelingizni tanlang",
+			"text": "Xohlagan modelingiz bilan subtitrlarni tarjima yoki transkripsiya qiling.",
+			"cta": "Hozir sinab ko'ring"
+		},
+		"vi": {
+			"title": "Chọn mô hình AI của bạn",
+			"text": "Dịch hoặc chuyển ngữ phụ đề với mô hình bạn thích.",
+			"cta": "Thử ngay"
+		},
+		"zh-cn": {
+			"title": "选择您的AI模型",
+			"text": "用您偏好的模型翻译或转录字幕。",
+			"cta": "立即试用"
+		},
+		"zh-tw": {
+			"title": "選擇您的AI模型",
+			"text": "用您偏好的模型翻譯或轉錄字幕。",
+			"cta": "立即試用"
 		}
 	}
 }

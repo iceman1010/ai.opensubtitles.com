@@ -5,10 +5,260 @@
 			"text": "AI subtitles with a wide choice of models, from budget to premium.",
 			"cta": "Try it now"
 		},
+		"af": {
+			"title": "Jy kies model en prys",
+			"text": "AI-onderskrifte met 'n wye keuse van modelle, van begroting tot premium.",
+			"cta": "Probeer nou"
+		},
+		"ar": {
+			"title": "اختر النموذج والسعر",
+			"text": "ترجمات بالذكاء الاصطناعي مع تشكيلة واسعة من النماذج، من الاقتصادي إلى المتميز.",
+			"cta": "جرّب الآن"
+		},
+		"az": {
+			"title": "Model və qiyməti siz seçirsiniz",
+			"text": "Büdcədən premium-a qədər geniş model seçimi ilə AI altyazılar.",
+			"cta": "İndi sınayın"
+		},
+		"be": {
+			"title": "Вы выбіраеце мадэль і цану",
+			"text": "AI-субтытры з шырокім выбарам мадэляў, ад бюджэтных да прэміяльных.",
+			"cta": "Спрабаваць зараз"
+		},
+		"bg": {
+			"title": "Вие избирате модел и цена",
+			"text": "AI субтитри с широк избор от модели, от бюджетни до премиум.",
+			"cta": "Опитайте сега"
+		},
+		"bs": {
+			"title": "Vi birate model i cijenu",
+			"text": "AI titlovi sa širokim izborom modela, od budžetskih do premium.",
+			"cta": "Isprobajte sada"
+		},
+		"ca": {
+			"title": "Trieu model i preu",
+			"text": "Subtítols amb IA amb una àmplia selecció de models, de pressupost a premium.",
+			"cta": "Proveu-ho ara"
+		},
+		"cs": {
+			"title": "Vyberte si model a cenu",
+			"text": "AI titulky se širokou nabídkou modelů, od rozpočtových po prémiové.",
+			"cta": "Vyzkoušet nyní"
+		},
+		"da": {
+			"title": "Du vælger model og pris",
+			"text": "AI-undertekster med et bredt udvalg af modeller, fra budget til premium.",
+			"cta": "Prøv nu"
+		},
 		"de": {
 			"title": "Modell und Preis wählen",
 			"text": "KI-Untertitel mit großer Modellauswahl – von günstig bis premium.",
 			"cta": "Jetzt ausprobieren"
+		},
+		"el": {
+			"title": "Επιλέγετε μοντέλο και τιμή",
+			"text": "AI υπότιτλοι με μεγάλη γκάμα μοντέλων, από οικονομικά έως premium.",
+			"cta": "Δοκιμάστε τώρα"
+		},
+		"es": {
+			"title": "Tú eliges modelo y precio",
+			"text": "Subtítulos con IA con una amplia elección de modelos, de económicos a premium.",
+			"cta": "Pruébalo ahora"
+		},
+		"et": {
+			"title": "Sa valid mudeli ja hinna",
+			"text": "AI subtiitrid laia mudelivalikuga, eelarvest kuni preemiumini.",
+			"cta": "Proovi nüüd"
+		},
+		"fa": {
+			"title": "شما مدل و قیمت را انتخاب می‌کنید",
+			"text": "زیرنویس‌های هوش مصنوعی با طیف گسترده‌ای از مدل‌ها، از اقتصادی تا premium.",
+			"cta": "همین حالا امتحان کنید"
+		},
+		"fi": {
+			"title": "Valitset mallin ja hinnan",
+			"text": "AI-tekstitykset laajalla mallivalikoimalla, budjetista premiumiin.",
+			"cta": "Kokeile nyt"
+		},
+		"fr": {
+			"title": "Vous choisissez le modèle et le prix",
+			"text": "Sous-titres IA avec un large choix de modèles, de l'économique au premium.",
+			"cta": "Essayer maintenant"
+		},
+		"gl": {
+			"title": "Vostede elixe modelo e prezo",
+			"text": "Subtítulos con IA cunha ampla elección de modelos, de económicos a premium.",
+			"cta": "Próbeo agora"
+		},
+		"he": {
+			"title": "אתם בוחרים מודל ומחיר",
+			"text": "כתוביות AI עם מבחר רחב של מודלים, מתקציב ועד פרימיום.",
+			"cta": "נסו עכשיו"
+		},
+		"hi": {
+			"title": "आप मॉडल और कीमत चुनते हैं",
+			"text": "बजट से प्रीमियम तक मॉडल की विकल्प के साथ AI सबटाइटल।",
+			"cta": "अभी आज़माएं"
+		},
+		"hr": {
+			"title": "Vi birate model i cijenu",
+			"text": "AI titlovi sa širokim izborom modela, od proračunskih do premium.",
+			"cta": "Isprobajte sada"
+		},
+		"hu": {
+			"title": "Ön választ modellt és árat",
+			"text": "AI feliratok széles modellválasztékkal, költséghatékonytól prémiumig.",
+			"cta": "Próbálja ki most"
+		},
+		"id": {
+			"title": "Anda pilih model dan harga",
+			"text": "Subtitel AI dengan pilihan model yang luas, dari ekonomis hingga premium.",
+			"cta": "Coba sekarang"
+		},
+		"is": {
+			"title": "Þú velur líkan og verð",
+			"text": "AI-þýðingartextar með breiðu úrvali líkana, frá fjárhagsáætlun til premium.",
+			"cta": "Prófaðu núna"
+		},
+		"it": {
+			"title": "Scegli tu modello e prezzo",
+			"text": "Sottotitoli con IA con un'ampia scelta di modelli, da economico a premium.",
+			"cta": "Provalo ora"
+		},
+		"ja": {
+			"title": "モデルと価格を選択",
+			"text": "予算向けからプレミアムまで、幅広いモデルを選べるAI字幕。",
+			"cta": "今すぐ試す"
+		},
+		"ko": {
+			"title": "모델과 가격을 선택하세요",
+			"text": "경제형부터 프리미엄까지 다양한 모델을 선택할 수 있는 AI 자막.",
+			"cta": "지금 사용해 보기"
+		},
+		"lt": {
+			"title": "Jūs renkatės modelį ir kainą",
+			"text": "AI subtitrai su plačiu modelių pasirinkimu, nuo biudžetinių iki premium.",
+			"cta": "Išbandykite dabar"
+		},
+		"lv": {
+			"title": "Jūs izvēlaties modeli un cenu",
+			"text": "AI subtitri ar plašu modeļu klāstu, no budžeta līdz premium.",
+			"cta": "Izmēģiniet tagad"
+		},
+		"mk": {
+			"title": "Вие избирате модел и цена",
+			"text": "AI преводи со широк избор на модели, од буџетни до премиум.",
+			"cta": "Испробајте сега"
+		},
+		"ms": {
+			"title": "Anda pilih model dan harga",
+			"text": "Sari kata AI dengan pilihan model yang luas, dari bajet hingga premium.",
+			"cta": "Cuba sekarang"
+		},
+		"nl": {
+			"title": "U kiest model en prijs",
+			"text": "AI-ondertitels met een ruime keuze aan modellen, van budget tot premium.",
+			"cta": "Probeer nu"
+		},
+		"no": {
+			"title": "Du velger modell og pris",
+			"text": "AI-undertekster med et bredt utvalg modeller, fra budsjett til premium.",
+			"cta": "Prøv nå"
+		},
+		"pl": {
+			"title": "Wybierasz model i cenę",
+			"text": "Napisy AI z szerokim wyborem modeli, od budżetowych po premium.",
+			"cta": "Wypróbuj teraz"
+		},
+		"pt": {
+			"title": "Escolhe o modelo e o preço",
+			"text": "Legendas com IA com uma ampla escolha de modelos, de económicos a premium.",
+			"cta": "Experimente agora"
+		},
+		"pt-br": {
+			"title": "Você escolhe o modelo e o preço",
+			"text": "Legendas com IA com uma ampla escolha de modelos, de econômicos a premium.",
+			"cta": "Experimente agora"
+		},
+		"ro": {
+			"title": "Alegeți modelul și prețul",
+			"text": "Subtitrări AI cu o gamă largă de modele, de la buget la premium.",
+			"cta": "Încercați acum"
+		},
+		"ru": {
+			"title": "Вы выбираете модель и цену",
+			"text": "AI-субтитры с широким выбором моделей, от бюджетных до премиум.",
+			"cta": "Попробовать сейчас"
+		},
+		"sk": {
+			"title": "Vyberáte si model a cenu",
+			"text": "AI titulky so širokou ponukou modelov, od rozpočtových po prémiové.",
+			"cta": "Vyskúšajte teraz"
+		},
+		"sl": {
+			"title": "Izberete model in ceno",
+			"text": "Podnapisi z AI s širokim izborom modelov, od proračunskih do premium.",
+			"cta": "Preizkusite zdaj"
+		},
+		"sq": {
+			"title": "Ju zgjidhni modelin dhe çmimin",
+			"text": "Titra me AI me një gamë të gjerë modelesh, nga buxhetor te premium.",
+			"cta": "Provojeni tani"
+		},
+		"sr": {
+			"title": "Vi birate model i cenu",
+			"text": "AI titlovi sa širokim izborom modela, od budžetskih do premium.",
+			"cta": "Isprobajte sada"
+		},
+		"sv": {
+			"title": "Du väljer modell och pris",
+			"text": "AI-undertexter med ett brett urval modeller, från budget till premium.",
+			"cta": "Prova nu"
+		},
+		"th": {
+			"title": "คุณเลือกโมเดลและราคา",
+			"text": "คำบรยาย AI พร้อมตัวเลือกโมเดลที่หลากหลาย ตั้งแต่ราคาประหยัดไปจนถึงพรีเมียม",
+			"cta": "ลองใช้เลย"
+		},
+		"tl": {
+			"title": "Pinipili mo ang model at presyo",
+			"text": "AI subtitles na may malawak na pagpili ng mga model, mula budget hanggang premium.",
+			"cta": "Subukan ngayon"
+		},
+		"tr": {
+			"title": "Modeli ve fiyatı siz seçiyorsunuz",
+			"text": "Bütçeden premium'a kadar geniş model seçeneğiyle YZ altyazılar.",
+			"cta": "Hemen deneyin"
+		},
+		"uk": {
+			"title": "Ви обираєте модель і ціну",
+			"text": "AI-субтитри з широким вибором моделей, від бюджетних до преміум.",
+			"cta": "Спробувати зараз"
+		},
+		"ur": {
+			"title": "آپ ماڈل اور قیمت منتخب کرتے ہیں",
+			"text": "بجٹ سے پریمیم تک ماڈلز کی وسیع انتخاب کے ساتھ AI ذیلی عنوان۔",
+			"cta": "ابھی آزمائیں"
+		},
+		"uz": {
+			"title": "Siz model va narxni tanlaysiz",
+			"text": "Byudjetdan premiumgacha keng model tanlovi bilan AI subtitrlar.",
+			"cta": "Hozir sinab ko'ring"
+		},
+		"vi": {
+			"title": "Bạn chọn mô hình và giá",
+			"text": "Phụ đề AI với nhiều lựa chọn mô hình, từ tiết kiệm đến cao cấp.",
+			"cta": "Thử ngay"
+		},
+		"zh-cn": {
+			"title": "您选择模型和价格",
+			"text": "AI字幕提供从经济型到高级的多种模型选择。",
+			"cta": "立即试用"
+		},
+		"zh-tw": {
+			"title": "您選擇模型和價格",
+			"text": "AI字幕提供從經濟型到高級的多種模型選擇。",
+			"cta": "立即試用"
 		}
 	}
 }

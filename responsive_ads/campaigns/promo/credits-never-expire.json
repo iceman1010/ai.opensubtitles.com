@@ -5,10 +5,260 @@
 			"text": "Subtitle translation & transcription. Save up to 30% on bigger packs.",
 			"cta": "Try it now"
 		},
+		"af": {
+			"title": "Krediete wat nooit verval nie",
+			"text": "Onderskrifvertaling en -transkripsie. Spaar tot 30% op groter pakkette.",
+			"cta": "Probeer nou"
+		},
+		"ar": {
+			"title": "أرصدة لا تنتهي صلاحيتها",
+			"text": "ترجمة ونسخ الترجمات. وفّر حتى 30٪ على الباقات الأكبر.",
+			"cta": "جرّب الآن"
+		},
+		"az": {
+			"title": "Heç vaxt bitməyən kreditlər",
+			"text": "Altyazı tərcüməsi və transkripsiyası. Daha böyük paketlərdə 30%-ə qədər qənaət edin.",
+			"cta": "İndi sınayın"
+		},
+		"be": {
+			"title": "Крэдыты, якія ніколі не заканчваюцца",
+			"text": "Пераклад і транскрыбцыя субтытраў. Эканомце да 30% на большых пакетах.",
+			"cta": "Спрабаваць зараз"
+		},
+		"bg": {
+			"title": "Кредити, които никога не изтичат",
+			"text": "Превод и транскрипция на субтитри. Спестете до 30% за по-големи пакети.",
+			"cta": "Опитайте сега"
+		},
+		"bs": {
+			"title": "Krediti koji nikad ne ističu",
+			"text": "Prevod i transkripcija titlova. Uštedite do 30% na većim paketima.",
+			"cta": "Isprobajte sada"
+		},
+		"ca": {
+			"title": "Crèdits que mai no caduquen",
+			"text": "Traducció i transcripció de subtítols. Estalvieu fins a un 30% en paquets més grans.",
+			"cta": "Proveu-ho ara"
+		},
+		"cs": {
+			"title": "Kredity, které nikdy nevyprší",
+			"text": "Překlad a transkripce titulků. Ušetřete až 30 % na větších balíčcích.",
+			"cta": "Vyzkoušet nyní"
+		},
+		"da": {
+			"title": "Kreditter der aldrig udløber",
+			"text": "Undertekstoversættelse og -transskription. Spar op til 30 % på større pakker.",
+			"cta": "Prøv nu"
+		},
 		"de": {
 			"title": "Credits, die nie verfallen",
 			"text": "Untertitel übersetzen & transkribieren. Bei größeren Paketen bis zu 30 % sparen.",
 			"cta": "Jetzt ausprobieren"
+		},
+		"el": {
+			"title": "Πιστώσεις που δεν λήγουν ποτέ",
+			"text": "Μετάφραση και μεταγραφή υποτίτλων. Εξοικονομήστε έως 30% σε μεγαλύτερα πακέτα.",
+			"cta": "Δοκιμάστε τώρα"
+		},
+		"es": {
+			"title": "Créditos que nunca caducan",
+			"text": "Traducción y transcripción de subtítulos. Ahorra hasta un 30% en paquetes más grandes.",
+			"cta": "Pruébalo ahora"
+		},
+		"et": {
+			"title": "Krediidid, mis kunagi ei aegu",
+			"text": "Subtiitrite tõlge ja transkribeerimine. Säästa kuni 30% suurematel pakettidel.",
+			"cta": "Proovi nüüd"
+		},
+		"fa": {
+			"title": "اعتباری که هرگز منقضی نمی‌شود",
+			"text": "ترجمه و رونویسی زیرنویس. تا 30% روی بسته‌های بزرگ‌تر صرفه‌جویی کنید.",
+			"cta": "همین حالا امتحان کنید"
+		},
+		"fi": {
+			"title": "Luotot, jotka eivät vanhene koskaan",
+			"text": "Tekstitysten käännös ja litterointi. Säästä jopa 30 % suuremmista paketeista.",
+			"cta": "Kokeile nyt"
+		},
+		"fr": {
+			"title": "Des crédits qui n'expirent jamais",
+			"text": "Traduction et transcription de sous-titres. Économisez jusqu'à 30 % sur les packs plus grands.",
+			"cta": "Essayer maintenant"
+		},
+		"gl": {
+			"title": "Créditos que nunca caducan",
+			"text": "Tradución e transcrición de subtítulos. Aforre ata un 30% en paquetes máis grandes.",
+			"cta": "Próbeo agora"
+		},
+		"he": {
+			"title": "קרדיטים שלעולם לא פגים",
+			"text": "תרגום ותעתוק כתוביות. חסכו עד 30% בחבילות גדולות יותר.",
+			"cta": "נסו עכשיו"
+		},
+		"hi": {
+			"title": "क्रेडिट जो कभी समाप्त नहीं होते",
+			"text": "सबटाइटल अनुवाद और ट्रांसक्रिप्शन। बड़े पैक पर 30% तक बचाएं।",
+			"cta": "अभी आज़माएं"
+		},
+		"hr": {
+			"title": "Krediti koji nikad ne istječu",
+			"text": "Prevod i transkripcija titlova. Uštedite do 30% na većim paketima.",
+			"cta": "Isprobajte sada"
+		},
+		"hu": {
+			"title": "Soha nem lejáró kredit",
+			"text": "Feliratfordítás és -transzkripció. Spóroljon akár 30%-ot a nagyobb csomagokon.",
+			"cta": "Próbálja ki most"
+		},
+		"id": {
+			"title": "Kredit yang tidak pernah kedaluwarsa",
+			"text": "Terjemahan dan transkripsi subtitel. Hemat hingga 30% untuk paket lebih besar.",
+			"cta": "Coba sekarang"
+		},
+		"is": {
+			"title": "Kredit sem renna aldrei út",
+			"text": "Þýðing og ritun þýðingartexta. Sparaðu allt að 30% á stærri pökkum.",
+			"cta": "Prófaðu núna"
+		},
+		"it": {
+			"title": "Crediti che non scadono mai",
+			"text": "Traduzione e trascrizione di sottotitoli. Risparmia fino al 30% sui pacchetti più grandi.",
+			"cta": "Provalo ora"
+		},
+		"ja": {
+			"title": "期限切れなしのクレジット",
+			"text": "字幕の翻訳と文字起こし。大きなパックで最大30%お得。",
+			"cta": "今すぐ試す"
+		},
+		"ko": {
+			"title": "만료되지 않는 크레딧",
+			"text": "자막 번역 및 전사. 더 큰 패키지에서 최대 30% 절약하세요.",
+			"cta": "지금 사용해 보기"
+		},
+		"lt": {
+			"title": "Kreditai, kurie niekada nenusenka",
+			"text": "Subtitrų vertimas ir transkripcija. Sutaupykite iki 30% didesniuose paketuose.",
+			"cta": "Išbandykite dabar"
+		},
+		"lv": {
+			"title": "Kredīti, kas nekad nebeidzas",
+			"text": "Subtitru tulkošana un transkribēšana. Ietaupiet līdz 30% lielākos paketēs.",
+			"cta": "Izmēģiniet tagad"
+		},
+		"mk": {
+			"title": "Кредити што никогаш не истекуваат",
+			"text": "Превод и транскрипција на преводи. Заштедете до 30% на поголеми пакети.",
+			"cta": "Испробајте сега"
+		},
+		"ms": {
+			"title": "Kredit yang tidak pernah luput",
+			"text": "Terjemahan dan transkripsi sari kata. Jimat sehingga 30% untuk pakej lebih besar.",
+			"cta": "Cuba sekarang"
+		},
+		"nl": {
+			"title": "Tegoeden die nooit verlopen",
+			"text": "Ondertitelvertaling en -transcriptie. Bespaar tot 30% op grotere pakketten.",
+			"cta": "Probeer nu"
+		},
+		"no": {
+			"title": "Kreditter som aldri utløper",
+			"text": "Undertekstoversettelse og -transkripsjon. Spar opptil 30% på større pakker.",
+			"cta": "Prøv nå"
+		},
+		"pl": {
+			"title": "Kredity, które nigdy nie wygasają",
+			"text": "Tłumaczenie i transkrypcja napisów. Zaoszczędź do 30% na większych pakietach.",
+			"cta": "Wypróbuj teraz"
+		},
+		"pt": {
+			"title": "Créditos que nunca expiram",
+			"text": "Tradução e transcrição de legendas. Poupe até 30% em pacotes maiores.",
+			"cta": "Experimente agora"
+		},
+		"pt-br": {
+			"title": "Créditos que nunca expiram",
+			"text": "Tradução e transcrição de legendas. Economize até 30% em pacotes maiores.",
+			"cta": "Experimente agora"
+		},
+		"ro": {
+			"title": "Creditări care nu expiră niciodată",
+			"text": "Traducere și transcriere de subtitrări. Economisiți până la 30% la pachetele mai mari.",
+			"cta": "Încercați acum"
+		},
+		"ru": {
+			"title": "Кредиты, которые никогда не истекают",
+			"text": "Перевод и транскрипция субтитров. Экономьте до 30% на больших пакетах.",
+			"cta": "Попробовать сейчас"
+		},
+		"sk": {
+			"title": "Kredity, ktoré nikdy nevypršia",
+			"text": "Preklad a transkripcia titulkov. Ušetrite až 30 % na väčších balíčkoch.",
+			"cta": "Vyskúšajte teraz"
+		},
+		"sl": {
+			"title": "Krediti, ki nikoli ne potečejo",
+			"text": "Prevod in transkripcija podnapisov. Prihranite do 30 % pri večjih paketih.",
+			"cta": "Preizkusite zdaj"
+		},
+		"sq": {
+			"title": "Kreditë që skadojnë kurrë",
+			"text": "Përkthimi dhe transkriptimi i titrave. Kurseni deri në 30% në paketa më të mëdha.",
+			"cta": "Provojeni tani"
+		},
+		"sr": {
+			"title": "Krediti koji nikad ne ističu",
+			"text": "Prevod i transkripcija titlova. Uštedite do 30% na većim paketima.",
+			"cta": "Isprobajte sada"
+		},
+		"sv": {
+			"title": "Krediter som aldrig löper ut",
+			"text": "Undertextöversättning och -transkription. Spara upp till 30% på större paket.",
+			"cta": "Prova nu"
+		},
+		"th": {
+			"title": "เครดิตที่ไม่มีวันหมดอายุ",
+			"text": "การแปลและถอดคำบรรยาย ประหยัดได้สูงสุด 30% สำหรับแพ็กใหญ่ขึ้น",
+			"cta": "ลองใช้เลย"
+		},
+		"tl": {
+			"title": "Credits na hindi kailanman nag-e-expire",
+			"text": "Pagsasalin at pag-transcribe ng subtitles. Magtipid hanggang 30% sa mas malalaking pakete.",
+			"cta": "Subukan ngayon"
+		},
+		"tr": {
+			"title": "Hiç süresi dolmayan krediler",
+			"text": "Altyazı çevirisi ve transkripsiyonu. Daha büyük paketlerde %30'a kadar tasarruf edin.",
+			"cta": "Hemen deneyin"
+		},
+		"uk": {
+			"title": "Кредити, які ніколи не закінчуються",
+			"text": "Переклад і транскрипція субтитрів. Економте до 30% на більших пакетах.",
+			"cta": "Спробувати зараз"
+		},
+		"ur": {
+			"title": "کریڈٹ جو کبھی ختم نہیں ہوتے",
+			"text": "ذیلی عنوان کا ترجمہ اور نقل۔ بڑے پیکیجز پر 30% تک بچائیں۔",
+			"cta": "ابھی آزمائیں"
+		},
+		"uz": {
+			"title": "Hech qachon tugamaydigan kreditlar",
+			"text": "Subtitr tarjimasi va transkripsiyasi. Kattaroq paketlarda 30% gacha tejang.",
+			"cta": "Hozir sinab ko'ring"
+		},
+		"vi": {
+			"title": "Tín dụng không bao giờ hết hạn",
+			"text": "Dịch và chuyển ngữ phụ đề. Tiết kiệm tới 30% trên các gói lớn hơn.",
+			"cta": "Thử ngay"
+		},
+		"zh-cn": {
+			"title": "永不过期的积分",
+			"text": "字幕翻译和转录。更大套餐可省高达30%。",
+			"cta": "立即试用"
+		},
+		"zh-tw": {
+			"title": "永不過期的點數",
+			"text": "字幕翻譯和轉錄。更大方案可省高達30%。",
+			"cta": "立即試用"
 		}
 	}
 }

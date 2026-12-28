@@ -12,7 +12,9 @@
 	const TITLE_SCALES = [1, 0.9, 0.8, 0.7];
 	const TITLE_SCALES_UP = [1.1, 1.2, 1.3, 1.45, 1.6];
 	const BRAND_SCALES = [1, 1.15, 1.3, 1.45, 1.6];
-	const LANDSCAPE_CONFIGS = [['full', 'row'], ['full', 'stack'], ['mid', 'row'], ['compact', 'show'], ['compact', 'row'], ['minimal', 'row']];
+	const RTL_LANGS = ['ar', 'he', 'fa', 'ur'];
+	const COPY_MIN_RATIO = 0.4;
+	const LANDSCAPE_CONFIGS = [['full', 'row'], ['full', 'stack'], ['full', 'row', 'column'], ['full', 'stack', 'column'], ['mid', 'row'], ['compact', 'show'], ['compact', 'row'], ['mid', 'row', 'column'], ['compact', 'show', 'column'], ['compact', 'row', 'column'], ['minimal', 'row']];
 	const PORTRAIT_CONFIGS = [['full', 'stack'], ['mid', 'row'], ['compact', 'row'], ['minimal', 'row']];
 
 	const CSS = `
@@ -132,6 +134,10 @@
 .aios-row[data-tier="compact"] .aios-brand,.aios-row[data-tier="compact"] .aios-text{display:none}
 .aios-row[data-tier="compact"][data-brand="show"] .aios-brand{display:flex}
 .aios-row[data-tier="minimal"] .aios-brand,.aios-row[data-tier="minimal"] .aios-text,.aios-row[data-tier="minimal"] .aios-copy{display:none}
+.aios-row[data-layout="column"]{flex-direction:column;gap:10px}
+.aios-row[data-layout="column"] .aios-copy{flex:0 0 auto;align-items:center}
+.aios-row[data-layout="column"] .aios-title{text-align:center}
+.aios-row[data-layout="column"] .aios-text{text-align:center}
 `;
 
 	const PROCESSED_SCRIPTS = new WeakSet();
@@ -446,6 +452,7 @@
 		const titleEl = root.querySelector('.aios-title');
 		const textEl = root.querySelector('.aios-text');
 		const ctaEl = root.querySelector('.aios-cta');
+		const copyEl = root.querySelector('.aios-copy');
 		const fitEls = [brandEl, titleEl, textEl, ctaEl];
 		const orb = makeOrbs(hostEl, rootDiv, root.querySelector('.aios-orbs'));
 
@@ -474,6 +481,19 @@
 			row.dataset.wrap = (h > w || (!autoH && h >= TIGHT_HEIGHT_MAX)) ? '1' : '0';
 			const configs = h > w ? PORTRAIT_CONFIGS : LANDSCAPE_CONFIGS;
 			const clipped = (el) => el.offsetWidth > 0 && el.scrollWidth > el.clientWidth + 1;
+			const naturalWidth = (el) => {
+				if (!el.offsetWidth) return 0;
+				const prev = el.style.width;
+				el.style.width = 'max-content';
+				const n = el.offsetWidth;
+				el.style.width = prev;
+				return n;
+			};
+			const squeezed = () => {
+				if (!copyEl.offsetWidth) return false;
+				const nat = Math.max(naturalWidth(titleEl), naturalWidth(textEl));
+				return nat > 0 && copyEl.clientWidth < COPY_MIN_RATIO * nat;
+			};
 			const overlaps = () => {
 				const rects = fitEls.filter((el) => el.offsetWidth > 0).map((el) => el.getBoundingClientRect());
 				for (let i = 0; i < rects.length; i++) {
@@ -484,9 +504,10 @@
 				}
 				return false;
 			};
-			for (const [tier, brand] of configs) {
+			for (const [tier, brand, layout] of configs) {
 				row.dataset.tier = tier;
 				row.dataset.brand = brand;
+				row.dataset.layout = layout || 'row';
 				for (const scale of TITLE_SCALES) {
 					row.style.setProperty('--aios-title-scale', String(scale));
 					row.style.setProperty('--aios-up-scale', '1');
@@ -496,7 +517,7 @@
 						|| clipped(brandEl) || clipped(titleEl) || clipped(textEl) || clipped(ctaEl)
 						|| overlaps();
 					const tooTall = !autoH && row.scrollHeight > h + 1;
-					if (!tooWide && !tooTall) {
+					if (!tooWide && !tooTall && !squeezed()) {
 						let bestBrand = 1;
 						if (getComputedStyle(brandEl).display !== 'none') {
 							for (let bi = 1; bi < BRAND_SCALES.length; bi++) {
@@ -551,7 +572,7 @@
 				return;
 			}
 			const texts = cfg.languages[lang];
-			rootDiv.setAttribute('dir', texts.dir || 'ltr');
+			rootDiv.setAttribute('dir', texts.dir || (RTL_LANGS.indexOf(lang) >= 0 ? 'rtl' : 'ltr'));
 			rootDiv.setAttribute('aria-label', texts.title || campaign);
 			brandTextEl.textContent = cfg.brand || '';
 			if (cfg.logo) {

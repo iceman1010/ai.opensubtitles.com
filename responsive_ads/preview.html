@@ -36,11 +36,12 @@
 </head>
 <body>
 <h1>responsive_ads preview</h1>
-<p class="lead">Dashed boxes are the publisher's target divs. The theme button mimics the site's html data-theme toggle. Variant rotation: one ad per page impression; reload this page to see the next variant in the session (all variants shown once before looping). The Campaign/Variant dropdowns pin every slot to one campaign or one wording (Mixed restores rotation).</p>
+<p class="lead">Dashed boxes are the publisher's target divs. The theme button mimics the site's html data-theme toggle. Variant rotation: one ad per page impression; reload this page to see the next variant in the session (all variants shown once before looping). The Campaign/Variant dropdowns pin every slot to one campaign or one wording (Mixed restores rotation). The Language dropdown overrides the browser language for every slot (Auto restores browser detection).</p>
 <div class="controls">
 	<button id="theme-toggle" type="button">Toggle page theme</button>
 	<select id="campaign-select" aria-label="Campaign"></select>
 	<select id="variant-select" aria-label="Variant" hidden></select>
+	<select id="lang-select" aria-label="Language" hidden></select>
 </div>
 
 <div class="slot">
@@ -104,13 +105,18 @@
 </div>
 
 <div class="slot">
-	<p class="slot-label">300 &times; 250 rectangle &rarr; horizontal, brand stacked when tight</p>
+	<p class="slot-label">300 &times; 250 rectangle &rarr; full creative in a column layout</p>
 	<div class="target" id="s13" style="width:300px;height:250px"></div>
 </div>
 
 <div class="slot">
 	<p class="slot-label">300 &times; 600 half-page &rarr; portrait layout</p>
 	<div class="target" id="s14" style="width:300px;height:600px"></div>
+</div>
+
+<div class="slot">
+	<p class="slot-label">363 &times; 305, data-aios-ad-lang="ja" &rarr; readable copy, no squeezed strip</p>
+	<div class="target" id="s16" style="width:363px;height:305px"></div>
 </div>
 
 <div class="slot">
@@ -165,17 +171,21 @@
 		var CAMPAIGNS = ['promo'];
 		var EXTRAS = {
 			s10: { 'data-aios-ad-theme': 'dark' },
-			s11: { 'data-aios-ad-lang': 'de' }
+			s11: { 'data-aios-ad-lang': 'de' },
+			s16: { 'data-aios-ad-lang': 'ja' }
 		};
 		var KEY_C = 'aios-embed:preview-campaign';
 		var KEY_V = 'aios-embed:preview-variant';
 		var KEY_S = 'aios-embed:preview-seeded';
+		var KEY_L = 'aios-embed:preview-lang';
 
 		var camp = '';
 		var vari = '';
+		var lang = '';
 		try {
 			camp = sessionStorage.getItem(KEY_C) || '';
 			vari = sessionStorage.getItem(KEY_V) || '';
+			lang = sessionStorage.getItem(KEY_L) || '';
 		} catch (e) {}
 		if (CAMPAIGNS.indexOf(camp) < 0) { camp = ''; vari = ''; }
 
@@ -199,6 +209,7 @@
 
 		var campSel = document.getElementById('campaign-select');
 		var variSel = document.getElementById('variant-select');
+		var langSel = document.getElementById('lang-select');
 
 		function addOption(sel, value, label) {
 			var o = document.createElement('option');
@@ -210,6 +221,29 @@
 		addOption(campSel, '', 'Mixed (default)');
 		CAMPAIGNS.forEach(function (c) { addOption(campSel, c, c); });
 		campSel.value = camp;
+
+		addOption(langSel, '', 'Auto (browser)');
+
+		function fillLanguages() {
+			var fetchCamp = camp || CAMPAIGNS[0];
+			if (!fetchCamp) return Promise.resolve();
+			return fetch('campaigns/' + encodeURIComponent(fetchCamp) + '.json', { credentials: 'omit' })
+				.then(function (r) { return r.ok ? r.json() : null; })
+				.then(function (m) {
+					if (!m || !Array.isArray(m.variants) || !m.variants.length) return;
+					return fetch('campaigns/' + encodeURIComponent(fetchCamp) + '/' + encodeURIComponent(m.variants[0]) + '.json', { credentials: 'omit' })
+						.then(function (r) { return r.ok ? r.json() : null; })
+						.then(function (v) {
+							var langs = v && v.languages ? Object.keys(v.languages) : [];
+							langs.forEach(function (lc) {
+								if (lc !== 'en') addOption(langSel, lc, lc);
+							});
+							langSel.value = langs.indexOf(lang) >= 0 ? lang : '';
+							langSel.hidden = false;
+						});
+				})
+				.catch(function () { langSel.hidden = true; });
+		}
 
 		function fillVariants(selected) {
 			if (!camp) { variSel.hidden = true; return Promise.resolve(); }
@@ -242,8 +276,16 @@
 			} catch (e) {}
 			location.reload();
 		});
+		langSel.addEventListener('change', function () {
+			try {
+				if (langSel.value) sessionStorage.setItem(KEY_L, langSel.value);
+				else sessionStorage.removeItem(KEY_L);
+			} catch (e) {}
+			location.reload();
+		});
 
 		fillVariants(vari);
+		fillLanguages();
 
 		var targets = document.querySelectorAll('.target');
 		for (var i = 0; i < targets.length; i++) {
@@ -252,9 +294,13 @@
 			s.src = 'embed.js';
 			s.setAttribute('data-aios-ad-target', targets[i].id);
 			if (camp) s.setAttribute('data-aios-ad-campaign', camp);
+			if (lang) s.setAttribute('data-aios-ad-lang', lang);
 			var extras = EXTRAS[targets[i].id];
 			if (extras) {
-				Object.keys(extras).forEach(function (k) { s.setAttribute(k, extras[k]); });
+				Object.keys(extras).forEach(function (k) {
+					if (lang && k === 'data-aios-ad-lang') return;
+					s.setAttribute(k, extras[k]);
+				});
 			}
 			document.body.appendChild(s);
 		}

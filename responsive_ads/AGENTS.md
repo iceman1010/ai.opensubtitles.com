@@ -1,9 +1,8 @@
 # AGENTS.md — responsive_ads (promo embed)
 
-Agent rules for THIS folder only. The site-wide rules live in the repo-root
-`AGENTS.md` and `website/AGENTS.md`; they still apply. This file records
-what the owner wants from the promo-embed project and what earlier sessions
-learned the hard way. Read it before touching anything here.
+Folder rules for the promo embed. The repo-root `AGENTS.md` and
+`website/AGENTS.md` still apply here — do not repeat them in this file.
+Read this before touching anything here.
 
 ## What this project is
 
@@ -14,116 +13,89 @@ No dependencies, modern browsers only, everything lives in this folder.
 
 Owner goals, in priority order:
 
-1. The ad must visually match the website (tokens, logo, typography) and
-   carry the site's effects (bokeh background, nav flash).
-2. It must fit any slot without ever cutting content short, wrapping into
-   a slideshow, or overlapping elements — it steps down instead.
-3. Campaign content is updatable from our side (campaign JSON) without
+1. Visually match the website (tokens, logo, typography) and carry its
+   effects (bokeh background, nav flash).
+2. Fit any slot without ever cutting content short, wrapping into a
+   slideshow, or overlapping — it steps down instead.
+3. Campaign content updatable from our side (campaign JSON), no
    publisher changes.
-4. Multilingual, following the website's spirit: browser language decides,
-   never geo-IP, never auto-redirect (owner decision 2026-12-26 — do not
-   reintroduce Accept-Language or Cloudflare-country logic).
+4. Multilingual in the website's spirit: browser language decides, never
+   geo-IP, never auto-redirect (do not reintroduce Accept-Language or
+   Cloudflare-country logic).
 
 ## Owner decisions already taken (do not relitigate)
 
-- First/primary size: 728 x 90. Height of the ad comes from the target div
-  (auto-height only when the div has none).
-- Language: `data-aios-ad-lang` → browser languages (exact, then base
-  language) → `en`. No prompt, no geo.
+- First/primary size 728 x 90; height from the target div (auto-height
+  only when the div has none).
+- Language: `data-aios-ad-lang` → browser languages (exact, then base) →
+  `en`. No prompt, no geo.
 - Theme: `data-aios-ad-theme` → host `<html data-theme>` →
   `prefers-color-scheme`, followed live.
 - CTA: locale-prefixed homepage of ai.opensubtitles.com, new tab,
-  `rel="noopener"`; UTM: `utm_source` = page hostname, `utm_medium=embed`,
-  `utm_campaign` = campaign id, `utm_content` = variant id (when variants
-  exist).
-- First campaign wording (EN + DE) is the `ai-subtitles-in-seconds` variant
-  (approved text).
-- Variations: multiple files, NOT one file. `campaigns/<campaign>.json` is a
-  manifest (shared `brand`/`logo`/`url` + `variants` id list);
-  each variation is `campaigns/<campaign>/<id>.json` (texts/translations
-  only, filename = descriptive id). Brand/logo/url stay shared.
-- Rotation: per impression (page load), not a timed on-page carousel. One ad
-  per page. Shuffle-bag in `sessionStorage` key `aios-embed:v1:<campaign>`
-  shows every variant once per session before looping; reshuffles on
-  exhaustion. Storage blocked/unavailable → random variant fallback (ad still
-  renders). "Session" = browser tab session (sessionStorage), decided
-  2026-12-27.
+  `rel="noopener"`; UTM `utm_source` = hostname, `utm_medium` = embed,
+  `utm_campaign` = campaign id, `utm_content` = variant id.
+- Variations are multiple files: `campaigns/<campaign>.json` manifest
+  (shared `brand`/`logo`/`url` + `variants` id list), each variant its
+  own `campaigns/<campaign>/<id>.json` (texts/translations only).
+- Rotation: per impression (page load), one ad per page. Shuffle-bag in
+  `sessionStorage` key `aios-embed:v1:<campaign>` shows every variant
+  once per session before looping, reshuffles on exhaustion; storage
+  blocked → random variant fallback (ad still renders).
 - Headline scales down at most 30% before a tier is given up
   (`TITLE_SCALES`, floor 0.7).
-- Watermark logo: 75% transparent (opacity .25), sized to 90% of the
-  slot's smaller dimension, ONLY when the brand element cannot be
-  displayed — never as a substitute where the real brand fits
-  (`compact` + brand keeps it visible in wide short slots like 728x48).
-- Source of truth is THIS folder. **Nothing may be created, changed or
-  deleted under `website/`** — on 2026-12-26 the two symlinks that had been
-  placed in `website/public/embed/` were removed on owner order. Serving
-  is entirely undecided (path, subdomain, CORS, cache lifetimes).
+- Watermark: opacity .14, sized to 90% of the slot's smaller dimension,
+  ONLY when the brand element cannot be displayed — never as a substitute
+  where the real brand fits.
+- Source of truth is THIS folder. Nothing may be created, changed or
+  deleted under `website/` without an explicit per-item order in the
+  current message (symlinks put there were removed on owner
+  order — ask, never assume). Serving (path, subdomain, CORS, caches)
+  is undecided.
 - No "ad"/"ads"/"banner" in any URL or filename (ad blockers filter on
   those).
 
-## How to work here (session lessons — follow these)
+## How to work here
 
-- **Nothing under `website/` without an explicit per-item order in the
-  current message.** Even when an earlier approved plan mentions it, and
-  even when the owner asked a question that could be read as approval
-  (2026-12-26 correction: `website/public/embed/` symlinks were created
-  this way after the owner had said not to mix into `website/` — the
-  ambiguity had to be asked about, not assumed. Owner: "not acceptable").
-- **No trial-and-error loops.** The owner stopped a session for burning
-  tokens on fix-fail-fix cycles without consulting. Rule: when a test
-  result surprises you, STOP, measure, report the finding in plain
-  language, propose the fix, wait for approval — then implement in one
-  bounded pass. Announce the number of verification runs you expect to
-  need and stay within it.
-- **Measure, never guess.** Tier choices, overflow, overlap and scaling
-  must be reasoned from `getBoundingClientRect`/`scrollWidth`/`scrollHeight`
-  measurements, not from estimated text widths. Every test expectation
-  must be grounded in a measurement taken from the live page. Test
-  assertions are only ever changed to match a MEASURED behaviour, with the
-  reason stated to the owner; silently weakening assertions to go green is
-  forbidden.
-- **Every decision belongs to the owner**: wording, campaign naming,
-  branding, floors and tuning constants, opacity/scale values, UTM values,
-  serving. Report → propose exact change → wait → execute. When he says
-  "follow your recommendation", implement exactly that and nothing extra.
-- **Git is the owner's job.** No git commands. Symlinks are created with
-  plain `ln -s` when he asks. Never edit version files.
-- **Side effects need mentioning first**: local servers, screenshots,
-  fixtures. The preview server is `python3 -m http.server 8123` in this
-  folder; fetch does not work over `file://`.
-- **Console dumps are not progress reports.** Summarize findings in tables
-  or short lines, not raw JSON.
+- **No trial-and-error loops.** A surprising test result → STOP, measure,
+  report in plain language, propose the fix, wait, then implement in one
+  bounded pass. Announce how many verification runs you expect and stay
+  within that number.
+- **Measure, never guess.** Fit, tier, overlap and scaling decisions come
+  from `getBoundingClientRect`/`scrollWidth`/`scrollHeight` on the live
+  page. Test assertions change only to match a MEASURED behaviour, with
+  the reason stated; weakening assertions to go green is forbidden.
+- **Every decision belongs to the owner** (wording, naming, floors,
+  tuning constants, opacity/scale values, UTM, serving): report → propose
+  exact change → wait → execute. "Follow your recommendation" means
+  exactly that, nothing extra.
+- **Side effects are mentioned first** (servers, screenshots, fixtures).
+  Preview server: `python3 -m http.server 8123` in this folder; fetch
+  does not work over `file://`.
+- Summarize findings in tables or short lines — never dump raw JSON.
 
-## Architecture facts (settled)
+## Architecture facts (settled — mechanics live in README)
 
-- `embed.js` — one IIFE, no dependencies. Scans
-  `script[data-aios-ad-target]` tags (re-runs on DOMContentLoaded if a
-  target was not parsed yet), one Shadow DOM root (mode open) per target.
-  Loads campaign manifest (`campaigns/<id>.json`); if it lists `variants`,
-  picks the next unseen variant via a sessionStorage shuffle-bag and loads
-  `campaigns/<id>/<variant>.json`, then renders. Legacy single-file campaigns
-  (no `variants`) render in one fetch as before.
-- Tokens: declared on `:host` as `--aios-*: var(--site-token, fallback)`,
-  dark fallbacks under `:host([data-theme="dark"])`. The site's tokens
-  inherit THROUGH the shadow boundary, so on ai.opensubtitles.com the ad
-  follows theme AND user accent; elsewhere the mirrored fallback palette
-  applies (values copied from `website/ui/css/caption-light/00-tokens.css`
-  — if tokens change there, update the mirror; a generated sync was
-  discussed, not decided).
-- Fit engine: per slot, tries `LANDSCAPE_CONFIGS` / `PORTRAIT_CONFIGS`
-  (orientation = height > width), each with `TITLE_SCALES`. Checks:
-  row overflow, per-element `scrollWidth` clipping, sibling rect overlap.
-  Fails → next config; nothing fits → empty div. ResizeObserver re-fits.
-- Watermark: `div.aios-watermark` between orb canvas and content; only
-  shown when `logoOk` and the brand element computes `display:none`;
-  sized by `sizeWatermark()` from the logo's natural aspect ratio.
-- Orbs: `makeOrbs()` — canvas + rAF per instance, palette from
-  `--accent`, `buildBlobs` count/radius/speed/blur proportional to slot;
-  recolor via the theme MutationObserver (`data-theme` + `style` attrs).
-- Flash: `aios-nav-glow-pulse` / `aios-nav-glow-focus-pulse` keyframes on
-  all inner elements, triggered by row hover / `:focus-within` /
-  `aios-flash-intro` class (added once on first render, removed on
-  `animationend`).
+- `embed.js` — one IIFE, no deps; one open Shadow DOM per target
+  (`script[data-aios-ad-target]`, re-runs on DOMContentLoaded if the
+  target parsed late). Manifest `campaigns/<id>.json` → shuffle-bag picks
+  the variant → `campaigns/<id>/<variant>.json`. Legacy single-file
+  campaigns (no `variants`) still render in one fetch.
+- Tokens: `:host` declares `--aios-*: var(--site-token, fallback)`, dark
+  fallbacks under `:host([data-theme="dark"])`. Site tokens inherit
+  THROUGH the shadow boundary (theme + accent on ai.opensubtitles.com);
+  elsewhere the mirrored palette copied from `00-tokens.css` applies —
+  update the mirror if that file changes.
+- Fit engine: config ladder × `TITLE_SCALES` rejects row overflow,
+  per-element clipping, rect overlap, and copy squeeze — a visible copy
+  block must keep ≥ `COPY_MIN_RATIO` (0.4) of its natural single-line
+  width, skipped when the copy is hidden so `minimal` stays reachable.
+  Nothing fits → empty div; ResizeObserver re-fits. Column pass order,
+  scales and floors: README § Sizing. `minimal` (CTA only) is reachable
+  only when neither orientation fits.
+- Watermark only when `logoOk` and the brand is `display:none`; sized by
+  `sizeWatermark()`. Orbs (`makeOrbs`): canvas + rAF, palette from
+  `--accent`, recolored by the theme MutationObserver. Flash keyframes
+  on row hover / `:focus-within` / one-shot `aios-flash-intro`.
 
 ## Known pitfalls (each cost a debugging session — do not rediscover)
 
@@ -144,32 +116,45 @@ Owner goals, in priority order:
   (`new URL('campaigns/<id>.json', tag.src)` for the manifest, then
   `campaigns/<id>/<variant>.json` for the variant) — keep the folder
   structure stable or both preview and production break.
-- A legacy single-file campaign JSON (no `variants` list) is treated as one
-  creative and still works (back-compat).
+- A legacy single-file campaign JSON (no `variants` list) is treated as
+  one creative and still works (back-compat).
 
 ## Tests
 
 - `tests/embed-check.js` — playwright MCP snippet, run via
   `browser_run_code_unsafe({ filename: 'responsive_ads/tests/embed-check.js' })`
-  against `http://127.0.0.1:8123/preview.html` (server: see above). 32
+  against `http://127.0.0.1:8123/preview.html` (server: see above). 33
   checks: tiers/orientation/scale per slot, floor, theme, language, UTM
-  (incl. `utm_content`), locale prefix, resize re-fit, color-scheme
-  fallback, variant rotation (all-seen-before-loop) and storage-blocked
-  fallback. Rotation tests use route-intercepted fixture campaigns (no
-  extra files on disk).
+  (incl. `utm_content`), locale prefix, copy readability (s16, Japanese
+  363x305), resize re-fit, color-scheme fallback, variant rotation
+  (all-seen-before-loop) and storage-blocked fallback. Rotation tests
+  use route-intercepted fixture campaigns (no extra files on disk).
 - `tests/preview-*.png` are generated screenshots, not inputs. Regenerate
   after visual changes; owner decides whether they get committed.
 - When adding a slot or feature: extend `preview.html` AND the snippet;
   ground every new assertion in a measurement first.
 
-## Open items (as of 2026-12-27)
+## Open items
 
 - Serving decisions by owner: public path confirmation, CORS header for
   opensubtitles.org, cache lifetimes, possible dedicated subdomain.
 - More variation copy (EN/DE) to be brainstormed with owner; add as new
   `campaigns/promo/<id>.json` + id in manifest.
-- Translations beyond EN/DE for campaign variants.
 - Possibly generated token sync from `00-tokens.css` instead of the
   mirrored palette.
 - `plan.md` decisions-log entry for the milestone was offered, not yet
   written (owner's call).
+
+## Keep this file lean (owner order)
+
+- This file holds ONLY: owner decisions for this folder, settled
+  architecture, pitfalls that cost a debugging session, test facts.
+- Before adding a line, check it is not already in the repo-root or
+  `website/` AGENTS.md (git rules, workflow, conventions) and not
+  derivable by reading the code.
+- Never add: session logs, incident narratives, status updates, dates,
+  or rewordings of rules that live elsewhere — those go to
+  `README.md` / `plan.md`.
+- Fix stale facts (counts, constants, finished work) in the same edit
+  that makes them stale.
+- Past ~150 lines: condense first, detail belongs in `README.md`.

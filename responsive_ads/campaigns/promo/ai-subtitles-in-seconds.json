@@ -5,10 +5,260 @@
 			"text": "Translate, transcribe subtitles with AI.",
 			"cta": "Try it now"
 		},
+		"af": {
+			"title": "AI-onderskrifte in sekondes",
+			"text": "Vertaal, transkribeer onderskrifte met AI.",
+			"cta": "Probeer nou"
+		},
+		"ar": {
+			"title": "ترجمات بالذكاء الاصطناعي في ثوانٍ",
+			"text": "ترجم وانسخ الترجمات بالذكاء الاصطناعي.",
+			"cta": "جرّب الآن"
+		},
+		"az": {
+			"title": "Saniyələr içində AI altyazılar",
+			"text": "AI ilə altyazıları tərcümə edin, transkripsiya edin.",
+			"cta": "İndi sınayın"
+		},
+		"be": {
+			"title": "AI-субтытры за секунды",
+			"text": "Перакладайце, транскрыбуйце субтытры з AI.",
+			"cta": "Спрабаваць зараз"
+		},
+		"bg": {
+			"title": "AI субтитри за секунди",
+			"text": "Превеждайте, транскрибирайте субтитри с AI.",
+			"cta": "Опитайте сега"
+		},
+		"bs": {
+			"title": "AI titlovi za sekunde",
+			"text": "Prevodite, transkribirajte titlove s AI.",
+			"cta": "Isprobajte sada"
+		},
+		"ca": {
+			"title": "Subtítols amb IA en segons",
+			"text": "Traduïu, transcriviu subtítols amb IA.",
+			"cta": "Proveu-ho ara"
+		},
+		"cs": {
+			"title": "AI titulky během sekund",
+			"text": "Překládejte, transkribujte titulky pomocí AI.",
+			"cta": "Vyzkoušet nyní"
+		},
+		"da": {
+			"title": "AI-undertekster på sekunder",
+			"text": "Oversæt, transskribér undertekster med AI.",
+			"cta": "Prøv nu"
+		},
 		"de": {
 			"title": "KI-Untertitel in Sekunden",
 			"text": "Untertitel per KI übersetzen und transkribieren",
 			"cta": "Jetzt ausprobieren"
+		},
+		"el": {
+			"title": "AI υπότιτλοι σε δευτερόλεπτα",
+			"text": "Μεταφράστε, μεταγράψτε υπότιτλους με AI.",
+			"cta": "Δοκιμάστε τώρα"
+		},
+		"es": {
+			"title": "Subtítulos con IA en segundos",
+			"text": "Traduce, transcribe subtítulos con IA.",
+			"cta": "Pruébalo ahora"
+		},
+		"et": {
+			"title": "AI subtiitrid sekunditega",
+			"text": "Tõlgi, transkribeeri subtiitreid AI-ga.",
+			"cta": "Proovi nüüd"
+		},
+		"fa": {
+			"title": "زیرنویس‌های هوش مصنوعی در چند ثانیه",
+			"text": "زیرنویس‌ها را با هوش مصنوعی ترجمه و رونویسی کنید.",
+			"cta": "همین حالا امتحان کنید"
+		},
+		"fi": {
+			"title": "AI-tekstitykset sekunneissa",
+			"text": "Käännä, litteroi tekstityksiä tekoälyllä.",
+			"cta": "Kokeile nyt"
+		},
+		"fr": {
+			"title": "Sous-titres IA en secondes",
+			"text": "Traduisez, transcrivez des sous-titres avec l'IA.",
+			"cta": "Essayer maintenant"
+		},
+		"gl": {
+			"title": "Subtítulos con IA en segundos",
+			"text": "Traduza, transcriba subtítulos con IA.",
+			"cta": "Próbeo agora"
+		},
+		"he": {
+			"title": "כתוביות AI בשניות",
+			"text": "תרגמו, תעתיקו כתוביות עם AI.",
+			"cta": "נסו עכשיו"
+		},
+		"hi": {
+			"title": "सेकंड में AI सबटाइटल",
+			"text": "AI के साथ सबटाइटल अनुवाद करें, ट्रांसक्रिप्ट करें।",
+			"cta": "अभी आज़माएं"
+		},
+		"hr": {
+			"title": "AI titlovi u sekundama",
+			"text": "Prevodite, transkribirajte titlove uz AI.",
+			"cta": "Isprobajte sada"
+		},
+		"hu": {
+			"title": "AI feliratok másodpercek alatt",
+			"text": "Fordítson, transzkribáljon feliratokat AI-val.",
+			"cta": "Próbálja ki most"
+		},
+		"id": {
+			"title": "Subtitel AI dalam hitungan detik",
+			"text": "Terjemahkan, transkripsi subtitel dengan AI.",
+			"cta": "Coba sekarang"
+		},
+		"is": {
+			"title": "AI-þýðingartextar á sekúndum",
+			"text": "Þýddu, ritaðu þýðingartexta með AI.",
+			"cta": "Prófaðu núna"
+		},
+		"it": {
+			"title": "Sottotitoli con IA in secondi",
+			"text": "Traduci, trascrivi sottotitoli con l'IA.",
+			"cta": "Provalo ora"
+		},
+		"ja": {
+			"title": "数秒でAI字幕",
+			"text": "AIで字幕を翻訳・文字起こし。",
+			"cta": "今すぐ試す"
+		},
+		"ko": {
+			"title": "몇 초 만에 AI 자막",
+			"text": "AI로 자막을 번역하고 전사하세요.",
+			"cta": "지금 사용해 보기"
+		},
+		"lt": {
+			"title": "AI subtitrai per kelias sekundes",
+			"text": "Verskite, transkribuokite subtitrus su AI.",
+			"cta": "Išbandykite dabar"
+		},
+		"lv": {
+			"title": "AI subtitri sekundēs",
+			"text": "Tulkojiet, transkribējiet subtitrus ar AI.",
+			"cta": "Izmēģiniet tagad"
+		},
+		"mk": {
+			"title": "AI преводи за секунди",
+			"text": "Преведувајте, транскрибирајте преводи со AI.",
+			"cta": "Испробајте сега"
+		},
+		"ms": {
+			"title": "Sari kata AI dalam beberapa saat",
+			"text": "Terjemah, transkripsi sari kata dengan AI.",
+			"cta": "Cuba sekarang"
+		},
+		"nl": {
+			"title": "AI-ondertitels in seconden",
+			"text": "Vertaal, transcribeer ondertitels met AI.",
+			"cta": "Probeer nu"
+		},
+		"no": {
+			"title": "AI-undertekster på sekunder",
+			"text": "Oversett, transkribér undertekster med AI.",
+			"cta": "Prøv nå"
+		},
+		"pl": {
+			"title": "Napisy AI w kilka sekund",
+			"text": "Tłumacz, transkrybuj napisy z AI.",
+			"cta": "Wypróbuj teraz"
+		},
+		"pt": {
+			"title": "Legendas com IA em segundos",
+			"text": "Traduza, transcreva legendas com IA.",
+			"cta": "Experimente agora"
+		},
+		"pt-br": {
+			"title": "Legendas com IA em segundos",
+			"text": "Traduza, transcreva legendas com IA.",
+			"cta": "Experimente agora"
+		},
+		"ro": {
+			"title": "Subtitrări AI în câteva secunde",
+			"text": "Traduceți, transcrieți subtitrări cu AI.",
+			"cta": "Încercați acum"
+		},
+		"ru": {
+			"title": "AI-субтитры за секунды",
+			"text": "Переводите, транскрибируйте субтитры с AI.",
+			"cta": "Попробовать сейчас"
+		},
+		"sk": {
+			"title": "AI titulky za pár sekúnd",
+			"text": "Prekladajte, transkribujte titulky pomocou AI.",
+			"cta": "Vyskúšajte teraz"
+		},
+		"sl": {
+			"title": "Podnapisi z AI v nekaj sekundah",
+			"text": "Prevajajte, transkribirajte podnapise z AI.",
+			"cta": "Preizkusite zdaj"
+		},
+		"sq": {
+			"title": "Titra me AI në sekonda",
+			"text": "Përktheni, transkriboni titra me AI.",
+			"cta": "Provojeni tani"
+		},
+		"sr": {
+			"title": "AI titlovi za sekunde",
+			"text": "Prevodite, transkribirajte titlove uz AI.",
+			"cta": "Isprobajte sada"
+		},
+		"sv": {
+			"title": "AI-undertexter på sekunder",
+			"text": "Översätt, transkribera undertexter med AI.",
+			"cta": "Prova nu"
+		},
+		"th": {
+			"title": "คำบรรยาย AI ในไม่กี่วินาที",
+			"text": "แปลและถอดคำบรรยายด้วย AI",
+			"cta": "ลองใช้เลย"
+		},
+		"tl": {
+			"title": "AI subtitles sa loob ng ilang segundo",
+			"text": "Mag-translate, mag-transcribe ng subtitles gamit ang AI.",
+			"cta": "Subukan ngayon"
+		},
+		"tr": {
+			"title": "Saniyeler içinde YZ altyazılar",
+			"text": "YZ ile altyazıları çevirin, transkribe edin.",
+			"cta": "Hemen deneyin"
+		},
+		"uk": {
+			"title": "AI-субтитри за секунди",
+			"text": "Перекладайте, транскрибуйте субтитри з AI.",
+			"cta": "Спробувати зараз"
+		},
+		"ur": {
+			"title": "سیکنڈوں میں AI ذیلی عنوان",
+			"text": "AI کے ساتھ ذیلی عنوان کا ترجمہ اور نقل کریں۔",
+			"cta": "ابھی آزمائیں"
+		},
+		"uz": {
+			"title": "Soniyalar ichida AI subtitrlar",
+			"text": "AI bilan subtitrlarni tarjima qiling, transkripsiya qiling.",
+			"cta": "Hozir sinab ko'ring"
+		},
+		"vi": {
+			"title": "Phụ đề AI trong vài giây",
+			"text": "Dịch, chuyển ngữ phụ đề bằng AI.",
+			"cta": "Thử ngay"
+		},
+		"zh-cn": {
+			"title": "秒级AI字幕",
+			"text": "用AI翻译、转录字幕。",
+			"cta": "立即试用"
+		},
+		"zh-tw": {
+			"title": "秒級AI字幕",
+			"text": "用AI翻譯、轉錄字幕。",
+			"cta": "立即試用"
 		}
 	}
 }

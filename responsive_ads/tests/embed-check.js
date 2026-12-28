@@ -17,14 +17,26 @@ async (page) => {
 			const rootEl = host.shadowRoot.querySelector('.aios-root');
 			const row = host.shadowRoot.querySelector('.aios-row');
 			const cta = host.shadowRoot.querySelector('.aios-cta');
+			const copy = host.shadowRoot.querySelector('.aios-copy');
 			const hidden = row.hasAttribute('hidden');
+			const nat = (el) => {
+				if (!el || !el.offsetWidth) return 0;
+				const prev = el.style.width;
+				el.style.width = 'max-content';
+				const n = el.offsetWidth;
+				el.style.width = prev;
+				return n;
+			};
+			const natMax = Math.max(nat(host.shadowRoot.querySelector('.aios-title')), nat(host.shadowRoot.querySelector('.aios-text')));
 			return {
 				mounted: true,
 				tier: hidden ? 'none' : row.dataset.tier,
 				theme: host.dataset.theme,
 				orient: row.dataset.orient,
 				brand: row.dataset.brand,
+				layout: row.dataset.layout,
 				scale: parseFloat(row.style.getPropertyValue('--aios-title-scale') || '1'),
+				copyRatio: !hidden && copy.offsetWidth && natMax ? +(copy.clientWidth / natMax).toFixed(2) : null,
 				dir: rootEl.getAttribute('dir'),
 				label: rootEl.getAttribute('aria-label'),
 				title: host.shadowRoot.querySelector('.aios-title').textContent,
@@ -34,7 +46,7 @@ async (page) => {
 				visible: !hidden && row.offsetHeight > 0
 			};
 		};
-		const ids = ['s1','s2','s3','s4','s5','s6','s7','s8','s9','s10','s11','s12','s13','s14'];
+		const ids = ['s1','s2','s3','s4','s5','s6','s7','s8','s9','s10','s11','s12','s13','s14','s16'];
 		return ids.reduce((acc, id) => (acc[id] = read(id), acc), {});
 	});
 
@@ -100,8 +112,9 @@ async (page) => {
 	ok('s11-locale-prefix-de', s.s11.href.startsWith('https://ai.opensubtitles.com/de/') && s.s11.href.includes('utm_campaign=promo'));
 	ok('s11-utm-content-variant', !!s11V && s.s11.href.includes('utm_content=' + s11Vid));
 	ok('s12-portrait-skyscraper', s.s12.visible && s.s12.orient === 'portrait' && ['full', 'mid'].includes(s.s12.tier));
-	ok('s13-rectangle-landscape', s.s13.visible && s.s13.orient === 'landscape' && ['full', 'mid'].includes(s.s13.tier));
+	ok('s13-rectangle-landscape', s.s13.visible && s.s13.orient === 'landscape' && s.s13.tier === 'full' && s.s13.layout === 'column');
 	ok('s14-portrait-halfpage', s.s14.visible && s.s14.orient === 'portrait' && ['full', 'mid'].includes(s.s14.tier));
+	ok('s16-ja-copy-not-squeezed', s.s16.visible && s.s16.tier === 'full' && s.s16.layout === 'column' && s.s16.copyRatio !== null && s.s16.copyRatio >= 0.4);
 
 	ok('light-theme-follows-page', s.s1.theme === 'light' && s.s2.theme === 'light');
 
