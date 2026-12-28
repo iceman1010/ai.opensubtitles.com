@@ -186,28 +186,27 @@ uses variants). Clicking anywhere on the banner also triggers the CTA link.
 
 ## Serving
 
-**Not served anywhere yet — this is an open owner decision.** Nothing in
-`website/` was created or changed for this project; a previous plan that
-symlinked this folder into `website/public/embed/` was reverted on owner
-order (2026-12-26).
+
+| URL | Maps to | Notes |
+|-----|---------|-------|
+| `/embed/promo.js` | `embed.js` | Name mapped by nginx; on-disk name stays `embed.js` |
+| `/embed/campaigns/` | `campaigns/` | Manifests + variant JSON (`try_files =404`) |
+
+Everything else under `/embed/` (`preview.html`, `tests/`, `docs/`,
+`AGENTS.md`, `README.md`, the real `embed.js` filename) returns 404 — not
+aliased.
+
+Both the script and the JSON get `Access-Control-Allow-Origin: *` (so
+cross-origin hosts like opensubtitles.org can fetch the campaign JSON) and
+`Cache-Control: public, max-age=172800` (48h). Cloudflare caches at the
+edge with the same TTL; purge the CF cache for these URLs to force
+propagation after a change. Publishers can also bust with `?v=`.
 
 The loader fetches campaign files relative to its own URL
 (`campaigns/<id>.json` manifest and `campaigns/<id>/<variant>.json`
-variants, next to the script), so whatever serving layout is decided later
-must keep that folder structure — e.g. a folder in the public tree, a
-symlink, or a dedicated subdomain. The URL in `snippet.html`
-(`https://ai.opensubtitles.com/embed/promo.js`) is a placeholder until the
-owner fixes the final path. The name deliberately avoids "ad"/"ads"/
-"banner": ad blockers filter URLs on those patterns.
-
-- Cross-origin hosts (opensubtitles.org) fetch the campaign JSON via CORS:
-  the JSON response will need `Access-Control-Allow-Origin` for the
-  embedding hosts (server-side — owner's decision, not done in code here).
-  Same-origin embeds need no header. The script itself is a classic script
-  and needs no CORS.
-- Cache lifetime of the script should be long (rarely changes); the JSON
-  short enough for campaign updates to propagate (owner decides at wiring
-  time; publishers can also bust with `?v=`).
+variants, next to the script), so the folder structure must stay intact.
+The name deliberately avoids "ad"/"ads"/"banner": ad blockers filter URLs
+on those patterns.
 
 ## Local preview
 
