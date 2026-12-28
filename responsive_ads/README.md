@@ -207,6 +207,15 @@ auto height), vertical layouts (160x600 skyscraper, 300x250 rectangle,
 300x600 half-page), forced dark and forced German instances, and the
 below-floor empty slot. Page theme button mimics the site's toggle.
 
+Two dropdowns pin every slot for wording checks: **Campaign** (`Mixed
+(default)` = normal rotation, plus each campaign id) and, once a campaign is
+chosen, **Variant** (`Mixed (all variants)` plus that campaign's variant
+ids from its manifest). Picking a variant shows it in all 14 slots at once;
+selection is kept in `sessionStorage` (`aios-embed:preview-campaign` /
+`aios-embed:preview-variant`) and restored on reload. When you add a
+campaign file, add its id to the `CAMPAIGNS` array at the top of the
+inline script in `preview.html`.
+
 ## Tests
 
 `tests/embed-check.js` is a playwright MCP snippet (same style as

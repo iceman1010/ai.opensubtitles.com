@@ -1,0 +1,14 @@
+{
+	"languages": {
+		"en": {
+			"title": "Find subtitles in any language",
+			"text": "Search our database — missing results are created on demand.",
+			"cta": "Try it now"
+		},
+		"de": {
+			"title": "Untertitel in jeder Sprache finden",
+			"text": "Unsere Datenbank durchsuchen – fehlende Ergebnisse entstehen bei Bedarf.",
+			"cta": "Jetzt ausprobieren"
+		}
+	}
+}

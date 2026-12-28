@@ -64,6 +64,10 @@ async (page) => {
 		'credits-never-expire': {
 			en: { title: 'Credits that never expire', text: 'Subtitle translation & transcription. Save up to 30% on bigger packs.', cta: 'Try it now' },
 			de: { title: 'Credits, die nie verfallen', text: 'Untertitel übersetzen & transkribieren. Bei größeren Paketen bis zu 30 % sparen.', cta: 'Jetzt ausprobieren' }
+		},
+		'find-any-language': {
+			en: { title: 'Find subtitles in any language', text: 'Search our database — missing results are created on demand.', cta: 'Try it now' },
+			de: { title: 'Untertitel in jeder Sprache finden', text: 'Unsere Datenbank durchsuchen – fehlende Ergebnisse entstehen bei Bedarf.', cta: 'Jetzt ausprobieren' }
 		}
 	};
 	const promoVariantId = (href) => {
