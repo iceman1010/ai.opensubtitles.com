@@ -23,6 +23,15 @@
 	.slot { margin: 0 0 28px; }
 	.slot-label { font-size: 12px; opacity: .65; margin: 0 0 6px; }
 	.target { box-sizing: border-box; border: 1px dashed currentColor; opacity: 1; }
+	#s15 { position: relative; }
+	.size-handle {
+		position: absolute; right: 0; bottom: 0; z-index: 3;
+		width: 18px; height: 18px; padding: 0;
+		border: 1px solid currentColor; border-radius: 4px;
+		background: currentColor; opacity: .45;
+		cursor: nwse-resize; touch-action: none;
+	}
+	.size-handle:hover, .size-handle:focus-visible { opacity: .9; }
 </style>
 </head>
 <body>
@@ -104,6 +113,11 @@
 	<div class="target" id="s14" style="width:300px;height:600px"></div>
 </div>
 
+<div class="slot">
+	<p class="slot-label">resizable &mdash; drag the corner handle &mdash; <span id="s15-size">728 &times; 90 px</span></p>
+	<div class="target" id="s15" style="width:728px;height:90px"><button type="button" id="s15-handle" class="size-handle" aria-label="Drag to resize the slot"></button></div>
+</div>
+
 <script>
 	(function () {
 		'use strict';
@@ -112,6 +126,41 @@
 			var html = document.documentElement;
 			html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
 		});
+
+		var slot15 = document.getElementById('s15');
+		var sizeLabel = document.getElementById('s15-size');
+		var clampW = function (w) { return Math.max(60, Math.min(1200, w)); };
+		var clampH = function (h) { return Math.max(20, Math.min(900, h)); };
+		var curW = function () { return parseInt(slot15.style.width, 10) || slot15.offsetWidth; };
+		var curH = function () { return slot15.style.height ? parseInt(slot15.style.height, 10) : slot15.offsetHeight; };
+		var setSize = function (w, h) {
+			slot15.style.width = clampW(w) + 'px';
+			if (h === null) slot15.style.height = '';
+			else slot15.style.height = clampH(h) + 'px';
+		};
+		var updateSizeLabel = function () {
+			var w = slot15.offsetWidth;
+			sizeLabel.textContent = slot15.style.height
+				? w + ' \u00d7 ' + slot15.offsetHeight + ' px'
+				: w + ' \u00d7 auto (' + slot15.offsetHeight + ' px)';
+		};
+		var handle = document.getElementById('s15-handle');
+		var drag = null;
+		handle.addEventListener('pointerdown', function (e) {
+			e.preventDefault();
+			drag = { x: e.clientX, y: e.clientY, w: curW(), h: curH() };
+			try { handle.setPointerCapture(e.pointerId); } catch (err) {}
+		});
+		handle.addEventListener('pointermove', function (e) {
+			if (!drag) return;
+			setSize(drag.w + (e.clientX - drag.x), drag.h + (e.clientY - drag.y));
+		});
+		var endDrag = function () { drag = null; };
+		handle.addEventListener('pointerup', endDrag);
+		handle.addEventListener('pointercancel', endDrag);
+		if (window.ResizeObserver) new ResizeObserver(updateSizeLabel).observe(slot15);
+		window.addEventListener('resize', updateSizeLabel);
+		updateSizeLabel();
 
 		var CAMPAIGNS = ['promo'];
 		var EXTRAS = {

@@ -216,6 +216,10 @@ selection is kept in `sessionStorage` (`aios-embed:preview-campaign` /
 campaign file, add its id to the `CAMPAIGNS` array at the top of the
 inline script in `preview.html`.
 
+The last slot is resizable for manual fit checks: drag its corner handle
+(bottom-right) to change width and height, the label above shows the live
+px size, and the ad re-fits (tier/brand/scale) as you drag.
+
 ## Tests
 
 `tests/embed-check.js` is a playwright MCP snippet (same style as
