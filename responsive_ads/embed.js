@@ -10,6 +10,7 @@
 	const AUTO_HEIGHT_MIN = 40;
 	const TIGHT_HEIGHT_MAX = 60;
 	const TITLE_SCALES = [1, 0.9, 0.8, 0.7];
+	const TITLE_SCALES_UP = [1.1, 1.2, 1.3, 1.45, 1.6];
 	const BRAND_SCALES = [1, 1.15, 1.3, 1.45, 1.6];
 	const LANDSCAPE_CONFIGS = [['full', 'row'], ['full', 'stack'], ['mid', 'row'], ['compact', 'show'], ['compact', 'row'], ['minimal', 'row']];
 	const PORTRAIT_CONFIGS = [['full', 'stack'], ['mid', 'row'], ['compact', 'row'], ['minimal', 'row']];
@@ -62,7 +63,7 @@
 .aios-watermark{
 	position:absolute;inset:0;pointer-events:none;
 	background-repeat:no-repeat;background-position:center;background-size:contain;
-	opacity:.25;
+	opacity:.14;
 }
 .aios-row{
 	position:relative;z-index:1;
@@ -73,7 +74,7 @@
 }
 .aios-row[hidden]{display:none}
 .aios-row[data-tight="1"]{padding:6px 12px;gap:10px}
-.aios-row[data-tight="1"] .aios-cta{padding:7px 14px}
+.aios-row[data-tight="1"] .aios-cta{padding:calc(7px * var(--aios-up-scale,1)) calc(14px * var(--aios-up-scale,1))}
 .aios-brand{
 	display:flex;align-items:center;gap:8px;flex:0 0 auto;
 	color:var(--aios-ink-soft);white-space:nowrap;
@@ -90,14 +91,15 @@
 	color:var(--aios-ink);white-space:nowrap;
 }
 .aios-text{
-	margin:0;font-size:var(--aios-fs-text);line-height:1.35;
+	margin:0;font-size:calc(var(--aios-fs-text) * var(--aios-up-scale,1));line-height:1.35;
 	color:var(--aios-ink-soft);
 }
 .aios-cta{
-	flex:0 0 auto;display:inline-block;padding:9px 16px;
+	flex:0 0 auto;display:inline-block;
+	padding:calc(9px * var(--aios-up-scale,1)) calc(16px * var(--aios-up-scale,1));
 	border-radius:var(--aios-radius-pill);
 	background:var(--aios-accent);color:var(--aios-accent-ink);
-	font-size:var(--aios-fs-cta);font-weight:600;line-height:1;
+	font-size:calc(var(--aios-fs-cta) * var(--aios-up-scale,1));font-weight:600;line-height:1;
 	text-decoration:none;white-space:nowrap;
 }
 .aios-cta:hover,.aios-cta:focus-visible{filter:brightness(1.08);outline:2px solid var(--aios-accent);outline-offset:2px}
@@ -487,6 +489,7 @@
 				row.dataset.brand = brand;
 				for (const scale of TITLE_SCALES) {
 					row.style.setProperty('--aios-title-scale', String(scale));
+					row.style.setProperty('--aios-up-scale', '1');
 					row.style.setProperty('--aios-brand-scale', '1');
 					row.removeAttribute('hidden');
 					const tooWide = row.scrollWidth > w + 1
@@ -508,6 +511,21 @@
 							}
 							row.style.setProperty('--aios-brand-scale', String(bestBrand));
 						}
+						if (scale === 1) {
+							let bestTitle = 1;
+							for (const us of TITLE_SCALES_UP) {
+								row.style.setProperty('--aios-title-scale', String(us));
+								row.style.setProperty('--aios-up-scale', String(us));
+								const uw = row.scrollWidth > w + 1
+									|| clipped(brandEl) || clipped(titleEl) || clipped(textEl) || clipped(ctaEl)
+									|| overlaps();
+								const uh = !autoH && row.scrollHeight > h + 1;
+								if (uw || uh) break;
+								bestTitle = us;
+							}
+							row.style.setProperty('--aios-title-scale', String(bestTitle));
+							row.style.setProperty('--aios-up-scale', String(bestTitle));
+						}
 						const brandHidden = getComputedStyle(brandEl).display === 'none';
 						watermarkEl.hidden = !(logoOk && brandHidden);
 						if (autoH) target.style.minHeight = hostEl.offsetHeight + 'px';
@@ -515,10 +533,12 @@
 					}
 				}
 				row.style.setProperty('--aios-title-scale', '1');
+				row.style.setProperty('--aios-up-scale', '1');
 				row.style.setProperty('--aios-brand-scale', '1');
 			}
 			watermarkEl.hidden = true;
 			row.style.setProperty('--aios-title-scale', '1');
+			row.style.setProperty('--aios-up-scale', '1');
 			row.style.setProperty('--aios-brand-scale', '1');
 			row.setAttribute('hidden', '');
 		};

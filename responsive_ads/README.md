@@ -64,7 +64,7 @@ descriptive variant id):
   relative to the campaign JSON). Hidden automatically if it fails to load.
   When the brand element cannot be displayed (tiers below `full` in slots
   too small for it), the logo reappears as a centered watermark behind the
-  content instead of disappearing: 75% transparent, sized to 90% of the
+  content instead of disappearing: 86% transparent, sized to 90% of the
   slot's smaller dimension. In slots with enough room the real brand stays
   visible instead (see Sizing).
 - `url` — CTA target; the loader appends the locale prefix for non-`en`
@@ -102,10 +102,17 @@ descriptive variant id):
 - Before a tier is given up, the headline scales down in steps (90% → 80%,
   floor 70% of its size) if that makes the tier fit — text shrinks instead
   of disappearing; below 70% the content is stepped down instead.
+- The opposite also applies: when a tier already fits at 100%, the brand
+  (logo + wordmark, when shown) first scales up in steps (115% → 160%),
+  then the headline scales up in steps (110% → 120%, cap 130%). Each step
+  is kept only while the same fit checks pass (overflow, per-element
+  clipping, overlap, height), so spare space gets filled without ever
+  breaking the fit. Headlines that had to shrink are never scaled up.
 - Below the floor the div stays empty: landscape 220px wide / 36px high,
   portrait 120px wide (provisional values — tune in `embed.js` constants
   `MIN_WIDTH`, `MIN_WIDTH_PORTRAIT`, `MIN_HEIGHT`, `AUTO_HEIGHT_MIN`,
-  `TIGHT_HEIGHT_MAX`, `TITLE_SCALES`; the first campaign size is 728 x 90).
+  `TIGHT_HEIGHT_MAX`, `TITLE_SCALES`, `TITLE_SCALES_UP`, `BRAND_SCALES`;
+  the first campaign size is 728 x 90).
 
 ## Language
 
