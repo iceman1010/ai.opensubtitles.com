@@ -5,8 +5,10 @@
 // Visitor country comes from Common.country() (cf_country / /cdn-cgi/trace).
 // Renders nothing unless an event is active in the config, today's LOCAL date
 // falls in its window, the visitor's country matches (or it is worldwide) and
-// the slot physically fits the screen. All decorations are aria-hidden and
-// never interactive.
+// the slot physically fits the screen. '?season=<id>' forces an event for one
+// pageview (date/country/enabled checks bypassed, viewport fitting still
+// applies); '?season=none' suppresses all decorations. All decorations are
+// aria-hidden and never interactive.
 (function () {
 	'use strict';
 
@@ -113,6 +115,18 @@
 			if (md === mmpart + '-' + ddpart) return true;
 		}
 		return false;
+	}
+
+	// '?season=' override: <event id> renders that event alone (any config id,
+	// disabled ones included; date/country/locale/enabled checks bypassed),
+	// 'none' suppresses everything, unknown values fall back to normal
+	// behavior. Per pageview only — nothing is stored or persisted.
+	function forcedSeason() {
+		try {
+			return new URLSearchParams(window.location.search).get('season');
+		} catch (e) {
+			return null;
+		}
 	}
 
 	function activeEvents(cfg, cc) {
@@ -315,7 +329,16 @@
 		lastCfg = cfg;
 		lastCC = cc;
 		clearSeasonal();
-		var active = activeEvents(cfg, cc);
+		var forced = forcedSeason();
+		var active;
+		if (forced === 'none') {
+			active = [];
+		} else if (forced) {
+			active = (cfg.events || []).filter(function (ev) { return ev.id === forced; });
+			if (!active.length) active = activeEvents(cfg, cc);
+		} else {
+			active = activeEvents(cfg, cc);
+		}
 		if (!active.length) return;
 		// one event per slot — higher priority wins a contested slot
 		active.sort(function (a, b) { return (b.priority || 0) - (a.priority || 0); });
