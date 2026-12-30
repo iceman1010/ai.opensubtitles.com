@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Kaikki tavalliset video- ja äänisäiliöt käyvät. Mitä tahansa syötät, valmiit tekstitykset palaavat SRT- tai VTT-muodossa.",
   "faq.transcribe_q3": "Transkriptio tuli väärällä kielellä — miksi?",
   "faq.transcribe_a3": "Valitsemasi kielen on oltava se, jota tiedostossa todella puhutaan. Tekstitykset toisella kielellä ovat toinen vaihe: aja ensin transkriptio ja lähetä tulos sitten käännökseen.",
+  "faq.transcribe_q4": "Eikö transkriptio käännä tekstityksiani samalla?",
+  "faq.transcribe_a4": "Ei — transkriptio kirjaa vain puhutut sanat, sillä kielellä, jolla niitä puhutaan. Kielikenttä kuvaa ääntäsi, ei kieltä, jolla haluat lukea: ranskankielinen elokuva tuottaa ranskankieliset tekstitykset, vaikka englanti olisi valittu. Kun puhuttu kieli ja haluttu lukemisen kieli eroavat, käännä valmis tekstitystiedosto sen jälkeen.",
   "faq.translate_q1": "Mitä voin ladata käännettäväksi?",
   "faq.translate_a1": "Tekstitystiedostot menevät sisään, tekstitystiedostot tulevat ulos: saat SRT- ja VTT-tiedostot, ja syötteenä hyväksytään muitakin muotoja.",
   "faq.translate_q2": "Säilyvätkö aikaleimani?",

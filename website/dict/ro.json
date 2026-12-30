@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Toate containerele obișnuite de video și audio sunt bune. Oricare ar fi intrarea, subtitrările finite revin ca SRT sau VTT.",
   "faq.transcribe_q3": "Transcrierea a ieșit în limba greșită — de ce?",
   "faq.transcribe_a3": "Limba pe care o alegi trebuie să fie cea vorbită efectiv în fișier. Subtitrări într-o altă limbă sunt a doua etapă: rulează întâi transcrierea, apoi trimite rezultatul la traducere.",
+  "faq.transcribe_q4": "Transcrierea nu traduce subtitrările în același timp?",
+  "faq.transcribe_a4": "Nu — transcrierea doar notează cuvintele rostite, în limba în care sunt rostite. Câmpul limbii descrie audio-ul tău, nu limba în care vrei să citești: un film în franceză produce subtitrări în franceză, chiar dacă este selectată engleza. Când limba vorbită și limba de citire dorită diferă, traduce apoi fișierul de subtitrări finalizat.",
   "faq.translate_q1": "Ce pot încărca pentru traducere?",
   "faq.translate_a1": "Intră fișiere de subtitrări, ies fișiere de subtitrări: primești SRT și VTT, iar ca intrare sunt acceptate și alte formate.",
   "faq.translate_q2": "Mi se păstrează marcajele de timp?",

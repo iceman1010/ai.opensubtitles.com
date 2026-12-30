@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Pasują wszystkie popularne kontenery wideo i audio. Cokolwiek prześlesz, gotowe napisy wracają jako SRT lub VTT.",
   "faq.transcribe_q3": "Transkrypcja wyszła w złym języku — dlaczego?",
   "faq.transcribe_a3": "Wybrany język musi być tym, którym faktycznie się mówi w pliku. Napisy w innym języku to drugi krok: najpierw uruchom transkrypcję, a potem prześlij wynik do tłumaczenia.",
+  "faq.transcribe_q4": "Czy transkrypcja nie tłumaczy moich napisów jednocześnie?",
+  "faq.transcribe_a4": "Nie — transkrypcja tylko zapisuje wypowiadane słowa, w języku, w którym są wypowiadane. Pole języka opisuje Twoje audio, a nie język, w którym chcesz czytać: film po francusku daje francuskie napisy, nawet jeśli wybrany jest angielski. Gdy język mówiony i język, w którym chcesz czytać, różnią się, przetłumacz potem gotowy plik z napisami.",
   "faq.translate_q1": "Co mogę przesłać do tłumaczenia?",
   "faq.translate_a1": "Wchodzą pliki napisów, wychodzą pliki napisów: otrzymujesz SRT i VTT, a jako wejście akceptowanych jest też więcej formatów.",
   "faq.translate_q2": "Czy moje znaczniki czasu zostają zachowane?",

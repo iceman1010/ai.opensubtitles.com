@@ -30,6 +30,10 @@ All the everyday video and audio containers are fine. Whatever you feed in, the 
 
 The language you pick must be the one actually spoken in the file. Getting subtitles in another language is a second pass: run the transcription first, then send the result through translation.
 
+### Doesn't transcription translate my subtitles at the same time?
+
+It doesn't — transcription only writes down the words that are spoken, in the language they are spoken in. The language box describes your audio, not the language you want to read: a French-language film yields French subtitles even if English is selected. When the spoken and the desired reading language differ, translate the finished subtitle file afterwards.
+
 ## Translation
 
 ### What happens if a translation fails the quality check?

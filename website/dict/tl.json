@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Pwede ang lahat ng karaniwang video at audio containers. Anuman ang i-input mo, babalik ang tapos na subtitles bilang SRT o VTT.",
   "faq.transcribe_q3": "Lumabas sa maling wika ang transkrip — bakit?",
   "faq.transcribe_a3": "Dapat tumugma ang piniling wika sa wikang aktwal na ginagamit sa file. Ang pagkuha ng subtitles sa ibang wika ay pangalawang hakbang: patakbuhin muna ang transcription, pagkatapos ipasa ang resulta sa pagsasalin.",
+  "faq.transcribe_q4": "Hindi ba isinasalin ng transcription ang subtitles nang sabay-sabay?",
+  "faq.transcribe_a4": "Hindi — ang transcription ay nagtatala lamang ng mga sinasalitang salita, sa wikang ginagamit sa pagsasalita nito. Ang kahon ng wika ay naglalarawan ng audio mo, hindi ng wikang gusto mong basahin: ang pelikulang nasa French ay magbubunga ng French subtitles, kahit English ang napili. Kapag magkaiba ang wikang sinasalita at ang wikang gusto mong basahin, isalin pagkatapos ang natapos na subtitle file.",
   "faq.translate_q1": "Ano ang pwede kong i-upload para isalin?",
   "faq.translate_a1": "Pumapasok na subtitle files, lumalabas na subtitle files: makakatanggap ka ng SRT at VTT, at tinatanggap rin ang ibang formats bilang input.",
   "faq.translate_q2": "Napapanatili ba ang aking timestamps?",

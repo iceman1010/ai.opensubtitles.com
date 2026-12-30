@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Përshtaten të gjithë mbajtësit e zakonshëm video dhe audio. Çfarëdo që fusni, titrat e gatshme kthehen si SRT ose VTT.",
   "faq.transcribe_q3": "Transkripti doli në gjuhën e gabuar — pse?",
   "faq.transcribe_a3": "Gjuha që zgjidhni duhet të jetë ajo që flitet realisht në skedar. Titra në një gjuhë tjetër është hapi i dytë: xhironi fillimisht transkriptimin dhe mandej dërgoni rezultatin në përkthim.",
+  "faq.transcribe_q4": "A nuk i përkthen transkriptimi titrat njëkohësisht?",
+  "faq.transcribe_a4": "Jo — transkriptimi vetëm i shënon fjalët e thëna, në gjuhën në të cilën thuhen. Kutia e gjuhës përshkruan audion tuaj, jo gjuhën në të cilën dëshironi të lexoni: një film në frëngjisht jep titra në frëngjisht, edhe pse është zgjedhur anglishtja. Kur gjuha e folur dhe gjuha e leximit të dëshiruar ndryshojnë, përktheni më pas skedarin e titrave të përfunduar.",
   "faq.translate_q1": "Çfarë mund të ngarkoj për përkthim?",
   "faq.translate_a1": "Hynë skedarë titrash, dalin skedarë titrash: merrni SRT dhe VTT, ndërsa si hyrje pranohen edhe formate të tjera.",
   "faq.translate_q2": "A më ruhen vulat kohore?",

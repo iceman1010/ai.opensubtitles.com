@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Mọi định dạng video và audio thông thường đều phù hợp. Bất kể bạn đưa vào gì, phụ đề hoàn chỉnh sẽ quay lại dưới dạng SRT hoặc VTT.",
   "faq.transcribe_q3": "Bản chuyển lời ra sai ngôn ngữ — tại sao?",
   "faq.transcribe_a3": "Ngôn ngữ bạn chọn phải là ngôn ngữ thực sự được nói trong tệp. Muốn có phụ đề ở ngôn ngữ khác là bước thứ hai: chạy chuyển lời trước, rồi gửi kết quả qua dịch.",
+  "faq.transcribe_q4": "Chuyển lời không dịch luôn phụ đề của bạn cùng lúc sao?",
+  "faq.transcribe_a4": "Không — chuyển lời chỉ ghi lại những từ được nói, bằng chính ngôn ngữ được nói. Ô ngôn ngữ mô tả âm thanh của bạn, không phải ngôn ngữ bạn muốn đọc: phim nói tiếng Pháp sẽ cho phụ đề tiếng Pháp, dù bạn chọn tiếng Anh. Khi ngôn ngữ được nói và ngôn ngữ đọc mong muốn khác nhau, hãy dịch tệp phụ đề đã hoàn thành sau đó.",
   "faq.translate_q1": "Tôi có thể tải lên gì để dịch?",
   "faq.translate_a1": "Tệp phụ đề vào, tệp phụ đề ra: bạn nhận SRT và VTT, và nhiều định dạng khác cũng được chấp nhận ở đầu vào.",
   "faq.translate_q2": "Dấu thời gian của tôi có được giữ không?",

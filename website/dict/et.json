@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Sobivad kõik tavalised video- ja helikonteinerid. Mida iganes sisestad, valmis subtiitrid tulevad tagasi SRT või VTT-na.",
   "faq.transcribe_q3": "Transkriptsioon tuli valel keelel välja — miks?",
   "faq.transcribe_a3": "Valitud keel peab olema see, mida failis tegelikult räägitakse. Subtiitrid teises keeles on teine etapp: käivita esmalt transkriptsioon ja saada tulemus seejärel tõlkimisele.",
+  "faq.transcribe_q4": "Kas transkriptsioon ei tõlgi subtiitreid samal ajal?",
+  "faq.transcribe_a4": "Ei — transkriptsioon paneb kirja ainult räägitavad sõnad, keeles, milles neid räägitakse. Keeleväli kirjeldab teie heli, mitte keelt, milles soovite lugeda: prantsuskeelne film annab prantsuskeelsed subtiitrid, isegi kui valitud on inglise keel. Kui räägitav keel ja soovitud lugemiskeel erinevad, tõlkige valmis subtiitrifail seejärel.",
   "faq.translate_q1": "Mida saan tõlkimiseks üles laadida?",
   "faq.translate_a1": "Sisenevad subtiitrifailid, väljuvad subtiitrifailid: saad SRT ja VTT, sisendina aktsepteeritakse ka muid vorminguid.",
   "faq.translate_q2": "Kas mu ajatemplid säilivad?",

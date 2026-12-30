@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Todos os contêineres comuns de vídeo e áudio servem. O que você inserir, as legendas prontas voltam como SRT ou VTT.",
   "faq.transcribe_q3": "A transcrição saiu no idioma errado — por quê?",
   "faq.transcribe_a3": "O idioma escolhido precisa ser o que realmente é falado no arquivo. Conseguir legendas em outro idioma é uma segunda etapa: execute primeiro a transcrição e depois envie o resultado para tradução.",
+  "faq.transcribe_q4": "A transcrição não traduz minhas legendas ao mesmo tempo?",
+  "faq.transcribe_a4": "Não — a transcrição apenas anota as palavras faladas, no idioma em que são faladas. O campo de idioma descreve o seu áudio, não o idioma em que você quer ler: um filme em francês gera legendas em francês, mesmo que inglês esteja selecionado. Quando o idioma falado e o idioma de leitura desejado forem diferentes, traduza depois o arquivo de legendas pronto.",
   "faq.translate_q1": "O que posso enviar para traduzir?",
   "faq.translate_a1": "Arquivos de legenda entram, arquivos de legenda saem: você recebe SRT e VTT, e uma variedade de outros formatos é aceita como entrada.",
   "faq.translate_q2": "Minhas marcações de tempo são preservadas?",

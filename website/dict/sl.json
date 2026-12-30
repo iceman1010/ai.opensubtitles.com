@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Vsi običajni video in zvočni vsebniki so v redu. Kar vnesete, končni podnapisi se vrnejo kot SRT ali VTT.",
   "faq.transcribe_q3": "Prepis je izšel v napačnem jeziku — zakaj?",
   "faq.transcribe_a3": "Izbrani jezik mora biti tisti, ki je v datoteki dejansko govorjen. Podnapisi v drugem jeziku so drugi korak: najprej izvedite prepis, nato pošljite rezultat v prevod.",
+  "faq.transcribe_q4": "Ali prepis ne prevede podnapisov hkrati?",
+  "faq.transcribe_a4": "Ne — prepis le zapisuje izrečene besede, v jeziku, v katerem so izrečene. Polje jezika opisuje vaš zvok, ne jezik, v katerem želite brati: film v francoščini da francoske podnapise, tudi če je izbrana angleščina. Ko se govorjeni jezik in želeni jezik branja razlikujeta, prevedite nato končano datoteko s podnapisi.",
   "faq.translate_q1": "Kaj lahko naložim za prevajanje?",
   "faq.translate_a1": "Vhajajo datoteke podnapisov, izhajajo datoteke podnapisov: prejmete SRT in VTT, kot vhod pa so sprejeti tudi drugi formati.",
   "faq.translate_q2": "Se moji časovni žigi ohranijo?",

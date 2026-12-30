@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Vyhovují všechny běžné video i audio kontejnery. Co nahrajete, hotové titulky se vrátí jako SRT nebo VTT.",
   "faq.transcribe_q3": "Přepis vyšel ve špatném jazyce — proč?",
   "faq.transcribe_a3": "Jazyk, který vyberete, musí být ten, kterým se v souboru skutečně mluví. Titulky v jiném jazyce jsou druhý krok: spusťte transkripci a výsledek pak nechte přeložit.",
+  "faq.transcribe_q4": "Nepřekládá přepis titulky zároveň?",
+  "faq.transcribe_a4": "Ne — přepis pouze zapisuje slova, která se vyslovují, v jazyce, v němž se vyslovují. Pole jazyka popisuje váš zvuk, nikoli jazyk, ve kterém chcete číst: film s francouzským zněním přináší francouzské titulky, i když je zvolena angličtina. Když se mluvený jazyk a požadovaný jazyk pro čtení liší, přeložte potom hotový soubor s titulky.",
   "faq.translate_q1": "Co můžu nahrát k překladu?",
   "faq.translate_a1": "JDou soubory titulků, vycházejí soubory titulků: dostáváte SRT a VTT a jako vstup se přijímá řada dalších formátů.",
   "faq.translate_q2": "Zachovají se moje časové značky?",

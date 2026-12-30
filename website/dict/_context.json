@@ -576,6 +576,8 @@
   "faq.transcribe_a2": "FAQ /faq transcription section, independent wording of transcribe.faq_a2. Facts: common containers in, SRT/VTT out.",
   "faq.transcribe_q3": "FAQ /faq transcription section, independent wording of transcribe.faq_q3. Wrong-language question.",
   "faq.transcribe_a3": "FAQ /faq transcription section, independent wording of transcribe.faq_a3. Facts: selected language must match spoken language; translate after transcribing.",
+  "faq.transcribe_q4": "FAQ /faq transcription section, misconception question: expecting transcription and translation to happen in one step. Independent wording of transcribe.faq_q3 (duplicate-content rule).",
+  "faq.transcribe_a4": "FAQ /faq transcription section, misconception answer. Facts: transcription captures the spoken language only; the language box describes the audio, not the reading language; translate the finished subtitle file afterwards.",
   "faq.translate_q1": "FAQ /faq translation section, independent wording of translate.faq_q1. Formats question.",
   "faq.translate_a1": "FAQ /faq translation section, independent wording of translate.faq_a1. Facts: SRT/VTT output, more input formats.",
   "faq.translate_q2": "FAQ /faq translation section, independent wording of translate.faq_q2. Timing question.",

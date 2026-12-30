@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Tous les conteneurs vidéo et audio courants conviennent. Quoi que vous fournissiez, les sous-titres finaux reviennent en SRT ou VTT.",
   "faq.transcribe_q3": "La transcription est sortie dans la mauvaise langue — pourquoi ?",
   "faq.transcribe_a3": "La langue choisie doit être celle réellement parlée dans le fichier. Obtenir des sous-titres dans une autre langue est une seconde étape : lancez d'abord la transcription, puis envoyez le résultat à la traduction.",
+  "faq.transcribe_q4": "La transcription ne traduit-elle pas mes sous-titres en même temps ?",
+  "faq.transcribe_a4": "Non — la transcription se contente de noter les mots prononcés, dans la langue où ils sont prononcés. Le champ de langue décrit votre audio, et non la langue dans laquelle vous voulez lire : un film en français donne des sous-titres français même si l'anglais est sélectionné. Quand la langue parlée et la langue de lecture souhaitée diffèrent, traduisez ensuite le fichier de sous-titres terminé.",
   "faq.translate_q1": "Que puis-je téléverser pour traduire ?",
   "faq.translate_a1": "Des fichiers de sous-titres entrent, des fichiers de sous-titres sortent : vous recevez du SRT et du VTT, et d'autres formats sont acceptés en entrée.",
   "faq.translate_q2": "Mes codes temporels sont-ils conservés ?",

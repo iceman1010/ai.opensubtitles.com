@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Alla helt vanliga video- och ljudcontainrar fungerar. Oavsett vad du matar in kommer de färdiga undertexterna tillbaka som SRT eller VTT.",
   "faq.transcribe_q3": "Transkriptionen kom ut på fel språk — varför?",
   "faq.transcribe_a3": "Språket du väljer måste vara det som faktiskt talas i filen. Undertexter på ett annat språk är ett andra steg: kör transkriptionen först och skicka sedan resultatet genom översättning.",
+  "faq.transcribe_q4": "Översätter inte transkriptionen mina undertexter samtidigt?",
+  "faq.transcribe_a4": "Nej — transkriptionen skriver bara ner orden som sägs, på det språk de sägs på. Språkfältet beskriver ditt ljud, inte språket du vill läsa på: en film på franska ger franska undertexter, även om engelska är valt. När det talade språket och det önskade läs­språket skiljer sig, översätt den färdiga undertextfilen efteråt.",
   "faq.translate_q1": "Vad kan jag ladda upp för översättning?",
   "faq.translate_a1": "Undertextfiler in, undertextfiler ut: du får SRT och VTT, och en rad andra format accepteras som indata.",
   "faq.translate_q2": "Bevaras mina tidskoder?",

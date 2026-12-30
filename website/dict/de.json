@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Alle gängigen Video- und Audiocontainer funktionieren. Was du auch hochlädst — die fertigen Untertitel bekommst du als SRT oder VTT.",
   "faq.transcribe_q3": "Meine Transkription ist in der falschen Sprache — warum?",
   "faq.transcribe_a3": "Die gewählte Sprache muss die im Material tatsächlich gesprochene sein. Untertitel in einer anderen Sprache sind Schritt zwei: erst transkribieren, dann das Ergebnis übersetzen lassen.",
+  "faq.transcribe_q4": "Übersetzt die Transkription die Untertitel gleich mit?",
+  "faq.transcribe_a4": "Nein — die Transkription gibt nur wieder, was gesprochen wird, in der Sprache des Originals. Das Sprachfeld beschreibt deine Tonspur, nicht die Sprache, in der du lesen möchtest: Ein französischer Film ergibt französische Untertitel, selbst wenn du Englisch ausgewählt hast. Liegen gesprochene und gewünschte Lesesprache auseinander, übersetze anschließend die fertige Untertiteldatei.",
   "faq.translate_q1": "Was kann ich zum Übersetzen hochladen?",
   "faq.translate_a1": "Untertitel rein, Untertitel raus: SRT und VTT bekommst du zurück, als Eingabe werden weitere Formate akzeptiert.",
   "faq.translate_q2": "Bleiben meine Zeitmarken erhalten?",

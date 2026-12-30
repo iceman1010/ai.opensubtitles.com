@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Semua kontainer video dan audio sehari-hari cocok. Apa pun yang Anda masukkan, subtitle jadi kembali sebagai SRT atau VTT.",
   "faq.transcribe_q3": "Transkripnya keluar dalam bahasa yang salah — mengapa?",
   "faq.transcribe_a3": "Bahasa yang Anda pilih harus bahasa yang benar-benar dituturkan dalam file. Mendapat subtitle dalam bahasa lain adalah langkah kedua: jalankan dulu transkripsi, lalu kirimkan hasilnya ke penerjemahan.",
+  "faq.transcribe_q4": "Bukankah transkripsi sekaligus menerjemahkan subtitle saya?",
+  "faq.transcribe_a4": "Bukan — transkripsi hanya menuliskan kata-kata yang diucapkan, dalam bahasa yang digunakan untuk mengucapkannya. Kotak bahasa menggambarkan audio Anda, bukan bahasa yang ingin Anda baca: film berbahasa Prancis menghasilkan subtitle berbahasa Prancis, meskipun yang dipilih bahasa Inggris. Ketika bahasa yang diucapkan dan bahasa baca yang diinginkan berbeda, terjemahkan file subtitle yang sudah jadi setelahnya.",
   "faq.translate_q1": "Apa yang bisa saya unggah untuk diterjemahkan?",
   "faq.translate_a1": "File subtitle masuk, file subtitle keluar: Anda menerima SRT dan VTT, dan berbagai format lain diterima sebagai input.",
   "faq.translate_q2": "Apakah stempel waktu saya dipertahankan?",

@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Vanno bene tutti i contenitori video e audio più comuni. Qualsiasi cosa tu fornisca, i sottotitoli finiti tornano come SRT o VTT.",
   "faq.transcribe_q3": "La trascrizione è uscita nella lingua sbagliata — perché?",
   "faq.transcribe_a3": "La lingua che scegli deve essere quella effettivamente parlata nel file. Ottenere sottotitoli in un'altra lingua è una seconda passata: esegui prima la trascrizione, poi manda il risultato in traduzione.",
+  "faq.transcribe_q4": "La trascrizione non traduce i sottotitoli contemporaneamente?",
+  "faq.transcribe_a4": "No — la trascrizione si limita a scrivere le parole pronunciate, nella lingua in cui sono pronunciate. Il campo lingua descrive la tua traccia audio, non la lingua in cui vuoi leggere: un film in francese produce sottotitoli in francese, anche se è selezionato l'inglese. Quando la lingua parlata e la lingua di lettura desiderata sono diverse, traduci in seguito il file di sottotitoli completato.",
   "faq.translate_q1": "Cosa posso caricare per tradurre?",
   "faq.translate_a1": "Entrano file di sottotitoli, escono file di sottotitoli: ricevi SRT e VTT, e come input vengono accettati altri formati.",
   "faq.translate_q2": "I miei timestamp vengono conservati?",

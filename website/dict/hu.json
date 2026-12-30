@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Minden szokásos videó- és hangtároló megfelel. Amit csak betáplál, a kész felirat SRT vagy VTT formában érkezik vissza.",
   "faq.transcribe_q3": "A transzkript rossz nyelven jött ki — miért?",
   "faq.transcribe_a3": "A kiválasztott nyelvnek a fájlban ténylegesen beszélt nyelvvel kell egyeznie. Más nyelvű feliratot kapni második lépés: először futtassa a transzkripciót, majd küldje az eredményt fordításra.",
+  "faq.transcribe_q4": "Nem fordítja le a transzkripció a feliratokat egyszerre?",
+  "faq.transcribe_a4": "Nem — a transzkripció csak leírja a kimondott szavakat, azon a nyelven, amelyen kimondták őket. A nyelv mező az Ön hanganyagát írja le, nem azt a nyelvet, amelyen olvasni szeretne: egy franciául beszélt film francia feliratot ad, akkor is, ha angolt választott. Ha a beszélt nyelv és a kívánt olvasási nyelv eltér, fordítsa le ezután a kész feliratfájlt.",
   "faq.translate_q1": "Mit tudok feltölteni fordításhoz?",
   "faq.translate_a1": "Feliratfájl megy be, feliratfájl jön ki: SRT-t és VTT-t kap, bemenetként más formátumok is elfogadottak.",
   "faq.translate_q2": "Megmaradnak az időbélyegeim?",

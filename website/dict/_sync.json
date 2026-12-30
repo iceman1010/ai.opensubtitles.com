@@ -575,7 +575,9 @@
     "faq.account_a1": "dc41db69:7a62ae62",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:bc35a44a",
-    "home.faq_more": "8f90a32c:bc643dc2"
+    "home.faq_more": "8f90a32c:bc643dc2",
+    "faq.transcribe_q4": "~9a90b156:5e5fde33",
+    "faq.transcribe_a4": "~e2f66372:1d377267"
   },
   "ar": {
     "nav.transcribe": "5a635355:b1b80605",
@@ -1152,7 +1154,9 @@
     "faq.account_a1": "dc41db69:c1e001c9",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:62abbd11",
-    "home.faq_more": "8f90a32c:03af39ac"
+    "home.faq_more": "8f90a32c:03af39ac",
+    "faq.transcribe_q4": "~9a90b156:38b2a292",
+    "faq.transcribe_a4": "~e2f66372:ff038bcc"
   },
   "az": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -1729,7 +1733,9 @@
     "faq.account_a1": "dc41db69:849a3445",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:032eae78",
-    "home.faq_more": "8f90a32c:3c67b4ad"
+    "home.faq_more": "8f90a32c:3c67b4ad",
+    "faq.transcribe_q4": "~9a90b156:fa42dbd9",
+    "faq.transcribe_a4": "~e2f66372:f5a72294"
   },
   "be": {
     "nav.transcribe": "5a635355:5aef2fc7",
@@ -2306,7 +2312,9 @@
     "faq.account_a1": "dc41db69:1a70c72b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:9f49cb9d",
-    "home.faq_more": "8f90a32c:76232b80"
+    "home.faq_more": "8f90a32c:76232b80",
+    "faq.transcribe_q4": "~9a90b156:98529d3d",
+    "faq.transcribe_a4": "~e2f66372:1017b385"
   },
   "bg": {
     "nav.transcribe": "5a635355:6ba51fb8",
@@ -2883,7 +2891,9 @@
     "faq.account_a1": "dc41db69:be4871bb",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:2656bca1",
-    "home.faq_more": "8f90a32c:2724c94b"
+    "home.faq_more": "8f90a32c:2724c94b",
+    "faq.transcribe_q4": "~9a90b156:cc0cf83d",
+    "faq.transcribe_a4": "~e2f66372:5d6c8fb7"
   },
   "bs": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -3460,7 +3470,9 @@
     "faq.account_a1": "dc41db69:20edbec1",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:e3a01c8f",
-    "home.faq_more": "8f90a32c:d4170310"
+    "home.faq_more": "8f90a32c:d4170310",
+    "faq.transcribe_q4": "~9a90b156:6736a8d1",
+    "faq.transcribe_a4": "~e2f66372:4c8c949f"
   },
   "ca": {
     "nav.transcribe": "5a635355:b80bf14b",
@@ -4037,7 +4049,9 @@
     "faq.account_a1": "dc41db69:b7627f1b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:50635ab1",
-    "home.faq_more": "8f90a32c:5cbcd2e7"
+    "home.faq_more": "8f90a32c:5cbcd2e7",
+    "faq.transcribe_q4": "~9a90b156:01e05eb4",
+    "faq.transcribe_a4": "~e2f66372:74293d0f"
   },
   "cs": {
     "nav.transcribe": "5a635355:a01b4fee",
@@ -4614,7 +4628,9 @@
     "faq.account_a1": "dc41db69:a5eab940",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:ec5f52b5",
-    "home.faq_more": "8f90a32c:b682ab8e"
+    "home.faq_more": "8f90a32c:b682ab8e",
+    "faq.transcribe_q4": "~9a90b156:a7b459d4",
+    "faq.transcribe_a4": "~e2f66372:1a79e238"
   },
   "da": {
     "nav.transcribe": "5a635355:cacdf1b6",
@@ -5191,7 +5207,9 @@
     "faq.account_a1": "dc41db69:944c2c95",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:97aeed40",
-    "home.faq_more": "8f90a32c:6ac4a484"
+    "home.faq_more": "8f90a32c:6ac4a484",
+    "faq.transcribe_q4": "~9a90b156:65df3ebb",
+    "faq.transcribe_a4": "~e2f66372:d12a8c02"
   },
   "de": {
     "nav.transcribe": "5a635355:961b9778",
@@ -5768,7 +5786,9 @@
     "faq.account_a1": "dc41db69:222027ca",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:fdac8aa5",
-    "home.faq_more": "8f90a32c:093611cb"
+    "home.faq_more": "8f90a32c:093611cb",
+    "faq.transcribe_q4": "~9a90b156:846d19c5",
+    "faq.transcribe_a4": "~e2f66372:59b8a40a"
   },
   "el": {
     "nav.transcribe": "5a635355:550b05b7",
@@ -6345,7 +6365,9 @@
     "faq.account_a1": "dc41db69:eb31566c",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:817c58a4",
-    "home.faq_more": "8f90a32c:0b640cee"
+    "home.faq_more": "8f90a32c:0b640cee",
+    "faq.transcribe_q4": "~9a90b156:045af2cc",
+    "faq.transcribe_a4": "~e2f66372:2aa948d6"
   },
   "es": {
     "nav.transcribe": "5a635355:f5870407",
@@ -6922,7 +6944,9 @@
     "faq.account_a1": "dc41db69:ec011c0b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:4007e5da",
-    "home.faq_more": "8f90a32c:a2ee819a"
+    "home.faq_more": "8f90a32c:a2ee819a",
+    "faq.transcribe_q4": "~9a90b156:94dc95d1",
+    "faq.transcribe_a4": "~e2f66372:0a53d043"
   },
   "et": {
     "nav.transcribe": "5a635355:2eff5b69",
@@ -7499,7 +7523,9 @@
     "faq.account_a1": "dc41db69:c35909d2",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:dd55586e",
-    "home.faq_more": "8f90a32c:08dd37bf"
+    "home.faq_more": "8f90a32c:08dd37bf",
+    "faq.transcribe_q4": "~9a90b156:daba85a1",
+    "faq.transcribe_a4": "~e2f66372:b2f9d531"
   },
   "fa": {
     "nav.transcribe": "5a635355:055b66e5",
@@ -8076,7 +8102,9 @@
     "faq.account_a1": "dc41db69:03531cce",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:7fea18fc",
-    "home.faq_more": "8f90a32c:0cbc5c04"
+    "home.faq_more": "8f90a32c:0cbc5c04",
+    "faq.transcribe_q4": "~9a90b156:d49e8bfa",
+    "faq.transcribe_a4": "~e2f66372:40117dc1"
   },
   "fi": {
     "nav.transcribe": "5a635355:5dc1bcf8",
@@ -8653,7 +8681,9 @@
     "faq.account_a1": "dc41db69:efb2877b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:ce71d9d4",
-    "home.faq_more": "8f90a32c:e23463d4"
+    "home.faq_more": "8f90a32c:e23463d4",
+    "faq.transcribe_q4": "~9a90b156:ab0d6586",
+    "faq.transcribe_a4": "~e2f66372:c1936427"
   },
   "fr": {
     "nav.transcribe": "5a635355:e54fb391",
@@ -9230,7 +9260,9 @@
     "faq.account_a1": "dc41db69:fc7b5394",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:5a587c85",
-    "home.faq_more": "8f90a32c:99891c0f"
+    "home.faq_more": "8f90a32c:99891c0f",
+    "faq.transcribe_q4": "~9a90b156:e2436e9c",
+    "faq.transcribe_a4": "~e2f66372:8b4bd618"
   },
   "gl": {
     "nav.transcribe": "5a635355:d28d6a1b",
@@ -9807,7 +9839,9 @@
     "faq.account_a1": "dc41db69:f8d5749a",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:7926540e",
-    "home.faq_more": "8f90a32c:8c7a5b23"
+    "home.faq_more": "8f90a32c:8c7a5b23",
+    "faq.transcribe_q4": "~9a90b156:ca4abf68",
+    "faq.transcribe_a4": "~e2f66372:cd2c170c"
   },
   "he": {
     "nav.transcribe": "5a635355:147380b7",
@@ -10384,7 +10418,9 @@
     "faq.account_a1": "dc41db69:7ee1d6b3",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:25ec51f3",
-    "home.faq_more": "8f90a32c:2517c8a8"
+    "home.faq_more": "8f90a32c:2517c8a8",
+    "faq.transcribe_q4": "~9a90b156:bbb3ad54",
+    "faq.transcribe_a4": "~e2f66372:6c027d22"
   },
   "hi": {
     "nav.transcribe": "5a635355:fab2facb",
@@ -10961,7 +10997,9 @@
     "faq.account_a1": "dc41db69:269b3212",
     "faq.account_link": "b3a443b6:c5f0a18f",
     "faq.account_a2": "01c77876:a2e9daf8",
-    "home.faq_more": "8f90a32c:44357fcb"
+    "home.faq_more": "8f90a32c:44357fcb",
+    "faq.transcribe_q4": "~9a90b156:2b084767",
+    "faq.transcribe_a4": "~e2f66372:f7056b38"
   },
   "hr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -11538,7 +11576,9 @@
     "faq.account_a1": "dc41db69:20edbec1",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:e3a01c8f",
-    "home.faq_more": "8f90a32c:adb59ddd"
+    "home.faq_more": "8f90a32c:adb59ddd",
+    "faq.transcribe_q4": "~9a90b156:6736a8d1",
+    "faq.transcribe_a4": "~e2f66372:4c8c8d7b"
   },
   "hu": {
     "nav.transcribe": "5a635355:cffc65f2",
@@ -12115,7 +12155,9 @@
     "faq.account_a1": "dc41db69:55dc3c5a",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:da142f87",
-    "home.faq_more": "8f90a32c:a3b07bb5"
+    "home.faq_more": "8f90a32c:a3b07bb5",
+    "faq.transcribe_q4": "~9a90b156:ff50d3c8",
+    "faq.transcribe_a4": "~e2f66372:98d34b9b"
   },
   "id": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -12692,7 +12734,9 @@
     "faq.account_a1": "dc41db69:f1e6a224",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:4901bd1e",
-    "home.faq_more": "8f90a32c:41872af0"
+    "home.faq_more": "8f90a32c:41872af0",
+    "faq.transcribe_q4": "~9a90b156:e9caa7a2",
+    "faq.transcribe_a4": "~e2f66372:212de1b2"
   },
   "is": {
     "nav.transcribe": "5a635355:35945ea1",
@@ -13269,7 +13313,9 @@
     "faq.account_a1": "dc41db69:21272888",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:41aa4eaf",
-    "home.faq_more": "8f90a32c:dbadc6b0"
+    "home.faq_more": "8f90a32c:dbadc6b0",
+    "faq.transcribe_q4": "~9a90b156:13c8067e",
+    "faq.transcribe_a4": "~e2f66372:f7f0217d"
   },
   "it": {
     "nav.transcribe": "5a635355:b2df9b47",
@@ -13846,7 +13892,9 @@
     "faq.account_a1": "dc41db69:2dc3e57b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:1e9aa714",
-    "home.faq_more": "8f90a32c:8f8eaa18"
+    "home.faq_more": "8f90a32c:8f8eaa18",
+    "faq.transcribe_q4": "~9a90b156:cba6cee2",
+    "faq.transcribe_a4": "~e2f66372:8cbe8b6e"
   },
   "ja": {
     "nav.transcribe": "5a635355:6b12500f",
@@ -14423,7 +14471,9 @@
     "faq.account_a1": "dc41db69:7bf5392b",
     "faq.account_link": "b3a443b6:d46f9255",
     "faq.account_a2": "01c77876:0492caeb",
-    "home.faq_more": "8f90a32c:0378c636"
+    "home.faq_more": "8f90a32c:0378c636",
+    "faq.transcribe_q4": "~9a90b156:7e4b7f84",
+    "faq.transcribe_a4": "~e2f66372:0900d9f1"
   },
   "ko": {
     "nav.transcribe": "5a635355:a92a51de",
@@ -15000,7 +15050,9 @@
     "faq.account_a1": "dc41db69:42a040af",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:0901e463",
-    "home.faq_more": "8f90a32c:47640cbc"
+    "home.faq_more": "8f90a32c:47640cbc",
+    "faq.transcribe_q4": "~9a90b156:7368ed55",
+    "faq.transcribe_a4": "~e2f66372:182c78a5"
   },
   "lt": {
     "nav.transcribe": "5a635355:4c705747",
@@ -15577,7 +15629,9 @@
     "faq.account_a1": "dc41db69:c70f6be6",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:3857e3c9",
-    "home.faq_more": "8f90a32c:f1e88d04"
+    "home.faq_more": "8f90a32c:f1e88d04",
+    "faq.transcribe_q4": "~9a90b156:1f8b80d7",
+    "faq.transcribe_a4": "~e2f66372:627de574"
   },
   "lv": {
     "nav.transcribe": "5a635355:edf0886c",
@@ -16154,7 +16208,9 @@
     "faq.account_a1": "dc41db69:73d44f61",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:91287aae",
-    "home.faq_more": "8f90a32c:d747a3c6"
+    "home.faq_more": "8f90a32c:d747a3c6",
+    "faq.transcribe_q4": "~9a90b156:f9f315cf",
+    "faq.transcribe_a4": "~e2f66372:5d12f257"
   },
   "mk": {
     "nav.transcribe": "5a635355:564e8198",
@@ -16731,7 +16787,9 @@
     "faq.account_a1": "dc41db69:8c887f8e",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:79494211",
-    "home.faq_more": "8f90a32c:61dd0393"
+    "home.faq_more": "8f90a32c:61dd0393",
+    "faq.transcribe_q4": "~9a90b156:d7678af9",
+    "faq.transcribe_a4": "~e2f66372:f31b3064"
   },
   "ms": {
     "nav.transcribe": "5a635355:c1f3cfaa",
@@ -17308,7 +17366,9 @@
     "faq.account_a1": "dc41db69:60c6fdfd",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:9751f138",
-    "home.faq_more": "8f90a32c:84135a71"
+    "home.faq_more": "8f90a32c:84135a71",
+    "faq.transcribe_q4": "~9a90b156:ff43ed0f",
+    "faq.transcribe_a4": "~e2f66372:3df5495d"
   },
   "nl": {
     "nav.transcribe": "5a635355:93a4aac0",
@@ -17885,7 +17945,9 @@
     "faq.account_a1": "dc41db69:42f25996",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:6e7aadf0",
-    "home.faq_more": "8f90a32c:c9305e4e"
+    "home.faq_more": "8f90a32c:c9305e4e",
+    "faq.transcribe_q4": "~9a90b156:6691a320",
+    "faq.transcribe_a4": "~e2f66372:98d527dd"
   },
   "no": {
     "nav.transcribe": "5a635355:09eff679",
@@ -18462,7 +18524,9 @@
     "faq.account_a1": "dc41db69:c56b05ea",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:2e2bc427",
-    "home.faq_more": "8f90a32c:21728987"
+    "home.faq_more": "8f90a32c:21728987",
+    "faq.transcribe_q4": "~9a90b156:9b5c3400",
+    "faq.transcribe_a4": "~e2f66372:b096d58c"
   },
   "pl": {
     "nav.transcribe": "5a635355:01cb3b08",
@@ -19039,7 +19103,9 @@
     "faq.account_a1": "dc41db69:873f7d40",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:74040750",
-    "home.faq_more": "8f90a32c:d8be0f87"
+    "home.faq_more": "8f90a32c:d8be0f87",
+    "faq.transcribe_q4": "~9a90b156:8e80d1d8",
+    "faq.transcribe_a4": "~e2f66372:af5aa5fb"
   },
   "pt-br": {
     "nav.transcribe": "5a635355:21d62062",
@@ -19616,7 +19682,9 @@
     "faq.account_a1": "dc41db69:e267091b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:dfb2579a",
-    "home.faq_more": "8f90a32c:2244beea"
+    "home.faq_more": "8f90a32c:2244beea",
+    "faq.transcribe_q4": "~9a90b156:c5ea51a0",
+    "faq.transcribe_a4": "~e2f66372:400c3010"
   },
   "pt": {
     "nav.transcribe": "5a635355:21d62062",
@@ -20193,7 +20261,9 @@
     "faq.account_a1": "dc41db69:5a1cefee",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:3f99e567",
-    "home.faq_more": "8f90a32c:2244beea"
+    "home.faq_more": "8f90a32c:2244beea",
+    "faq.transcribe_q4": "~9a90b156:1b14c6ee",
+    "faq.transcribe_a4": "~e2f66372:ba8707cc"
   },
   "ro": {
     "nav.transcribe": "5a635355:11c9880e",
@@ -20770,7 +20840,9 @@
     "faq.account_a1": "dc41db69:630aac5e",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:c799ed39",
-    "home.faq_more": "8f90a32c:d8a65547"
+    "home.faq_more": "8f90a32c:d8a65547",
+    "faq.transcribe_q4": "~9a90b156:47658ddd",
+    "faq.transcribe_a4": "~e2f66372:e21947e4"
   },
   "ru": {
     "nav.transcribe": "5a635355:5c6bed70",
@@ -21347,7 +21419,9 @@
     "faq.account_a1": "dc41db69:aa53d4cb",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:4290a2de",
-    "home.faq_more": "8f90a32c:0ac6048c"
+    "home.faq_more": "8f90a32c:0ac6048c",
+    "faq.transcribe_q4": "~9a90b156:0ba63668",
+    "faq.transcribe_a4": "~e2f66372:87634a7f"
   },
   "sk": {
     "nav.transcribe": "5a635355:2aca54f9",
@@ -21924,7 +21998,9 @@
     "faq.account_a1": "dc41db69:47330119",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:42d3f0d3",
-    "home.faq_more": "8f90a32c:bb0cad87"
+    "home.faq_more": "8f90a32c:bb0cad87",
+    "faq.transcribe_q4": "~9a90b156:a4e7bf98",
+    "faq.transcribe_a4": "~e2f66372:96159fc6"
   },
   "sl": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -22501,7 +22577,9 @@
     "faq.account_a1": "dc41db69:ae78f6b1",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:3b69a268",
-    "home.faq_more": "8f90a32c:0eb14ea0"
+    "home.faq_more": "8f90a32c:0eb14ea0",
+    "faq.transcribe_q4": "~9a90b156:79398f94",
+    "faq.transcribe_a4": "~e2f66372:6dd837d8"
   },
   "sq": {
     "nav.transcribe": "5a635355:d9d47a64",
@@ -23078,7 +23156,9 @@
     "faq.account_a1": "dc41db69:98fa2892",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:6d6f3ffc",
-    "home.faq_more": "8f90a32c:08344c25"
+    "home.faq_more": "8f90a32c:08344c25",
+    "faq.transcribe_q4": "~9a90b156:a60888a6",
+    "faq.transcribe_a4": "~e2f66372:b5a13131"
   },
   "sr": {
     "nav.transcribe": "5a635355:6f1af68e",
@@ -23655,7 +23735,9 @@
     "faq.account_a1": "dc41db69:29e9dd77",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:b25ac8b8",
-    "home.faq_more": "8f90a32c:4386cb0b"
+    "home.faq_more": "8f90a32c:4386cb0b",
+    "faq.transcribe_q4": "~9a90b156:942551c0",
+    "faq.transcribe_a4": "~e2f66372:799ba75a"
   },
   "sv": {
     "nav.transcribe": "5a635355:4d1376a8",
@@ -24232,7 +24314,9 @@
     "faq.account_a1": "dc41db69:c7c27139",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:8c699b26",
-    "home.faq_more": "8f90a32c:f9309346"
+    "home.faq_more": "8f90a32c:f9309346",
+    "faq.transcribe_q4": "~9a90b156:8872177b",
+    "faq.transcribe_a4": "~e2f66372:1e29e9f3"
   },
   "th": {
     "nav.transcribe": "5a635355:af3162a8",
@@ -24809,7 +24893,9 @@
     "faq.account_a1": "dc41db69:c7201f2b",
     "faq.account_link": "b3a443b6:af788f74",
     "faq.account_a2": "01c77876:3d378063",
-    "home.faq_more": "8f90a32c:9ec34149"
+    "home.faq_more": "8f90a32c:9ec34149",
+    "faq.transcribe_q4": "~9a90b156:fed8e160",
+    "faq.transcribe_a4": "~e2f66372:682ed57a"
   },
   "tl": {
     "nav.transcribe": "5a635355:ad768aa2",
@@ -25386,7 +25472,9 @@
     "faq.account_a1": "dc41db69:e29aafdc",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:80360d60",
-    "home.faq_more": "8f90a32c:110a5729"
+    "home.faq_more": "8f90a32c:110a5729",
+    "faq.transcribe_q4": "~9a90b156:5a303a61",
+    "faq.transcribe_a4": "~e2f66372:52891ba8"
   },
   "tr": {
     "nav.transcribe": "5a635355:641d4475",
@@ -25963,7 +26051,9 @@
     "faq.account_a1": "dc41db69:587ad049",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:f2ed6f30",
-    "home.faq_more": "8f90a32c:f7ea712a"
+    "home.faq_more": "8f90a32c:f7ea712a",
+    "faq.transcribe_q4": "~9a90b156:6349856a",
+    "faq.transcribe_a4": "~e2f66372:82a32c2e"
   },
   "uk": {
     "nav.transcribe": "5a635355:fe0bb86a",
@@ -26540,7 +26630,9 @@
     "faq.account_a1": "dc41db69:584f90f5",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:b13952da",
-    "home.faq_more": "8f90a32c:e78675bc"
+    "home.faq_more": "8f90a32c:e78675bc",
+    "faq.transcribe_q4": "~9a90b156:2460c88e",
+    "faq.transcribe_a4": "~e2f66372:f2946154"
   },
   "ur": {
     "nav.transcribe": "5a635355:c2cc23eb",
@@ -27117,7 +27209,9 @@
     "faq.account_a1": "dc41db69:cbf127ac",
     "faq.account_link": "b3a443b6:36f4e692",
     "faq.account_a2": "01c77876:079d4e2b",
-    "home.faq_more": "8f90a32c:16527d86"
+    "home.faq_more": "8f90a32c:16527d86",
+    "faq.transcribe_q4": "~9a90b156:4dceb997",
+    "faq.transcribe_a4": "~e2f66372:04ac9243"
   },
   "uz": {
     "nav.transcribe": "5a635355:e341e44b",
@@ -27694,7 +27788,9 @@
     "faq.account_a1": "dc41db69:33248f6b",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:d46fa886",
-    "home.faq_more": "8f90a32c:b4cd2374"
+    "home.faq_more": "8f90a32c:b4cd2374",
+    "faq.transcribe_q4": "~9a90b156:0ef9903a",
+    "faq.transcribe_a4": "~e2f66372:827b0307"
   },
   "vi": {
     "nav.transcribe": "5a635355:fae02892",
@@ -28271,7 +28367,9 @@
     "faq.account_a1": "dc41db69:c147f702",
     "faq.account_link": "~b3a443b6:b3a443b6",
     "faq.account_a2": "01c77876:87a0ad7d",
-    "home.faq_more": "8f90a32c:b388ffc1"
+    "home.faq_more": "8f90a32c:b388ffc1",
+    "faq.transcribe_q4": "~9a90b156:bc073a85",
+    "faq.transcribe_a4": "~e2f66372:f950f68c"
   },
   "zh-cn": {
     "nav.transcribe": "5a635355:bb7cf68e",
@@ -28848,7 +28946,9 @@
     "faq.account_a1": "dc41db69:246f7113",
     "faq.account_link": "b3a443b6:d46f9255",
     "faq.account_a2": "01c77876:df78fe04",
-    "home.faq_more": "8f90a32c:7c7022ae"
+    "home.faq_more": "8f90a32c:7c7022ae",
+    "faq.transcribe_q4": "~9a90b156:15ea6c8c",
+    "faq.transcribe_a4": "~e2f66372:9e034736"
   },
   "zh-tw": {
     "nav.transcribe": "5a635355:ff7799bf",
@@ -29425,6 +29525,8 @@
     "faq.account_a1": "dc41db69:6d6b6807",
     "faq.account_link": "b3a443b6:d46f9255",
     "faq.account_a2": "01c77876:c2b29bb4",
-    "home.faq_more": "8f90a32c:da709832"
+    "home.faq_more": "8f90a32c:da709832",
+    "faq.transcribe_q4": "~9a90b156:6e4a0968",
+    "faq.transcribe_a4": "~e2f66372:9ae45861"
   }
 }

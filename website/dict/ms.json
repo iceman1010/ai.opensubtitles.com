@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Semua kontena video dan audio biasa sesuai. Apa sahaja yang anda masukkan, sari kata siap kembali sebagai SRT atau VTT.",
   "faq.transcribe_q3": "Transkrip keluar dalam bahasa yang salah — kenapa?",
   "faq.transcribe_a3": "Bahasa yang anda pilih mesti bahasa yang benar-benar dituturkan dalam fail. Mendapatkan sari kata dalam bahasa lain ialah langkah kedua: jalankan transkripsi dahulu, kemudian hantar hasilnya untuk penterjemahan.",
+  "faq.transcribe_q4": "Bukankah transkripsi menterjemahkan sari kata saya pada masa yang sama?",
+  "faq.transcribe_a4": "Bukan — transkripsi hanya merakam perkataan yang dituturkan, dalam bahasa yang dituturkan. Kotak bahasa menerangkan audio anda, bukan bahasa yang anda mahu baca: filem berbahasa Perancis menghasilkan sari kata berbahasa Perancis, walaupun bahasa Inggeris dipilih. Apabila bahasa pertuturan dan bahasa bacaan yang diingini berbeza, terjemahkan fail sari kata yang siap selepas itu.",
   "faq.translate_q1": "Apa yang boleh saya muat naik untuk diterjemah?",
   "faq.translate_a1": "Fail sari kata masuk, fail sari kata keluar: anda menerima SRT dan VTT, dan pelbagai format lain diterima sebagai input.",
   "faq.translate_q2": "Adakah setem masa saya dikekalkan?",

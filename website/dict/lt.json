@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Tinka visi įprasti vaizdo ir garso konteineriai. Ką besuoptumėte, baigti subtitrai grįžta kaip SRT arba VTT.",
   "faq.transcribe_q3": "Transkriptas išėjo ne ta kalba — kodėl?",
   "faq.transcribe_a3": "Pasirinkta kalba turi būti ta, kuria iš tiesų kalbama faile. Subtitrai kitoje kalboje — antras žingsnis: pirmiausia paleiskite transkribavimą, o tada rezultatą nusiųskite versti.",
+  "faq.transcribe_q4": "Ar transkribavimas neišverčia subtitrų tuo pačiu metu?",
+  "faq.transcribe_a4": "Ne — transkribavimas tik užrašo pasakytus žodžius ta kalba, kuria jie pasakyti. Kalbos laukas apibūdina jūsų garso įrašą, o ne kalbą, kuria norite skaityti: prancūziškai kalbamas filmas duoda prancūziškus subtitrus, net jei pasirinkta anglų. Kai pasakyta kalba ir pageidaujama skaitymo kalba skiriasi, paruoštą subtitrų failą išverskite vėliau.",
   "faq.translate_q1": "Ką galiu įkelti vertimui?",
   "faq.translate_a1": "Įeina subtitrų failai, išeina subtitrų failai: gaunate SRT ir VTT, o kaip įvestis priimami ir kiti formatai.",
   "faq.translate_q2": "Ar išsaugomi mano laiko kodai?",

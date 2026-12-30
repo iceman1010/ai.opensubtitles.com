@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Der visi parastie video un audio konteineri. Ko vien ievadāt, gatavie subtitri atgriežas kā SRT vai VTT.",
   "faq.transcribe_q3": "Transkripts iznāca nepareizā valodā — kāpēc?",
   "faq.transcribe_a3": "Izvēlētajai valodai jābūt tai, kurā failā tiešām runā. Subtitri citā valodā ir otrais posms: vispirms palaidiet transkribēšanu un pēc tam nosūtiet rezultātu tulkošanai.",
+  "faq.transcribe_q4": "Vai transkribēšana nepārtulko subtitrus vienlaikus?",
+  "faq.transcribe_a4": "Nē — transkribēšana tikai pieraksta izrunātos vārdus, valodā, kurā tie izrunāti. Valodas lauks apraksta jūsu audio, nevis valodu, kurā vēlaties lasīt: filma franču valodā sniedz franču subtitrus, pat ja izvēlēta angļu valoda. Kad runātā valoda un vēlamā lasīšanas valoda atšķiras, pēc tam tulkojiet gatavo subtitru failu.",
   "faq.translate_q1": "Ko varu augšupielādēt tulkošanai?",
   "faq.translate_a1": "Ieiet subtitru faili, iziet subtitru faili: saņemat SRT un VTT, bet kā ievadi pieņem arī citus formātus.",
   "faq.translate_q2": "Vai tiek saglabātas manas laika zīmes?",

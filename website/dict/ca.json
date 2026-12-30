@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Serveixen tots els contenidors de vídeo i àudio habituals. El que hi entrïs, els subtítols acabats tornen com a SRT o VTT.",
   "faq.transcribe_q3": "La transcripció ha sortit en l'idioma equivocat — per què?",
   "faq.transcribe_a3": "L'idioma que triïs ha de ser el que realment es parla al fitxer. Obtenir subtítols en un altre idioma és una segona passada: executa primer la transcripció i després envia el resultat a traducció.",
+  "faq.transcribe_q4": "La transcripció no tradueix els subtítols al mateix temps?",
+  "faq.transcribe_a4": "No — la transcripció només escriu les paraules que es parlen, en la llengua en què es parlen. El camp d'idioma descriu el vostre àudio, no la llengua que voleu llegir: una pel·lícula en francès produeix subtítols en francès, tot i que hàgiu seleccionat l'anglès. Quan la llengua parlada i la llengua de lectura desitjada no coincideixen, traduïu després el fitxer de subtítols acabat.",
   "faq.translate_q1": "Què puc pujar per traduir?",
   "faq.translate_a1": "Entren fitxers de subtítols, surten fitxers de subtítols: reps SRT i VTT, i com a entrada s'accepten altres formats.",
   "faq.translate_q2": "Es conserven les meves marques de temps?",

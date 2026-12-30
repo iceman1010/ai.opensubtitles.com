@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Alle gangbare video- en audiocontainers zijn prima. Wat je er ook instopt, de kant-en-klare ondertitels komen terug als SRT of VTT.",
   "faq.transcribe_q3": "De transcriptie kwam in de verkeerde taal uit — hoe komt dat?",
   "faq.transcribe_a3": "De taal die je kiest moet de taal zijn die in het bestand werkelijk gesproken wordt. Ondertitels in een andere taal zijn een tweede stap: draai eerst de transcriptie en stuur het resultaat daarna door de vertaling.",
+  "faq.transcribe_q4": "Vertaalt de transcriptie niet tegelijkertijd mijn ondertitels?",
+  "faq.transcribe_a4": "Nee — de transcriptie schrijft alleen de gesproken woorden op, in de taal waarin ze gesproken worden. Het taalveld beschrijft je audio, niet de taal waarin je wilt lezen: een film in het Frans levert Franse ondertitels op, ook als Engels is gekozen. Wanneer de gesproken taal en de gewenste leestaal verschillen, vertaal daarna het voltooide ondertitelbestand.",
   "faq.translate_q1": "Wat kan ik uploaden om te laten vertalen?",
   "faq.translate_a1": "Ondertitelbestanden gaan erin, ondertitelbestanden komen eruit: je ontvangt SRT en VTT, en als invoer worden ook andere formaten geaccepteerd.",
   "faq.translate_q2": "Blijven mijn tijdcodes behouden?",

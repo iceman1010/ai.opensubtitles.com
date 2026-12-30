@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Alledaagse video- en oudioformate werk almal. Wat jy ook al invoer — die klaar onderskrifte kom as SRT of VTT terug.",
   "faq.transcribe_q3": "Die transkripsie het in die verkeerde taal uitgekom — hoekom?",
   "faq.transcribe_a3": "Die taal wat jy kies, moet die taal wees wat werklik in die lêer gepraat word. Onderskrifte in 'n ander taal is 'n tweede tree: doen eers die transkripsie, en stuur die resultaat dan deur vertaling.",
+  "faq.transcribe_q4": "Vertaal transkripsie nie my onderskrifte terselfdertyd nie?",
+  "faq.transcribe_a4": "Nee — transkripsie skryf slegs die woorde neer wat gepraat word, in die taal waarin hulle gepraat word. Die taalvaks beskryf jou klankspoor, nie die taal waarin jy wil lees nie: 'n rolprent in Frans lewer Franse onderskrifte op, selfs al is Engels gekies. Wanneer die gesproke taal en die taal waarin jy wil lees verskil, vertaal die voltooide onderskriflêer daarna.",
   "faq.translate_q1": "Wat kan ek oplaai om te vertaal?",
   "faq.translate_a1": "Onderskriflêers gaan in, onderskriflêers kom uit: SRT en VTT is wat jy terugkry, en 'n reeks ander formate word as invoer aanvaar.",
   "faq.translate_q2": "Bly my tydmerke behoue?",

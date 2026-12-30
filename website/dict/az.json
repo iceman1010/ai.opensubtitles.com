@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Gündəlik video və audio konteynerlərinin hamısı uyğundur. Nə verirsinizsə — hazır altyazılar SRT və ya VTT formatında qayıdır.",
   "faq.transcribe_q3": "Transkripsiya yanlış dildə alındı — niyə?",
   "faq.transcribe_a3": "Seçdiyiniz dil faylda əslində danışılan dil olmalıdır. Başqa dildə altyazı almaq ikinci mərhələdir: əvvəlcə transkripsiyanı işə salın, sonra nəticəni tərcümədən keçirin.",
+  "faq.transcribe_q4": "Transkripsiya altyazıları eyni zamanda da tərcümə edir?",
+  "faq.transcribe_a4": "Xeyr — transkripsiya yalnız danışılan sözləri, danışıldığı dildə yazır. Dil qutusu sizin audionuzu bildirir, oxumaq istədiyiniz dili yox: fransızca danışılan film fransızca altyazı verir, ingiliscə seçilmiş olsa belə. Danışılan dil ilə oxumaq istədiyiniz dil fərqləndikdə, hazır altyazı faylını ardından tərcümə etdirin.",
   "faq.translate_q1": "Tərcümə üçün nə yükləyə bilərəm?",
   "faq.translate_a1": "Altyazı faylları girir, altyazı faylları çıxır: SRT və VTT alırsınız, giriş kimi digər formatlar da qəbul olunur.",
   "faq.translate_q2": "Zaman işarələrim qorunur?",

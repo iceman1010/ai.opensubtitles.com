@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "All the everyday video and audio containers are fine. Whatever you feed in, the finished subtitles come back as SRT or VTT.",
   "faq.transcribe_q3": "The transcript came out in the wrong language — why?",
   "faq.transcribe_a3": "The language you pick must be the one actually spoken in the file. Getting subtitles in another language is a second pass: run the transcription first, then send the result through translation.",
+  "faq.transcribe_q4": "Doesn't transcription translate my subtitles at the same time?",
+  "faq.transcribe_a4": "It doesn't — transcription only writes down the words that are spoken, in the language they are spoken in. The language box describes your audio, not the language you want to read: a French-language film yields French subtitles even if English is selected. When the spoken and the desired reading language differ, translate the finished subtitle file afterwards.",
   "faq.translate_q1": "What can I upload for translating?",
   "faq.translate_a1": "Subtitle files go in, subtitle files come out: SRT and VTT are what you receive, and a range of other formats is accepted as input.",
   "faq.translate_q2": "Are my timestamps preserved?",

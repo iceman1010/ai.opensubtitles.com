@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Allir venjulegir myndbanda- og hljóðgámar duga. Hvað sem þú setur inn, koma fullunnin skjátextar til baka sem SRT eða VTT.",
   "faq.transcribe_q3": "Ritunin kom út á röngu tungumáli — af hverju?",
   "faq.transcribe_a3": "Tungumálið sem þú velur verður að vera það sem raunverulega er talað í skránni. Að fá skjátexta á öðru tungumáli er annað skref: keyrðu fyrst ritunina og sendu síðan niðurstöðuna í þýðingu.",
+  "faq.transcribe_q4": "Þýðir ritunin ekki skjátextana mína um leið?",
+  "faq.transcribe_a4": "Nei — ritunin skráir aðeins niður orðin sem eru töluð, á því tungumáli sem þau eru töluð á. Tungumálareiturinn lýsir hljóðinu þínu, ekki tungumálinu sem þú vilt lesa á: mynd á frönsku gefur franska skjátexta, jafnvel þótt enska hafi verið valið. Þegar talaða tungumálið og það sem þú vilt lesa á eru ekki það sama, þýddu þá lokna skjátextaskrá eftir á.",
   "faq.translate_q1": "Hvað get ég hlaðið upp til þýðingar?",
   "faq.translate_a1": "Skjátextaskrár fara inn, skjátextaskrár koma út: þú færð SRT og VTT, og fleiri snið eru samþykkt sem inntak.",
   "faq.translate_q2": "Varðveitast tímamerkin mín?",

@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Svi uobičajeni video i audio kontejneri dolaze u obzir. Što god unijeli — gotovi titlovi se vraćaju kao SRT ili VTT.",
   "faq.transcribe_q3": "Transkript je izašao na pogrešnom jeziku — zašto?",
   "faq.transcribe_a3": "Jezik koji odaberete mora biti onaj koji se u datoteci stvarno govori. Titlovi na drugom jeziku drugi su korak: prvo pokrenite transkripciju, a zatim rezultat pošaljite na prijevod.",
+  "faq.transcribe_q4": "Zar transkripcija ne prevede titlove istovremeno?",
+  "faq.transcribe_a4": "Ne — transkripcija samo bilježi izgovorene riječi, na jeziku na kojem se izgovaraju. Polje jezika opisuje vaš zvuk, a ne jezik koji želite čitati: film na francuskom daje francuske titlove, čak i ako je odabran engleski. Kada se govorni jezik i željeni jezik čitanja razlikuju, prevedite naknadno gotovu datoteku s titlovima.",
   "faq.translate_q1": "Što mogu otpremiti za prijevod?",
   "faq.translate_a1": "Ulaze datoteke titlova, izlaze datoteke titlova: dobivate SRT i VTT, a kao ulaz prihvaća se i niz drugih formata.",
   "faq.translate_q2": "Čuvaju li se moje vremenske oznake?",

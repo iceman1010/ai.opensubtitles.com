@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Gündelik tüm video ve ses kapsayıcıları uygundur. Ne yüklerseniz yükleyin, bitmiş altyazılar SRT veya VTT olarak geri döner.",
   "faq.transcribe_q3": "Transkript yanlış dilde çıktı — neden?",
   "faq.transcribe_a3": "Seçtiğiniz dil, dosyada gerçekten konuşulan dil olmalıdır. Başka bir dilde altyazı elde etmek ikinci bir adımdır: önce transkripsiyonu çalıştırın, sonra sonucu çeviriye gönderin.",
+  "faq.transcribe_q4": "Transkripsiyon altyazılarımı aynı zamanda çevirmiyor mu?",
+  "faq.transcribe_a4": "Hayır — transkripsiyon yalnızca söylenen kelimeleri, söylendikleri dilde yazar. Dil kutusu sizin sesinizi tanımlar, okumak istediğiniz dili değil: Fransızca konuşulan bir film, İngilizce seçilmiş olsa bile Fransızca altyazı verir. Konuşulan dil ile istenen okuma dili farklı olduğunda, ardından hazır altyazı dosyasını çevirin.",
   "faq.translate_q1": "Çeviri için ne yükleyebilirim?",
   "faq.translate_a1": "Altyazı dosyaları girer, altyazı dosyaları çıkar: SRT ve VTT alırsınız ve girdi olarak başka biçimler de kabul edilir.",
   "faq.translate_q2": "Zaman damgalarım korunur mu?",

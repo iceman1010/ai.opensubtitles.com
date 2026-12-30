@@ -525,6 +525,8 @@
   "faq.transcribe_a2": "Oddiy video va audio konteynerlarning barchasi mos keladi. Nimani kiritishingizdan qat'i nazar, tayyor subtitrlar SRT yoki VTT koʻrinishida qaytadi.",
   "faq.transcribe_q3": "Transkript notoʻgʻri tilda chiqdi — nega?",
   "faq.transcribe_a3": "Tanlangan tilingiz faylda haqiqatan gapiriladigan til boʻlishi kerak. Boshqa tildagi subtitrlar olish ikkinchi qadam: avval transkriptsiyani ishga tushiring, soʻngra natijani tarjimaga yuboring.",
+  "faq.transcribe_q4": "Transkriptsiya subtitrlarni bir vaqtda ham tarjima qilmaydimi?",
+  "faq.transcribe_a4": "Yoʻq — transkriptsiya faqat aytilgan soʻzlarni, ular aytilgan tilda yozadi. Til maydoni sizning audingizni tavsiflaydi, oʻqimoqchi boʻlgan tilingizni emas: fransuz tilida gapirilgan film fransuzcha subtitrlar beradi, hatto ingliz tili tanlangan boʻlsa ham. Gapirilgan til va istalgan oʻqish tili farq qilsa, tayyor subtitr faylini soʻngra tarjima qiling.",
   "faq.translate_q1": "Tarjima uchun nimani yuklashim mumkin?",
   "faq.translate_a1": "Subtitr fayllari kiradi, subtitr fayllari chiqadi: SRT va VTT olasiz, kirish sifatida boshqa formatlar ham qabul qilinadi.",
   "faq.translate_q2": "Vaqt belgilarim saqlanib qoladimi?",
