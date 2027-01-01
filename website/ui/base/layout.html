@@ -14,6 +14,7 @@
 	<check if="{{ @APP.ga_id }}"><true>
 	<meta name="ga-id" content="{{ @APP.ga_id }}">
 	<meta name="cookie-countries" content='{{ json_encode(@APP.cookie_banner_countries) }}'>
+	<meta name="login-gate-countries" content='{{ json_encode(@APP.login_gate_countries) }}'>
 	<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 	</true></check>
 	<link rel="canonical" href="https://ai.opensubtitles.com{{ @canonical }}">

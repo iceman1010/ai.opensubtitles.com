@@ -92,6 +92,20 @@ file deployed next to `config.php` (not via git).
   the subtitle card's language pill shows the circle flag plus the full
   language name (API list first, `Intl.DisplayNames` fallback); languages
   without a mapped flag use the generic gray `xx.svg`.
+- Login gate by country (`login_gate_countries` in `app/config.php`,
+  overridden in `config.local.php` — uppercase ISO codes, same style as
+  `cookie_banner_countries`): visitors from listed countries must be logged
+  in to use the subtitle pages (`/search/file/@id`, `/search/legacy/@id`).
+  The list reaches JS via the `login-gate-countries` meta tag in
+  `layout.html`; `subtitle-page.js` resolves the country through
+  `Common.country()` (Cloudflare `/cdn-cgi/trace`, cached in `cf_country`)
+  BEFORE any API call and, for a listed country without a login token,
+  hides the card and redirects to `/login` with a return URL
+  (`ai_redirect_after_login`). Client-side on purpose: the HTML stays
+  identical for every visitor (Cloudflare full-page caching stays safe)
+  and login state lives only in the browser (no PHP sessions). Unknown
+  country (no Cloudflare, e.g. dev) = not gated; to test locally set
+  `localStorage.cf_country = 'SG'`.
 - Model/pricing cache: `Services\PricingCache` fetches `/info/services` +
   `/info/credits` into `cache/pricing.json` (6 h TTL, `pricing_cache_ttl`),
   feeding `/pricing` and llms.txt. Force-refresh: `GET /cache/clear?key=…`

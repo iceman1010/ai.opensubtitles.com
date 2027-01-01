@@ -69,6 +69,7 @@ $config = [
     'api_key' => '',
     'ga_id' => '',
     'cookie_banner_countries' => [],
+    'login_gate_countries' => [],
     'api_base' => '/ai-web/api/v1',
     'api_base_server' => 'https://ai.opensubtitles.com/ai-web/api/v1',
     'dev_proxy_upstream' => '',

@@ -26,6 +26,8 @@
 	const remapLanguage = Common.remapLanguage;
 	const fmtCredits = Common.fmtCredits;
 	const FileDetect = window.FileDetect;
+	let gateCountries = [];
+	try { gateCountries = JSON.parse(Common.meta('login-gate-countries') || '[]'); } catch (e) {}
 	let translateApi = '';
 	let priceIndex = null;
 	let priceRetries = 0;
@@ -383,8 +385,21 @@
 		});
 	}
 
+	function gateLogin() {
+		sessionStorage.setItem('ai_redirect_after_login', location.pathname + location.search);
+		card.hidden = true;
+		location.href = localePrefix() + '/login';
+	}
+
+	function start() {
+		loadLanguages().then(loadMeta).then(resumePending).then(initTranslateOptions)
+			.catch((e) => console.error('[subtitle] init chain failed:', e));
+	}
+
 	loadLanguages();
 	bind();
-	loadLanguages().then(loadMeta).then(resumePending).then(initTranslateOptions)
-		.catch((e) => console.error('[subtitle] init chain failed:', e));
+	Common.country(function (cc) {
+		if (cc && gateCountries.indexOf(cc) !== -1 && !AI.loggedIn()) return gateLogin();
+		start();
+	});
 })();
