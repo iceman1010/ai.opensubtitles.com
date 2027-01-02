@@ -166,7 +166,12 @@
 			const flag = nf.flagFor(key, nf.country());
 			if (flag) return FLAGS + flag + '.svg';
 		}
-		return LANG_COUNTRY[key] ? FLAGS + LANG_COUNTRY[key] + '.svg' : null;
+		const explicit = LANG_COUNTRY[key];
+		if (explicit) return FLAGS + explicit + '.svg';
+		const m = /^([a-z]{2,8})-([a-z]{2})$/.exec(key);
+		if (m) return FLAGS + m[2] + '.svg';
+		const base = key.split('-')[0];
+		return LANG_COUNTRY[base] ? FLAGS + LANG_COUNTRY[base] + '.svg' : null;
 	}
 
 	function langBadge(code) {

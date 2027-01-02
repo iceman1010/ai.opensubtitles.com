@@ -157,7 +157,7 @@ class Statistics extends Base
             $share = isset($row['share']) && is_numeric($row['share']) ? (float) $row['share'] : 0.0;
             $isAuto = $code === 'auto';
             $name = $isAuto ? ($autoLabel !== '' ? $autoLabel : $code) : $this->langName($code, $languages, $locale);
-            $flag = $isAuto ? '' : ($languages[$code]['flag'] ?? self::EXTRA_FLAGS[$code] ?? 'xx');
+            $flag = $isAuto ? '' : ($languages[$code]['flag'] ?? self::EXTRA_FLAGS[$code] ?? $this->derivedFlag($code, $languages) ?? 'xx');
 
             $out[] = [
                 'code' => $code,
@@ -169,6 +169,15 @@ class Statistics extends Base
             ];
         }
         return $out;
+    }
+
+    private function derivedFlag(string $code, array $languages): ?string
+    {
+        if (preg_match('/^([a-z]{2,8})-([a-z]{2})$/', $code, $m)) {
+            return $m[2];
+        }
+        $base = explode('-', $code)[0];
+        return $languages[$base]['flag'] ?? self::EXTRA_FLAGS[$base] ?? null;
     }
 
     private function langName(string $code, array $languages, string $locale): string
